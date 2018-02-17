@@ -1,4 +1,4 @@
-* [Home Page](https://github.com/ofaura/Project1/wiki/Andro-Dunos)
+* [Home Page](https://github.com/ofaura/Project1/wiki)
 * [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)
 * [Design](https://github.com/ofaura/Project1/wiki/Design)
 * [UI]()
