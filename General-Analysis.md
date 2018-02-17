@@ -10,4 +10,4 @@
 
 **Technical profile**
 
-Andro Dunos was developed by Visco and released in 1992 by SNK, running NEO Geo MVS Hardware. It has a size of 34 megabytes and a resolution of 320x224.
+Andro Dunos was developed by Visco and released in 1992 by SNK, running NEO Geo MVS Hardware. It has a size of 34 megabytes and a resolution of 320x224 pixels.
