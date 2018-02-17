@@ -1,5 +1,5 @@
 * [Home Page]()
-* [General Analysis]()
+* [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)
 * [Design]()
 * [UI]()
 * [Audio]()
