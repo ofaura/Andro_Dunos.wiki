@@ -1,4 +1,4 @@
-* [Home Page]()
+* [Home Page](https://github.com/ofaura/Project1/wiki)
 * [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)
 * [Design]()
 * [UI]()
