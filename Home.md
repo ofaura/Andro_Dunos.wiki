@@ -7,11 +7,11 @@ of these weapons and of enemy ship dropped power-ups, must shoot their way throu
 to advance through levels and defeat the alien invaders of the Earth (wikipedia reference).
 
 ### The Team
-* Management: Òscar Faura
-* Art/Design: Jacobo Galofré
-* Programmer: Sam Davidson
-* Programmer: Gerard Albarran
-* QA: Dani Lorenzo
+* Management: [Òscar Faura](https://github.com/ofaura)
+* Art/Design: [Jacobo Galofré](https://github.com/sherzock)
+* Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
+* Programmer: [Gerard Albarran](https://github.com/GAPIntoTheGame)
+* QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 
 ### Index
 * [Home Page](https://github.com/ofaura/Project1/wiki)
