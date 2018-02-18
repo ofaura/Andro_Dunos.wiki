@@ -15,7 +15,7 @@ Enter a world of vivid color, imagination and space fantasy. A mission to deceiv
 This horizontal scrolling space shoot em up is made for 2 player simultaneous play. Spectacular graphics and digital stereo sound add to the attraction. The adventure of a lifetime! The name of the game is... ANDRO DUNOS!
 
 
-![Andro Dunos' Logo](http://screenmania.retrogames.com/arcade/03/arcade_0087_02.png)
+![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
 ### The Team
 * Management: [Òscar Faura](https://github.com/ofaura)
