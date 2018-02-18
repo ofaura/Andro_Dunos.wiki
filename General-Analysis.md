@@ -10,8 +10,8 @@ Andro Dunos was developed by Visco and released in June 1992, and it was Visco's
 *  **Producer** : Tetsuo Akiyama.
 * **Director** : Don Gabacho.
 * **Assistant Director** : Keisuke Usami.
-* **Programmers* : R. Mutoh, Danna, City.
-* **Character Designers* : Yuji Masuda, Tel. Y, Yasushi.
+* **Programmers** : R. Mutoh, Danna, City.
+* **Character Designers** : Yuji Masuda, Tel. Y, Yasushi.
 
 ***
 
