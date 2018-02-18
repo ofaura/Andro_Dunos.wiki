@@ -6,7 +6,7 @@ Andro Dunos is an Horizontal Shoot ‘em up game, produced by Visco Games in 199
 
 **History of the game**
 
-Andro Dunos was developed by Visco and released in 1992. The team that created the game as:
+Andro Dunos was developed by Visco and released in 1992. The team that created the game was:
 * Producer : Tetsuo Akiyama.
 * Director : Don Gabacho.
 * Assistant Director : Keisuke Usami.
