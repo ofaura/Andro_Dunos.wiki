@@ -14,10 +14,10 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 
 ### Index
-* [Home Page](https://github.com/ofaura/Project1/wiki)  * [UI](https://github.com/ofaura/Project1/wiki/UI)
-* [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)  * [Audio](https://github.com/ofaura/Project1/wiki/Audio)
-* [Design](https://github.com/ofaura/Project1/wiki/Design)  * [Art](https://github.com/ofaura/Project1/wiki/Art)
-
-
-
+* [Home Page](https://github.com/ofaura/Project1/wiki) 
+* [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)  
+* [Design](https://github.com/ofaura/Project1/wiki/Design)  
+* [UI](https://github.com/ofaura/Project1/wiki/UI)
+* [Audio](https://github.com/ofaura/Project1/wiki/Audio)
+* [Art](https://github.com/ofaura/Project1/wiki/Art)
 
