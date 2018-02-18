@@ -1,4 +1,6 @@
 ## Andro Dunos
+![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
+
 ### The Game
 Andro Dunos is a side-scrolling shoot 'em up developed by Japan based Visco Games Corporation, set in the far future
 where you play the role of an ace pilot in a sci-fi combat ship designed with 4(check) (way, laser, 
@@ -14,8 +16,6 @@ With the people's hope, their most advanced fighter will be dispatched.
 Enter a world of vivid color, imagination and space fantasy. A mission to deceive enemy guard in this bold new frontier. Pilot the awesome space fighters through the treacherous corridors of space. The newly developed fighter is equipped with multiple armament configurations that can be powered up 4 times. Three way lasers are in this arsenal and is enough to blow enemies into moon dust!
 This horizontal scrolling space shoot em up is made for 2 player simultaneous play. Spectacular graphics and digital stereo sound add to the attraction. The adventure of a lifetime! The name of the game is... ANDRO DUNOS!
 
-
-![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
 ### The Team
 * Management: [Òscar Faura](https://github.com/ofaura)
