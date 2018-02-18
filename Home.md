@@ -20,7 +20,7 @@ This horizontal scrolling space shoot em up is made for 2 player simultaneous pl
 
 ### The Team
 * Management: [Òscar Faura](https://github.com/ofaura)
-* Art/Design: [Jacobo Galofré](https://github.com/sherzock)
+* Art/Design: [Jacobo Galofre](https://github.com/sherzock)
 * Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
 * Programmer: [Gerard Albarran](https://github.com/GAPIntoTheGame)
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
