@@ -6,6 +6,14 @@ home, rear) weapon settings which the player can switch to at any moment of game
 of these weapons and of enemy ship dropped power-ups, must shoot their way through mobs of enemies and bosses
 to advance through levels and defeat the alien invaders of the Earth (wikipedia reference).
 
+The space battle of a century has just begun.
+The invasion of an unknown life source is getting worse.
+Nobody knows if the defensive line or the heart of the enemy base will be ruined first.
+With the people's hope, their most advanced fighter will be dispatched.
+
+Enter a world of vivid color, imagination and space fantasy. A mission to deceive enemy guard in this bold new frontier. Pilot the awesome space fighters through the treacherous corridors of space. The newly developed fighter is equipped with multiple armament configurations that can be powered up 4 times. Three way lasers are in this arsenal and is enough to blow enemies into moon dust!
+This horizontal scrolling space shoot em up is made for 2 player simultaneous play. Spectacular graphics and digital stereo sound add to the attraction. The adventure of a lifetime! The name of the game is... ANDRO DUNOS!
+
 ![Andro Dunos' Logo](http://screenmania.retrogames.com/arcade/03/arcade_0087_02.png)
 
 ### The Team
