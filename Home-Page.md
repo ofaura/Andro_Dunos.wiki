@@ -26,7 +26,7 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 
 ### Index
-*
+* Home Page <- You are here
 * [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)  
 * [Design](https://github.com/ofaura/Project1/wiki/Design)  
 * [UI](https://github.com/ofaura/Project1/wiki/UI)
