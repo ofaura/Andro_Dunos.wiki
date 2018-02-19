@@ -19,6 +19,9 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 ![Andro Dunos](http://img2.game-oldies.com/sites/default/files/snaps/snk-neo-geo/androdun.png)
 
 ### The Team
+
+![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/team.jpg?raw=true)
+
 * Management: [Òscar Faura](https://github.com/ofaura)
 * Art/Design: [Jacobo Galofre](https://github.com/sherzock)
 * Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
