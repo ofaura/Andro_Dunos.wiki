@@ -21,7 +21,7 @@ Andro Dunos was released by SNK, running NEO Geo MVS Hardware which made it poss
 
 ### Index
 * [Home Page](https://github.com/ofaura/Project1/wiki) 
-* You are here -> General Analysis
+* General Analysis <- You are here 
 * [Design](https://github.com/ofaura/Project1/wiki/Design)  
 * [UI](https://github.com/ofaura/Project1/wiki/UI)
 * [Audio](https://github.com/ofaura/Project1/wiki/Audio)
