@@ -1,9 +1,8 @@
+## Andro Dunos
+![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 * [The Game](#the-game)
 * [The Team](#the-team)
 * [Index](#index)
-
-## Andro Dunos
-![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
 ***
 
