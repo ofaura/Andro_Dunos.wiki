@@ -19,12 +19,4 @@ Andro Dunos was developed by Visco and released in June 1992, and it was Visco's
 
 Andro Dunos was released by SNK, running NEO Geo MVS Hardware which made it possible to play at 60 fps. It has a size of 34 megabytes and a resolution of 320x224 pixels.
 
-### Index
-* [Home Page](https://github.com/ofaura/Andro_Dunos/wiki/Home-Page) 
-* General Analysis <- You are here 
-* [Design](https://github.com/ofaura/Project1/wiki/Design)  
-* [UI](https://github.com/ofaura/Project1/wiki/UI)
-* [Audio](https://github.com/ofaura/Project1/wiki/Audio)
-* [Art](https://github.com/ofaura/Project1/wiki/Art)
-
 
