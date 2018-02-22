@@ -5,6 +5,8 @@
 ## Andro Dunos
 ![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
+***
+
 ### The Game
 The space battle of a century has just begun.
 The invasion of an unknown life source is getting worse.
@@ -22,6 +24,8 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 
 ![Andro Dunos](http://img2.game-oldies.com/sites/default/files/snaps/snk-neo-geo/androdun.png)
 
+***
+
 ### The Team
 
 ![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/team.jpg?raw=true)
@@ -31,6 +35,8 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 * Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
 * Programmer: [Gerard Albarran](https://github.com/GAPIntoTheGame)
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
+
+***
 
 ### Index
 * [Home Page](https://github.com/ofaura/Andro_Dunos/wiki)
