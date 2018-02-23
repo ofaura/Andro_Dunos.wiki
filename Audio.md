@@ -21,12 +21,12 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 
 ### Boss audio
 
-* **Boss music for stage 1 and 5** :
+* **Boss 1** : music for stage 1 and 5.
 
-* **Boss music for stage 2 and 4** :
+* **Boss 2** : music for stage 2 and 4.
 
-* **Boss music for stage 3 and 6** :
+* **Boss 3** : music for stage 3 and 6.
 
-* **Boss music for stage 7** :
+* **Boss 4** : music for stage 7.
 
 ### Weapon audio
