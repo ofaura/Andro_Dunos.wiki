@@ -32,7 +32,7 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 * Management: [Òscar Faura](https://github.com/ofaura)
 * Art/Design: [Jacobo Galofré](https://github.com/sherzock)
 * Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
-* Programmer: [Gerard Albarran](https://github.com/GAPIntoTheGame)
+* Programmer: [Gerard Albarrán](https://github.com/GAPIntoTheGame)
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 
 ***
