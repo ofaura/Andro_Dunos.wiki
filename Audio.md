@@ -1,5 +1,7 @@
 We can divide the audio of Andro Dunos in different sections; menus, stages, bosses, weapons and effects. 
 
+***
+
 ### Menu audio
 
 * **Neo Geo Logo.**
@@ -7,6 +9,8 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 * **Title.**
 
 * **Take Off.**
+
+***
 
 ### Stage audio
 
@@ -24,6 +28,8 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 
 * **Stage 7** : Core.
 
+***
+
 ### Boss audio
 
 * **Boss 1** : music for stage 1 and 5.
@@ -34,7 +40,11 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 
 * **Boss 4** : music for stage 7.
 
+***
+
 ### Weapon audio
+
+***
 
 ### Effect audio
 
