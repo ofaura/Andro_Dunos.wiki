@@ -4,7 +4,7 @@ We can divide the audio of Andro Dunos between effects and music. If you want to
 
 # Music
 
-Inside music we can subdivide them in different sections; menus, stages, bosses and other.
+Inside music we can subdivide them in different sections: menus, stages, bosses and others.
 
 ### Menu music
 
