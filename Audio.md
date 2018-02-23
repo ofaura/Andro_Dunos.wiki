@@ -1,10 +1,15 @@
 We can divide the audio of Andro Dunos in different sections; menus, stages, bosses and weapons. 
 
-### Menus' audios
+### Menu audios
+
+
+### Stage audios
+
 * **Stage 1** : The Moon.
 
-### Spaceships' audios
+* **Stage 2** : The Moon.
 
-### Stages' audios
+### Bosse audios
 
-### Weapons' audios
+
+### Weapon audios
