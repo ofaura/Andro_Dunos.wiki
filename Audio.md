@@ -9,7 +9,24 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 
 * **Stage 2** : Mechanized Unit.
 
+* **Stage 3** : Alien.
+
+* **Stage 4** : Caven.
+
+* **Stage 5** : Meteorite.
+
+* **Stage 6** : Secret Base.
+
+* **Stage 7** : Core.
+
 ### Boss audio
 
+* **Boss music for stage 1 and 5** :
+
+* **Boss music for stage 2 and 4** :
+
+* **Boss music for stage 3 and 6** :
+
+* **Boss music for stage 7** :
 
 ### Weapon audio
