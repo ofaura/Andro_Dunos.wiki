@@ -1,5 +1,3 @@
-<a href="https://downloads.khinsider.com/?u=1880180">KHDownloads</a>
-
 ## Andro Dunos
 ![Andro Dunos' Logo](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 * [The Game](#the-game)
