@@ -2,6 +2,8 @@ We can divide the audio of Andro Dunos between effects and music, and inside mus
 
 ***
 
+# Music
+
 ### Menu audio
 
 * **Neo Geo Logo.**
@@ -48,4 +50,4 @@ We can divide the audio of Andro Dunos between effects and music, and inside mus
 
 ***
 
-# Effects audio
+# Effects
