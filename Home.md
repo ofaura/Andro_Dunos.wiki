@@ -29,10 +29,10 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 
 ![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/team.jpg?raw=true)
 
-* Management: [Òscar Faura](https://github.com/ofaura)
 * Art/Design: [Jacobo Galofré](https://github.com/sherzock)
-* Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
 * Programmer: [Gerard Albarrán](https://github.com/GAPIntoTheGame)
+* Programmer: [Sam Davidson](https://github.com/samuelkurtdavidson)
+* Management: [Òscar Faura](https://github.com/ofaura)
 * QA: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 
 ***
