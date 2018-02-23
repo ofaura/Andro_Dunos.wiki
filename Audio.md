@@ -6,9 +6,9 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 
 * **Neo Geo Logo.**
 
-* **Title.**
-
 * **Take Off.**
+
+* **Credits.**
 
 ***
 
@@ -47,6 +47,8 @@ We can divide the audio of Andro Dunos in different sections; menus, stages, bos
 ***
 
 ### Effect audio
+
+* **Title.**
 
 * **Stage Clear.**
 
