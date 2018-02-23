@@ -1,4 +1,4 @@
-We can divide the audio of Andro Dunos in different sections; menus, stages, bosses, weapons and effects. 
+We can divide the audio of Andro Dunos in different sections; menus, stages, bosses, weapons and effects. If you want to check all the sounds of the game [click here](https://downloads.khinsider.com/game-soundtracks/album/andro-dunos-arcade).
 
 ***
 
