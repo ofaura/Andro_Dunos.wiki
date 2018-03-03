@@ -1,4 +1,4 @@
-Andro Dunos is a Horizontal sidescrolling Shoot ‘em up game, produced by Visco Games in 1992 and released by SNK for arcades on June of that same year. Later, on July, it was released on the Neo Geo AES platrom. Similar game to Andro Dunos include, but aren't limited to, games such as Last resort, Gradius, R-type or Axelay.
+Andro Dunos is a Horizontal sidescrolling Shoot ‘em up game, produced by Visco Games in 1992 and released by SNK for arcades on June of that same year. Later on, in July of 1992, it was released on the Neo Geo AES platrom. Similar games to Andro Dunos include, but aren't limited to: Last resort, Gradius, R-type or Axelay.
 
 
 
