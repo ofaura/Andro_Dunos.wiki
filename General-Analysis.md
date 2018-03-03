@@ -1,4 +1,4 @@
-Andro Dunos is an Horizontal Shoot ‘em up and parallax game, produced by Visco Games in 1992. It has some similar games such as Last resort, Gradius, R-type or Axelay.
+Andro Dunos is an Horizontal sidescrolling Shoot ‘em up game, produced by Visco Games in 1992. It is similar to games such as Last resort, Gradius, R-type or Axelay.
 
 ### Market positioning
 
