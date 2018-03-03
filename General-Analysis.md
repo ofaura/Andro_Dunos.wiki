@@ -1,6 +1,4 @@
-Andro Dunos is a Horizontal sidescrolling Shoot ‘em up game, produced by Visco Game and released by SNK. It was initially released on arcades on June 15 1992, exclusivly in Japan. Afterwards, on July 17 1992, it was released on the Neo Geo AES in both Japan and the USA, with the USA version being translated to English for its release.. Similar games to Andro Dunos include, but aren't limited to: Last resort, Gradius, R-type, Axelay or Salamander. 
-
-
+Andro Dunos is a Horizontal sidescrolling Shoot ‘em up game, produced by Visco Game and released by SNK. It was initially released on arcades on June 15 1992, exclusivly in Japan. Afterwards, on July 17 1992, it was released on the Neo Geo AES in both Japan and the USA, with the USA version being translated to English for its release. Similar games to Andro Dunos include, but aren't limited to: Last resort, Gradius, R-type, Axelay or Salamander. 
 
 ### Technical Profile
 
