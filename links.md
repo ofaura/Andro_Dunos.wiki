@@ -2,3 +2,4 @@
 * [Youtube link](https://www.youtube.com/watch?v=FYyT9rK8hGw)
 * [Example 1](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki)
 * [Example 2](https://github.com/lFreecss/Gunbird/wiki)
+*[info on when andro dunos was released, by whom,  and on what platforms](https://www.giantbomb.com/andro-dunos/3030-11556/)
