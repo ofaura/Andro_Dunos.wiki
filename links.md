@@ -5,6 +5,6 @@
 * [Where was AD released, by whom?, on what platforms? and devs](https://www.giantbomb.com/andro-dunos/3030-11556/)
 
 Ahora metere 3 paginas sobre el apartado tecnico que he metido en el mismo - Gerard AP
-* [link 1](https://vintagecpu.wordpress.com/snk-neo-geo-aes-and-mvs/)
+* [link 1](http://www.egameaddiction.com/neogeocd/original/neocdspecs.html)
 * [link 2](http://www.videogameconsolelibrary.com/pg90-neo_geo.htm#page=reviews)
 * [lin 3 - mas importante](https://www.elotrolado.net/hilo_manual-neogeo-mvs-faqs-specs_683071)
