@@ -7,6 +7,8 @@ Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, produced by Visco 
 
 Essentially Andro Dunos is very similar to all other side-scrolling Shoot 'em ups.
 
+***
+
 ### Technical Profile
 
 As stated above Andro Dunos was released on the Neo Geo AES and Neo Geo MVS, which utilized the same motherboard, but since the console release of Andro Dunos came out after the arcade version, meaning that the console version was a port, we will analyze the arcade where the game was playable.
