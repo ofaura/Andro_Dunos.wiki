@@ -20,3 +20,4 @@ Andro Dunos for arcade has three controls:
 * An 8-way joystick in order to move the spaceship.
 * A button for firing the weapons.
 * A button to change the type of weapon. If it is pressed for 2 seconds, the special weapon is fired.
+![Arcade controls](https://github.com/ofaura/Andro_Dunos/blob/master/ad_contorls.PNG)
