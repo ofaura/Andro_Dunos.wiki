@@ -13,9 +13,33 @@ Essentially Andro Dunos is very similar to all other side-scrolling Shoot 'em up
 
 As stated above Andro Dunos was released on the Neo Geo AES and Neo Geo MVS, which utilized the same motherboard, but since the console release of Andro Dunos came out after the arcade version, meaning that the console version was a port, we will analyze the arcade where the game was playable.
 
-The game has a size of 34 megabytes, a screen of 320x224 pixels, and runs at 60 frames per second in the Neo Geo MVS.
+Specs: 
+  - CPU: MC68000 @ 12MHz
 
+  - Sound:
+      - Sound CPU: Z80 @ 4MHz
+      - Sound hardware: YM2610 @ 8MHz
+      - Sound Capability: Stereo up to 56KHz, 4 channels FM (4 operators + LFO) + 3 PSG + 1 noise + 7 4-bit ADPCM
+      - Sound ROM: 128KB on-board (only less then 32KB used) + up to 512KB on cartridges
 
+  - Display:
+      - Video hardware: 2 palette banks with 4096 (15-bit) colors each. Simple (4-bit) tile layer + 380 zoomable, linkable 
+        sprite-strips. Sprite-strips consist of up to 32 16x16 (4-bit) tiles each
+      - Resolution: 320x224
+      - Video RAM: 128KB
+
+  - Ram:
+      - Main RAM: 64KB.
+      - Sound RAM: 2KB.
+      - Backup RAM: 64KB
+
+  - Rom:
+      - Main ROM: 128KB on-board (BIOS) + upto 8MB on cartridges.
+      - Sprite ROM: up to 64MB.   
+      - Tile ROM: 128KB on-board + 128KB on cartridges, later cartridges use a portion of sprite ROM that can be larger.    
+      - Sound ROM: up to 16MB
+
+  - Memory Cards: JEIDA 3.0 compliant.
 
 ***
 
