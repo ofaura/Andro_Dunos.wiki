@@ -13,6 +13,9 @@ Essentially Andro Dunos is very similar to all other side-scrolling Shoot 'em up
 
 As stated above Andro Dunos was released on the Neo Geo AES and Neo Geo MVS, which utilized the same motherboard, but since the console release of Andro Dunos came out after the arcade version, meaning that the console version was a port, we will analyze the arcade where the game was playable.
 
+The game has a size of 34 megabytes, a screen of 320x224 pixels, and runs at 60 frames per second in the Neo Geo MVS.
+
+
 
 ***
 
@@ -24,11 +27,5 @@ Andro Dunos was developed by Visco and released in June 1992, and it was Visco's
 * **Assistant Director** : Keisuke Usami.
 * **Programmers** : R. Mutoh, Danna, City.
 * **Character Designers** : Yuji Masuda, Tel. Y, Yasushi.
-
-***
-
-### Technical profile
-
-Andro Dunos was released by SNK, running NEO Geo MVS Hardware which made it possible to play at 60 fps. It has a size of 34 megabytes and a resolution of 320x224 pixels.
 
 
