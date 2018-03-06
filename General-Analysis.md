@@ -14,7 +14,7 @@ Essentially Andro Dunos is very similar to all other side-scrolling Shoot 'em up
 As stated above Andro Dunos was released on the Neo Geo AES and Neo Geo MVS, which utilized the same motherboard, but since the console release of Andro Dunos came out after the arcade version, meaning that the console version was a port, we will analyze the arcade where the game was playable.
 
 Specs: 
-  - CPU: MC68000 @ 12MHz
+  - CPU: MC68000 @ 12MHz (16-bit)
 
   - Sound:
       - Sound CPU: Z80 @ 4MHz
