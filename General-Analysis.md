@@ -28,6 +28,7 @@ Specs:
       - Resolution: 320x224
       - Video RAM: 128KB
       - Color Palette: 65,536 colors (with 4096 max colors on screen)
+      - Refresh Rate: 60Hz (Capable of running at 60 frames per second)
 
   - Ram:
       - Main RAM: 64KB
