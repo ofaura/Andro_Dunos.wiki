@@ -27,19 +27,20 @@ Specs:
         sprite-strips. Sprite-strips consist of up to 32 16x16 (4-bit) tiles each
       - Resolution: 320x224
       - Video RAM: 128KB
+      - Color Palette: 65,536 colors (with 4096 max colors on screen)
 
   - Ram:
-      - Main RAM: 64KB.
-      - Sound RAM: 2KB.
+      - Main RAM: 64KB
+      - Sound RAM: 2KB
       - Backup RAM: 64KB
 
   - Rom:
-      - Main ROM: 128KB on-board (BIOS) + upto 8MB on cartridges.
-      - Sprite ROM: up to 64MB.   
-      - Tile ROM: 128KB on-board + 128KB on cartridges, later cartridges use a portion of sprite ROM that can be larger.    
+      - Main ROM: 128KB on-board (BIOS) + up to 8MB on cartridges
+      - Sprite ROM: up to 64MB   
+      - Tile ROM: 128KB on-board + 128KB on cartridges, later cartridges use a portion of sprite ROM that can be larger    
       - Sound ROM: up to 16MB
 
-  - Memory Cards: JEIDA 3.0 compliant.
+  - Memory Cards: JEIDA 3.0 compliant
 
 ***
 
