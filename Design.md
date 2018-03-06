@@ -5,8 +5,14 @@ The fighter will face eight bosses, each one in a separate level with different 
 
 There is also the option of playing two persons at once.
 
+***
+
 ### Analyisis of each level
 
+***
+
 ### Gameplay
+
+***
 
 ### Controls
