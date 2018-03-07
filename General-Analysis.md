@@ -1,9 +1,23 @@
 Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frantically try to shoot them down while at the same time dodge all of their attacks. It was initially released on arcades using the Neo Geo MVS hardware on 1992, exclusively in Japan. Afterwards, on the same year, it was released on the console Neo Geo AES in both Japan and the USA, with the USA version being translated to English for its release (Both the Neo Geo AES and the Neo Geo MVS where made by SNK). Similar games to Andro Dunos include, but aren't limited to: 
 - Last resort
+
+![last resort](https://i.ytimg.com/vi/E1TN5KADIF4/maxresdefault.jpg)
+
 - Gradius
+
+![Gradius](https://i.ytimg.com/vi/bEsI56kRR78/maxresdefault.jpg)
+
 - R-type
+
+![R-type](https://i2.wp.com/www.thezombiechimp.com/wp-content/uploads/2018/01/rtype-e1514897184278.jpg?resize=769%2C445&ssl=1)
+
 - Axelay
+
+![Axelay](https://i.ytimg.com/vi/AhxO0Irw1PM/maxresdefault.jpg)
+
 - Salamander
+
+![Salamander](https://cdn.wikimg.net/strategywiki/images/a/a0/Salamander_arcade_art.jpg)
 
 Essentially, Andro Dunos is very similar to all other side-scrolling Shoot 'em ups.
 
