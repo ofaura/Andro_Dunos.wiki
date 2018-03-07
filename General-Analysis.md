@@ -2,7 +2,7 @@
 
 Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frenetically try to shoot them down while dodging all of their attacks. "Spacewar!" is considered the first Shoot 'em up game in the history of video games.
 
-![Spacewar!](https://cdn.arstechnica.net/wp-content/uploads/2011/10/spacewar_-4ea4ffe-intro.jpg)
+![Spacewar!](http://mstatic.mit.edu/mit150/025p.jpg)
 
 Shoot 'em ups can be categorized by design elements, particularly viewpoint and movement:
 
