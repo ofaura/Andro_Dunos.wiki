@@ -12,6 +12,7 @@ Essentially, Andro Dunos is very similar to all other side-scrolling Shoot 'em u
 ### Technical Profile
 
 As stated above, Andro Dunos was released on the Neo Geo AES (1990) and Neo Geo MVS (1992), which utilized the same motherboard (having a 16-bit architecture) and had practically the same hardware. Since the console release of Andro Dunos came out after the arcade version, meaning that the console version was a port, we will instead chose to elaborate on the Neo Geo MVS hardware.
+
 Neo Geo AES
 
 ![Neo Geo aes](http://img1.meristation.as.com/files/imagenes/general/neo_geo_switch.jpg) 
