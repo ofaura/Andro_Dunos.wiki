@@ -19,7 +19,7 @@ Neo Geo AES
 
 Neo Geo MVS
 
-![Neo Geo mvs](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)
+![Neo Geo mvs](http://www.racketboy.com/images/mvs-models.png)
 
 Specs: 
   - CPU: MC68000 @ 12MHz
