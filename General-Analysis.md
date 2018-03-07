@@ -4,7 +4,7 @@ Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco
 
 Shoot 'em ups can be categorized by design elements, particularly viewpoint and movement:
 
-- Fixed shooters (such as Space Invaders) restrict the protagonist to a single axis of motion, enemies attack in a single direction (such as descending from the top of the screen), and each level is contained within a single screen.
+- Fixed shooters restrict the protagonist to a single axis of motion, enemies attack in a single direction, and each level is contained within a single screen.
 
 - Rail shooters limit the player to moving around the screen while the game follows a specific route.
 
@@ -12,11 +12,11 @@ Shoot 'em ups can be categorized by design elements, particularly viewpoint and 
 
 - Scrolling shooters include vertical or horizontal scrolling games.
 
-- Vertically scrolling shooters: In a vertically scrolling shoot 'em up (or "vertical scroller"), the action is viewed from above and scrolls up (or very occasionally down) the screen.
+- Vertically scrolling shooters: In a vertically scrolling shoot 'em up, the action is viewed from above and scrolls up  the screen.
 
-- Horizontally scrolling shooters: In a "horizontal shooter" or "side-scrolling shooter", the action is viewed side-on and scrolls horizontally.
+- Horizontally scrolling shooters: The action is viewed side-on and scrolls horizontally.
 
-- Isometrically scrolling shooters: A small number of scrolling shooters, such as Sega's Zaxxon, feature an isometric point of view.
+- Isometrically scrolling shooters: A small number of scrolling shooters that have an isometric point of view.
 
 - Multidirectional shooters feature 360 degree movement where the protagonist may rotate and move in any direction.
 
