@@ -4,29 +4,25 @@ Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco
 
 Shoot 'em ups can be categorized by design elements, particularly viewpoint and movement:
 
-- Fixed shooters restrict the protagonist to a single axis of motion, enemies attack in a single direction, and each level is contained within a single screen.
+- Fixed shooters  restrict the gameplay to a single axis for the player motion and the enemies attack direction, the screen remains steady all the level.
 
-- Rail shooters limit the player to moving around the screen while the game follows a specific route.
+- In Rail shooters they force the player to follow a specific route.
 
-- Tube shooters feature craft flying through an abstract tube.
+- In Tube shooters the levels have a cylindrical shape were the player can only move around the limits of the cylinder .
 
-- Scrolling shooters include vertical or horizontal scrolling games.
+- Vertically scrolling shooters:  The action is viewed from a top point of view and the level scrolls up .
 
-- Vertically scrolling shooters: In a vertically scrolling shoot 'em up, the action is viewed from above and scrolls up  the screen.
+- Horizontally scrolling shooters: The action is viewed from a side point of view and scrolls horizontally.
 
-- Horizontally scrolling shooters: The action is viewed side-on and scrolls horizontally.
+- Isometrically scrolling shooters: The action is viewed from  an isometric point of view.
 
-- Isometrically scrolling shooters: A small number of scrolling shooters that have an isometric point of view.
-
-- Multidirectional shooters feature 360 degree movement where the protagonist may rotate and move in any direction.
-
-- Multidirectional shooters with one joystick for movement and one joystick for firing in any direction independent of movement are called "twin-stick shooters."
+- Multidirectional shooters: The player is able to move and rotate in any direction (360º).
 
 - Bullet hell is a shoot 'em up in which the entire screen is often almost completely filled with enemy bullets.
 
-- Cute 'em ups feature brightly coloured graphics depicting surreal settings and enemies.  Cute 'em ups tend to have unusual, oftentimes completely bizarre opponents for the player to fight.
+- Cute 'em ups feature brightly coloured graphics depicting surreal settings and enemies. 
 
-- Run and gun describes a shoot 'em up in which the protagonist fights on foot, perhaps with the ability to jump. Run and gun games may use side scrolling, vertical scrolling or isometric viewpoints and may feature multidirectional movement.
+- Run and gun: The protagonist fights on foot.
 
 ***
 
