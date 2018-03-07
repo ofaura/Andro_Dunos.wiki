@@ -16,9 +16,9 @@ There is also the option of playing two persons at once.
 ***
 
 ### Controls
-Andro Dunos for arcade has three controls:
+The Andro Dunos game for arcade has three controls:
 * An eight-way joystick in order to move the spaceship.
-* A button for firing the weapons.
-* A button to change the type of weapon. If it is pressed for 2 seconds, the special weapon is fired.
+* A button to fire the weapons. If it is pressed for 2 seconds, the special weapon is fired.
+* A button to change the type of weapon.
 
 ![Arcade controls](https://github.com/ofaura/Andro_Dunos/blob/master/ad_contorls.PNG)
