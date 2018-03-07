@@ -1,6 +1,34 @@
 #### Genre
 
-Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frantically try to shoot them down while at the same time dodge all of their attacks. It was initially released on arcades using the Neo Geo MVS hardware on 1992, exclusively in Japan. Afterwards, on the same year, it was released on the console Neo Geo AES in both Japan and the USA, with the USA version being translated to English for its release (Both the Neo Geo AES and the Neo Geo MVS where made by SNK). 
+Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frantically try to shoot them down while at the same time dodge all of their attacks. 
+
+Shoot 'em ups can be categorized by design elements, particularly viewpoint and movement:
+
+- Fixed shooters (such as Space Invaders) restrict the protagonist to a single axis of motion, enemies attack in a single direction (such as descending from the top of the screen), and each level is contained within a single screen.
+
+- Rail shooters limit the player to moving around the screen while the game follows a specific route.
+
+- Tube shooters feature craft flying through an abstract tube.
+
+- Scrolling shooters include vertical or horizontal scrolling games.
+
+- Vertically scrolling shooters: In a vertically scrolling shoot 'em up (or "vertical scroller"), the action is viewed from above and scrolls up (or very occasionally down) the screen.
+
+- Horizontally scrolling shooters: In a "horizontal shooter" or "side-scrolling shooter", the action is viewed side-on and scrolls horizontally.
+
+- Isometrically scrolling shooters: A small number of scrolling shooters, such as Sega's Zaxxon, feature an isometric point of view.
+
+- Multidirectional shooters feature 360 degree movement where the protagonist may rotate and move in any direction.
+
+- Multidirectional shooters with one joystick for movement and one joystick for firing in any direction independent of movement are called "twin-stick shooters."
+
+- Bullet hell is a shoot 'em up in which the entire screen is often almost completely filled with enemy bullets.
+
+- Cute 'em ups feature brightly coloured graphics depicting surreal settings and enemies.  Cute 'em ups tend to have unusual, oftentimes completely bizarre opponents for the player to fight.
+
+- Run and gun describes a shoot 'em up in which the protagonist fights on foot, perhaps with the ability to jump. Run and gun games may use side scrolling, vertical scrolling or isometric viewpoints and may feature multidirectional movement.
+
+
 
 #### Similar games
 
