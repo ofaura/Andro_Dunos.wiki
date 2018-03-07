@@ -1,4 +1,4 @@
-#### Genre
+### Genre
 
 Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frantically try to shoot them down while at the same time dodge all of their attacks. 
 
@@ -28,9 +28,9 @@ Shoot 'em ups can be categorized by design elements, particularly viewpoint and 
 
 - Run and gun describes a shoot 'em up in which the protagonist fights on foot, perhaps with the ability to jump. Run and gun games may use side scrolling, vertical scrolling or isometric viewpoints and may feature multidirectional movement.
 
+***
 
-
-#### Similar games
+### Similar games
 
 - Last resort
 
@@ -54,7 +54,9 @@ Shoot 'em ups can be categorized by design elements, particularly viewpoint and 
 
 Essentially, Andro Dunos is very similar to all other side-scrolling Shoot 'em ups.
 
-#### Market Positioning
+***
+
+### Market Positioning
 
 Since the start of the video game industry (1972) to the year Andro Dunos was launched (1992) the video game market had escalated a lot, there were multiple companies in the industry, which had a great competitivity between them which made it harder for a game to stand out between other similar games. When Andro Dunos came out the Genre of Shoot 'me up had already got into the market which meant that there were many games like Andro Dunos in the market. Andro Dunos didn't innovate as much as other shoot them up games did and had poor graphics in comparison to other games at that time, that's why, that's why Andro Dunos didn't have a big impact on the market when it came out.
 
