@@ -21,7 +21,7 @@ home, rear) weapon settings which the player can switch to at any moment of game
 of these weapons and of enemy ship dropped power-ups, must shoot their way through mobs of enemies and bosses
 to advance through levels and defeat the alien invaders of the Earth (wikipedia reference).
 
-![Andro Dunos](http://img2.game-oldies.com/sites/default/files/snaps/snk-neo-geo/androdun.png)
+![Andro Dunos](https://www.nosolobits.com/imagenes/juego/andro-dunos-neo-geo_2844015966.jpg)
 
 ***
 
