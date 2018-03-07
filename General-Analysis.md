@@ -21,7 +21,7 @@ Neo Geo MVS
 
 ![Neo Geo mvs](http://www.racketboy.com/images/mvs-models.png)
 
-Specs: 
+MVS Specs: 
   - CPU: MC68000 @ 12MHz
 
   - Sound:
