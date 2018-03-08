@@ -7,11 +7,13 @@ The **INTRO** is characterized by showcasing the logos of Neo Geo, SNK and Visco
 
 
 **_Sequence 1:_** After the introduction the player is taken to a **2 Player Gameplay**, after a certain amount of time, they are taken to the **Title**, and after another while we can see the **Player Ranking** list, all of this happens while the game invites the player to introduce a coin (except for the **Player Ranking** stage). After that, "**Player Ranking**" loops back to **2 Player Gameplay**, and these 3 stages will continue to appear as long as no coins are introduced.
+
 ![dragonborn](https://github.com/ofaura/Andro_Dunos/blob/master/3.jpg) ![returns](https://github.com/ofaura/Andro_Dunos/blob/master/4.jpg) ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/5.jpg)
 
 
 
 **_Sequence 2_**: If at any point during the loop a coin is introduced the game takes us to another "Title" screen (**Title: Start**), which differs from the previous since it doesn't invite player to introduce a coin, but instead it invites them to press the button to proceed to the next stage. If the button is pressed, the player proceeds to the next stage, if the player does nothing, the game will automatically proceed for them in 30 seconds. In the **Instructions** stage, the player is showed how to play the came, what buttons to press. This stage will end when the game is done explaining how to play or when the player presses a button to skip the instructions.
+
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/6.jpg) ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/7.jpg)
 
 
