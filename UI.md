@@ -6,7 +6,8 @@ The **INTRO** is characterized by showcasing the logos of Neo Geo, SNK and Visco
 ![omae wa](https://github.com/ofaura/Andro_Dunos/blob/master/1.jpg) ![S. of Caterina](https://github.com/ofaura/Andro_Dunos/blob/master/2.jpg)
 
 
-**_Sequence 1:_** After the introduction the player is taken to a **2 Player Gameplay**, after a certain amount of time, they are taken to the **Title**, and after another while we can see the **Player Ranking** list, all of this happens while the game invites the player to introduce a coin (except for the **Player Ranking** stage). After that, "**Player Ranking**" loops back to **2 Player Gameplay**, and these 3 stages will continue to appear as long as no coins are introduced.
+### Sequence 1
+After the introduction the player is taken to a **2 Player Gameplay**, after a certain amount of time, they are taken to the **Title**, and after another while we can see the **Player Ranking** list, all of this happens while the game invites the player to introduce a coin (except for the **Player Ranking** stage). After that, "**Player Ranking**" loops back to **2 Player Gameplay**, and these 3 stages will continue to appear as long as no coins are introduced.
 
 ![dragonborn](https://github.com/ofaura/Andro_Dunos/blob/master/3.jpg) ![returns](https://github.com/ofaura/Andro_Dunos/blob/master/4.jpg) ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/5.jpg)
 
