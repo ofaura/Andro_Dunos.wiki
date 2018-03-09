@@ -12,7 +12,7 @@ There is also the option of playing two persons at once.
 Stage 1: The Moon
 The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 2 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. Generally this level is an introduction to the game with predictable patterns and easy bosses. A straight-forward level 1.
 
-
+(s-> b)(b->m)(m->u)(u->s)
 
 ***
 
