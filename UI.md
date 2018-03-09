@@ -38,3 +38,4 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
 ## HUD Analysis
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
+![to life](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
