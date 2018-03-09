@@ -43,22 +43,26 @@ There is also the option of playing two persons at once.
 |  Image   |  24|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |  Image   |  25|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  27|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  28|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  29|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  30|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  31|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  32|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  33|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  34|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  35|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  36|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  37|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  38|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  39|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  40|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  41|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 ***
 
