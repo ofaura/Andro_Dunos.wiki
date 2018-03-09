@@ -15,10 +15,10 @@ There is also the option of playing two persons at once.
 
 #### Enemies
 
-|  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Movement  |  Special  |
-|----------|:-------------:|:-----:|:--------------:|:-------:|:-------:|:-------:|:----------:|----------:|
-|  Image   |  Silver spaceship        |  1   |  4   |  100  |  1  |  Up and down to thel eft of the screen  |  -  |
-|  Image   |  Round spaceship         |  1   |  1   |  100 |  1  |  up and down back and forward  |  -  |
+|  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
+|  Image   |  Silver spaceship        |  1    |  4             |  100   |  1   |  -  |
+|  Image   |  Round spaceship         |  1    |  1             |  100    |  1  |  -  |
 |  Image   |  Silver yellow spaceship |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
 |  Image   |  Green Spaceship         |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
 |  Image   |  Silver red spaceship    |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
