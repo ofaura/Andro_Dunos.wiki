@@ -17,7 +17,7 @@ After the introduction the player is taken to a **2 Player Gameplay**, after a c
 
 
 ### Sequence 2 
-If at any point during the loop a coin is introduced the game takes us to another "Title" screen (**Title: Start**), which differs from the previous since it doesn't invite player to introduce a coin, but instead it invites them to press the button to proceed to the next stage. If the button is pressed, the player proceeds to the next stage, if the player does nothing, the game will automatically proceed for them in 30 seconds. In the **Instructions** stage, the player is showed how to play the came, what buttons to press. This stage will end when the game is done explaining how to play or when the player presses a button to skip the instructions.
+If at any point during the loop a coin is introduced the game takes us to another "Title" screen (**Title: Start**), which differs from the previous since it doesn't invite player to introduce a coin, but instead it invites them to press the button to proceed to the next stage. If the button is pressed, the player proceeds to the next stage, if the player does nothing, the game will automatically proceed for them in 30 seconds. In the **Instructions** stage, the player is showed how to play the came, what buttons to press. This stage will end when the game is done explaining how to play or when the player presses a button to skip the instructions, after this a cutscene appears whuich can also be skiped.
 
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/6.jpg) ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/7.jpg)
 
