@@ -24,73 +24,73 @@ The first part, on the surface of the moon, has two special drops and one missil
 
 |  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
-|  Image   |  1 |  1   |  1   |  100  |  1,2,3,4,5,6,7  |  -  |
-|  Image   |  2 |  1   |  4-5 |  100  |  1,2,4,5,6  |  -  |
-|  Image   |  3 |  1   |  3   |  150  |  1,2,4,6  |  Special  |
-|  Image   |  4 |  1   |  4-5 |  150  |  1,4  |  Special  |
-|  Image   |  5 |  2   |  4   |  200  |  1,2,4,5  |  Special  |
-|  Image   |  6 |  1   |  4   |  100  |  1,2,4,6  |  Special  |
-|  Image   |  7 |  5   |  1   |  150  |  1,2,4  |  Special  |
-|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  Special  |
-|  Image   |  9 |  1   |  ?   |  200  |  1,2,4,6  |  Special  |
-|  Image   |  10|1 or 2|  3-7 |  200  |  1,4,5,6  |  Special  |
-|  Image   |  11|  10  |  1   |  500  |  1  |  Special  |
-|  Image   |  12|  2   |  3   |  100  |  1,2,4,5  |  Special  |
-|  Image   |  13|  2   |  4   |  200  |  1  |  Special  |
-|  Image   |  14|  1   |  4   |  150  |  1,4,5  |  Special  |
-|  Image   |  15|  40  |  1   |  2000  |  1  |  Special  |
-|  Image   |  16|  1   |  6   |  100  |  1  |  Special  |
-|  Image   |  17|  10  |  1   |  250  |  1,6  |  Special  |
-|  Image   |  18|  2   |  3   |  400  |  2,6  |  Special  |
-|  Image   |  19|  5   |  1   |  250  |  2  |  Special  |
-|  Image   |  20|  1   |  4-6 |  100  |  3  |  Special  |
-|  Image   |  21|  4   |  1   |  250  |  3  |  Special  |
-|  Image   |  22|  5   |  1   |  500  |  3  |  Special  |
-|  Image   |  23|  4   |  ?   |  200  |  3  |  Special  |
-|  Image   |  24|  1   |  ?   |  200  |  3  |  Special  |
-|  Image   |  25|  2   |  ?   |  150  |  -  |  Special  |
-|  Image   |  26|  10  |  1   |  -  |  3  |  Special  |
-|  Image   |  27|  4   |  ?   |  150  |  3  |  Special  |
-|  Image   |  28|  5   |  1   |  100  |  3  |  Special  |
-|  Image   |  29|  3   |  ?   |  200  |  3  |  Special  |
-|  Image   |  30|  5   |  1   |  -  |  3  |  Special  |
-|  Image   |  31|  5   |  3   |  200  |  3  |  Special  |
-|  Image   |  32|  3   |  1   |  320  |  3  |  Special  |
-|  Image   |  33|  4   |  2   |  -  |  3  |  Special  |
-|  Image   |  34|  5   |  9   |  200  |  3  |  Special  |
-|  Image   |  35|  1   |  6   |  100  |  3  |  Special  |
-|  Image   |  36|  6   |  2-4 |  600  |  4  |  Special  |
-|  Image   |  37|  1   |  4   |  100  |  4  |  Special  |
-|  Image   |  38|  1   |  4   |  200  |  4  |  Special  |
-|  Image   |  39|  2   |  ?   |  -  |  5  |  Special  |
-|  Image   |  40|  2   |  ?   |  -  |  5,6  |  Special  |
-|  Image   |  41|  3   |  4   |  100  |  5,6  |  Special  |
-|  Image   |  42|  6   |  ?   |  -  |  5  |  Special  |
-|  Image   |  43|  2   |  ?   |  200  |  5  |  Special  |
-|  Image   |  44|  10  |  1   |  100  |  5  |  Special  |
-|  Image   |  45|  2   |  4   |  -  |  5  |  Special  |
-|  Image   |  46|  1   |  ?   |  50  |  5,6  |  Special  |
-|  Image   |  47|  30  |  5   |  150  |  5,6  |  Special  |
-|  Image   |  48|  3   |  4   |  -  |  5  |  Special  |
-|  Image   |  49|  10  |  2   |  -  |  6  |  Special  |
-|  Image   |  50|  15  |  1   |  800  |  1,2  |  Special  |
-|  Image   |  51|  10  |  1   |  0  |  6  |  Special  |
-|  Image   |  52|  5   |  1   |  l200  |  6  |  Special  |
-|  Image   |  53|  10  |  2   |  1000  |  6  |  Special  |
-|  Image   |  54|  5   |  6   |  200  |  6  |  Special  |
-|  Image   |  55|  5   |  4   |  -  |  6  |  Special  |
-|  Image   |  56|  6   |  1   |  300  |  1,2,6  |  Special  |
-|  Image   |  57|  8   |  1   |  -   |  1,2,4  |  Special  |
-|  Image   |  58|  2   |  1   |  200  |  1,2,4,5,6  |  Special  |
-|  Image   |  59|  5   |  1   |  400  |  1,4  |  Special  |
-|  Image   |  60|  3   |  1   |  400  |  1,2  |  Special  |
-|  Image   |  61|  10  |  1   |  1200  |  1  |  Special  |
-|  Image   |  62|  7   |  1   |  350  |  2,6  |  Special  |
-|  Image   |  63|  2   |  1   |  0  |  2  |  Special  |
-|  Image   |  64|  2   |  1   |  200  |  2  |  Special  |
-|  Image   |  65|  -   |  1   |  800  |  4  |  Special  |
-|  Image   |  66|  20  |  ?   |  -  |  5  |  Special  |
-|  Image   |  67|  5   |  1   |  500  |  6  |  Special  |
+|  Image   |  1 |  1   |  1   |  100  |  1,2,3,4,5,6,7  |  leaves power up  |
+|  Image   |  2 |  1   |  4-5 |  100  |  1,2,4,5,6  |  no ranged attack  |
+|  Image   |  3 |  1   |  3   |  150  |  1,2,4,6  |  -  |
+|  Image   |  4 |  1   |  4-5 |  150  |  1,4  |  -  |
+|  Image   |  5 |  2   |  4   |  200  |  1,2,4,5  |  -  |
+|  Image   |  6 |  1   |  4   |  100  |  1,2,4,6  |  -  |
+|  Image   |  7 |  5   |  1   |  150  |  1,2,4  |  -  |
+|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  2 missile  |
+|  Image   |  9 |  1   |  ?   |  200  |  1,2,4,6  |  -  |
+|  Image   |  10|1 or 2|  3-7 |  200  |  1,4,5,6  |  -  |
+|  Image   |  11|  10  |  1   |  500  |  1  |  -  |
+|  Image   |  12|  2   |  3   |  100  |  1,2,4,5  |  -  |
+|  Image   |  13|  2   |  4   |  200  |  1  |  -  |
+|  Image   |  14|  1   |  4   |  150  |  1,4,5  |  no ranged attack  |
+|  Image   |  15|  40  |  1   |  2000  |  1  |  summons enemies  |
+|  Image   |  16|  1   |  6   |  100  |  1  |  -  |
+|  Image   |  17|  10  |  1   |  250  |  1,6  |  -  |
+|  Image   |  18|  2   |  3   |  400  |  2,6  |  -  |
+|  Image   |  19|  5   |  1   |  250  |  2  |  -  |
+|  Image   |  20|  1   |  4-6 |  100  |  3  |  no ranged attack  |
+|  Image   |  21|  4   |  1   |  250  |  3  |  no ranged attack  |
+|  Image   |  22|  5   |  1   |  500  |  3  |  no ranged attack  |
+|  Image   |  23|  4   |  ?   |  200  |  3  |  no ranged attack  |
+|  Image   |  24|  1   |  ?   |  200  |  3  |  no ranged attack  |
+|  Image   |  25|  2   |  ?   |  150  |  -  |  no ranged attack  |
+|  Image   |  26|  10  |  1   |  -  |  3  |  no ranged attack |
+|  Image   |  27|  4   |  ?   |  150  |  3  |  no ranged attack  |
+|  Image   |  28|  5   |  1   |  100  |  3  |  tongue attack  |
+|  Image   |  29|  3   |  ?   |  200  |  3  |  no ranged attack  |
+|  Image   |  30|  5   |  1   |  -  |  3  |  -  |
+|  Image   |  31|  5   |  3   |  200  |  3  |  no ranged attack  |
+|  Image   |  32|  3   |  1   |  320  |  3  |  -  |
+|  Image   |  33|  4   |  2   |  -  |  3  |  -  |
+|  Image   |  34|  5   |  9   |  200  |  3  |  no ranged attack  |
+|  Image   |  35|  1   |  6   |  100  |  3  |  no ranged attack  |
+|  Image   |  36|  6   |  2-4 |  600  |  4  |  -  |
+|  Image   |  37|  1   |  4   |  100  |  4  |  no ranged attack  |
+|  Image   |  38|  1   |  4   |  200  |  4  |  no ranged attack, summoned  |
+|  Image   |  39|  2   |  ?   |  -  |  5  |  no ranged attack  |
+|  Image   |  40|  2   |  ?   |  -  |  5,6  |  no ranged attack  |
+|  Image   |  41|  3   |  4   |  100  |  5,6  |  -  |
+|  Image   |  42|  6   |  ?   |  -  |  5  |  -  |
+|  Image   |  43|  2   |  ?   |  200  |  5  |  no ranged attack  |
+|  Image   |  44|  10  |  1   |  100  |  5  |  -  |
+|  Image   |  45|  2   |  4   |  -  |  5  |  no ranged attack  |
+|  Image   |  46|  1   |  ?   |  50  |  5,6  |  moves to character  |
+|  Image   |  47|  30  |  5   |  150  |  5,6  |  -  |
+|  Image   |  48|  3   |  4   |  -  |  5  |  summoned  |
+|  Image   |  49|  10  |  2   |  -  |  6  |  -  |
+|  Image   |  50|  15  |  1   |  800  |  1,2  |  -  |
+|  Image   |  51|  10  |  1   |  0  |  6  |  extends from underneath, unkillable, no ranged attack  |
+|  Image   |  52|  5   |  1   |  l200  |  6  |  drills vertically  |
+|  Image   |  53|  10  |  2   |  1000  |  6  |  -  |
+|  Image   |  54|  5   |  6   |  200  |  6  |  -  |
+|  Image   |  55|  5   |  4   |  -  |  6  |  summoned  |
+|  Image   |  56|  6   |  1   |  300  |  1,2,6  |  -  |
+|  Image   |  57|  8   |  1   |  -   |  1,2,4  |  summons enemies  |
+|  Image   |  58|  2   |  1   |  200  |  1,2,4,5,6  |  -  |
+|  Image   |  59|  5   |  1   |  400  |  1,4  |  -  |
+|  Image   |  60|  3   |  1   |  400  |  1,2  |  -  |
+|  Image   |  61|  10  |  1   |  1200  |  1  |  -  |
+|  Image   |  62|  7   |  1   |  350  |  2,6  |  -  |
+|  Image   |  63|  2   |  1   |  0  |  2  |  -  |
+|  Image   |  64|  2   |  1   |  200  |  2  |  -  |
+|  Image   |  65|  -   |  1   |  800  |  4  |  -  |
+|  Image   |  66|  20  |  ?   |  -  |  5  |  -  |
+|  Image   |  67|  5   |  1   |  500  |  6  |  -  |
 |  Image   |  68|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 ***
