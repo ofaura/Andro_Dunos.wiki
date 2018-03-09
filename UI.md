@@ -39,3 +39,4 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 ## HUD Analysis
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
+![2 tired 4 this shit](https://github.com/ofaura/Andro_Dunos/blob/master/Super%20%26%202P%20copy.jpg)
