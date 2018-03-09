@@ -17,72 +17,72 @@ There is also the option of playing two persons at once.
 
 |  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
-|  Image   |  1 |  1    |  4   |  100   |  1   |  -  |
-|  Image   |  2 |  1    |  1   |  100    |  1  |  -  |
-|  Image   |  3 |  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  4 |  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  5 |  2   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  6 |  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  7 |  5   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  8 |  3   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  9 |  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  10|  1 or 2   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  11|  10   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  12|  2   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  13|  2   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  14|  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  15|  40   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  16|  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  17|  10   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  18|  2   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  19|  5   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  20|  1   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  21|  4   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  22|  5   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  23|  4   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  24|  1   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  25|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  26|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  27|  4   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  28|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  29|  3   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  30|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  31|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  32|  3   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  33|  4   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  34|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  35|  1   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  36|  6   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  37|  1   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  38|  1   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  39|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  40|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  41|  3   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  42|  6   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  43|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  44|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  45|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  46|  1   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  47|  30   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  48|  3   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  49|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  50|  15   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  51|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  52|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  53|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  54|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  55|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  56|  6   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  57|  8   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  58|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  59|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  60|  3   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  61|  10   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  62|  7   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  63|  2   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  64|  -   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  65|  20   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |  66|  5   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  1 |  1   |  1   |  Score  |  1  |  -  |
+|  Image   |  2 |  1   |  4-5 |  Score  |  1  |  -  |
+|  Image   |  3 |  1   |  3   |  Score  |  1  |  Special  |
+|  Image   |  4 |  1   |  4-5 |  Score  |  1  |  Special  |
+|  Image   |  5 |  2   |  4   |  Score  |  1  |  Special  |
+|  Image   |  6 |  1   |  4   |  Score  |  1  |  Special  |
+|  Image   |  7 |  5   |  1   |  Score  |  1  |  Special  |
+|  Image   |  8 |  3   |  2-3 |  Score  |  1  |  Special  |
+|  Image   |  9 |  1   |  ?   |  Score  |  1  |  Special  |
+|  Image   |  10|1 or 2|  3-7 |  Score  |  1  |  Special  |
+|  Image   |  11|  10  |  1   |  Score  |  1  |  Special  |
+|  Image   |  12|  2   |  3   |  Score  |  1  |  Special  |
+|  Image   |  13|  2   |  4   |  Score  |  1  |  Special  |
+|  Image   |  14|  1   |  4   |  Score  |  1  |  Special  |
+|  Image   |  15|  40  |  1   |  Score  |  1  |  Special  |
+|  Image   |  16|  1   |  6   |  Score  |  1  |  Special  |
+|  Image   |  17|  10  |  1   |  Score  |  1  |  Special  |
+|  Image   |  18|  2   |  3   |  Score  |  1  |  Special  |
+|  Image   |  19|  5   |  1   |  Score  |  1  |  Special  |
+|  Image   |  20|  1   |  4-6 |  Score  |  1  |  Special  |
+|  Image   |  21|  4   |  1   |  Score  |  1  |  Special  |
+|  Image   |  22|  5   |  1   |  Score  |  1  |  Special  |
+|  Image   |  23|  4   |  ?   |  Score  |  1  |  Special  |
+|  Image   |  24|  1   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  25|  2   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  10  |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  27|  4   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  28|  5   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  29|  3   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  30|  5   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  31|  5   |  3   |  Score  |  Stage  |  Special  |
+|  Image   |  32|  3   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  33|  4   |  2   |  Score  |  Stage  |  Special  |
+|  Image   |  34|  5   |  9   |  Score  |  Stage  |  Special  |
+|  Image   |  35|  1   |  6   |  Score  |  Stage  |  Special  |
+|  Image   |  36|  6   |  2-4 |  Score  |  Stage  |  Special  |
+|  Image   |  37|  1   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  38|  1   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  39|  2   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  40|  2   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  41|  3   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  42|  6   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  43|  2   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  44|  10  |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  45|  2   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  46|  1   |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  47|  30  |  5   |  Score  |  Stage  |  Special  |
+|  Image   |  48|  3   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  49|  10  |  2   |  Score  |  Stage  |  Special  |
+|  Image   |  50|  15  |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  51|  10  |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  52|  5   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  53|  10  |  2   |  Score  |  Stage  |  Special  |
+|  Image   |  54|  5   |  6   |  Score  |  Stage  |  Special  |
+|  Image   |  55|  5   |  4   |  Score  |  Stage  |  Special  |
+|  Image   |  56|  6   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  57|  8   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  58|  2   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  59|  5   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  60|  3   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  61|  10  |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  62|  7   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  63|  2   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  64|  -   |  1   |  Score  |  Stage  |  Special  |
+|  Image   |  65|  20  |  ?   |  Score  |  Stage  |  Special  |
+|  Image   |  66|  5   |  1   |  Score  |  Stage  |  Special  |
 |  Image   |  67|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 ***
