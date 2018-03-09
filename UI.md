@@ -40,3 +40,4 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
 ![2 tired 4 this shit](https://github.com/ofaura/Andro_Dunos/blob/master/Super%20%26%202P%20copy.jpg)
+![farewell and adieu to you spanish ladies](https://github.com/ofaura/Andro_Dunos/blob/master/all%20weapons%20T4%20copy.jpg)
