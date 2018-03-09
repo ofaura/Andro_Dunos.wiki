@@ -39,7 +39,7 @@ There is also the option of playing two persons at once.
 |  Image   |  20|  1   |  4-6 |  Score  |  3  |  Special  |
 |  Image   |  21|  4   |  1   |  Score  |  3  |  Special  |
 |  Image   |  22|  5   |  1   |  Score  |  3  |  Special  |
-|  Image   |  23|  4   |  ?   |  Score  |    |  Special  |
+|  Image   |  23|  4   |  ?   |  Score  |  3  |  Special  |
 |  Image   |  24|  1   |  ?   |  Score  |  3  |  Special  |
 |  Image   |  25|  2   |  ?   |  Score  |  -  |  Special  |
 |  Image   |  26|  10  |  1   |  Score  |  3  |  Special  |
