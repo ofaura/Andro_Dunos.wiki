@@ -46,7 +46,19 @@ There is also the option of playing two persons at once.
 |  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 ***
 
