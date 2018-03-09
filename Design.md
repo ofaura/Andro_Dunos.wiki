@@ -13,10 +13,12 @@ There is also the option of playing two persons at once.
 
 ### Gameplay
 
-|  Image   |      Name     |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
+#### Enemies
+
+|  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
 |----------|:-------------:|:-----:|:--------------:|:-------:|:-------:|:-------:|:----------:|----------:|
-|  Image   |      Name     |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
-|  Image   |      Name     |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
+|  Image   |  Silver spaceship |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
+|  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
 |  Image   |      Name     |  Hp   |  Nº of units   |  Score  |  Drops  |  Stage  |  Movement  |  Special  |
 
 ***
