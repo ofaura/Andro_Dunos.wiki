@@ -31,7 +31,7 @@ The first part, on the surface of the moon, has two special drops and one missil
 |  Image   |  5 |  2   |  4   |  200  |  1,2,4,5  |  Special  |
 |  Image   |  6 |  1   |  4   |  100  |  1,2,4,6  |  Special  |
 |  Image   |  7 |  5   |  1   |  150  |  1,2,4  |  Special  |
-|  Image   |  8 |  3   |  2-3 |  200 missile + 300  |  1,2,4,5,6  |  Special  |
+|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  Special  |
 |  Image   |  9 |  1   |  ?   |  200  |  1,2,4,6  |  Special  |
 |  Image   |  10|1 or 2|  3-7 |  200  |  1,4,5,6  |  Special  |
 |  Image   |  11|  10  |  1   |  500  |  1  |  Special  |
