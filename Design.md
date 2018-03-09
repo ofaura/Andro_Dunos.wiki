@@ -17,32 +17,35 @@ There is also the option of playing two persons at once.
 
 |  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
-|  Image   |  Silver spaceship        |  1    |  4             |  100   |  1   |  -  |
-|  Image   |  Round spaceship         |  1    |  1             |  100    |  1  |  -  |
-|  Image   |  Silver yellow spaceship |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  Green Spaceship         |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  Silver red spaceship    |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  brown silver spaceship  |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  Tank spaceship          |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  moving turret           |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  missile spaceship       |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  small spaceship         |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  line spaceship          |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  worm                    |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  super green spaceship   |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  small turret            |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  big turret              |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  red spaceship           |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  bigger spaceship        |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  smallest  spaceship     |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  Ground enemy            |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  Extensible turret       |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  robotic spaceship       |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  very small spaceship    |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |  boss 1                  |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
-|  Image   |      Name                |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |      Name                |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
-|  Image   |      Name                |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  1 |  1    |  4             |  100   |  1   |  -  |
+|  Image   |  2 |  1    |  1             |  100    |  1  |  -  |
+|  Image   |  3 |  1   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  4 |  1   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  5 |  2   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  6 |  1   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  7 |  5   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  8 |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  9 |  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  10|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  11|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  12|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  13|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  14|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  15|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  16|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  17|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  18|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  19|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  20|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  21|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  22|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  23|  Hp   |  Nº of units   |  Score  |  1  |  Special  |
+|  Image   |  24|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  25|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
+|  Image   |  26|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 
 ***
