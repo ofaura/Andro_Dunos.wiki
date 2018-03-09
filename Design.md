@@ -9,6 +9,11 @@ There is also the option of playing two persons at once.
 
 ### Analyisis of each level
 
+Stage 1: The Moon
+part 1: 2 S 1 M 3 Bon. (s-> b)(b->m)(m->u)(u->s)
+part 2 (underground): 1 U 1 B 2 bon
+part 3: 1 S 1 bon
+
 ***
 
 ### Gameplay
