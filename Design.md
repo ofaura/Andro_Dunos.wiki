@@ -80,10 +80,11 @@ There is also the option of playing two persons at once.
 |  Image   |  61|  10  |  1   |  Score  |  1  |  Special  |
 |  Image   |  62|  7   |  1   |  Score  |  2,6  |  Special  |
 |  Image   |  63|  2   |  1   |  Score  |  2  |  Special  |
-|  Image   |  64|  -   |  1   |  Score  |  2  |  Special  |
-|  Image   |  65|  20  |  ?   |  Score  |  4  |  Special  |
-|  Image   |  66|  5   |  1   |  Score  |  5  |  Special  |
-|  Image   |  67|  Hp   |  Nº of units   |  6  |  Stage  |  Special  |
+|  Image   |  64|  2   |  1   |  Score  |  2  |  Special  |
+|  Image   |  65|  -   |  1   |  Score  |  4  |  Special  |
+|  Image   |  66|  20  |  ?   |  Score  |  5  |  Special  |
+|  Image   |  67|  5   |  1   |  Score  |  6  |  Special  |
+|  Image   |  68|  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 
 ***
 
