@@ -36,11 +36,38 @@ All Boosts that can be found in the level, are found in this order.
    - S Unit
    - BM Unit
 
-**Stage 2 - **
+**Stage 2 - Mechanized Unit**
 
+This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss
+
+     The difficulty: Initially the level is relatively difficult, with the enemies coming
+     from behind, they can surprise you and catch you off guard. But even If you are
+     paying attention looking out for enemies on the front and on the back at the
+     same time can be problematic. Once we enter the elveator this problem becomes
+     greater since they are attacking from everywhere. However, if in the elevator you
+     stand near the floor the front and the back shoots wont hit you, meaning that you
+     will only have to worry about the top and bottom shots. The mini-boss is a little
+     difficult, but if you stick close to it becomes easier. After that, the enemies
+     that are left are varied, and therefor tough. The Stage Boss isn't that hard as long
+     as you don't stay within the sight of its main gun (not in the same y position as
+     the main gun).
 
 
 All Boosts that can be found in the level, are found in this order.
+   - S Unit
+   - BM Unit
+   - M Unit
+   - U Unit
+   - 3 BM Units
+   - B Unit
+   - 2 BM Unit
+   - S Unit
+   - BM UNit
+   - M Unit
+
+**Stage 3 -**
+
+
 
 **Stage 5 – Meteorite**
 
