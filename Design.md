@@ -13,6 +13,7 @@ There is also the option of playing two persons at once.
 
 The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 3 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. 
 
+
      The difficult: Generally this level is an introduction to the game with predictable
      patterns and easy bosses. A straight-forward level 1.
 
@@ -23,9 +24,10 @@ It takes place in outer space, with multiple meteorites which you either have to
  
      The difficulty: It is high since the screen is littered with multiple enemies
      attacking from multiple angles, furthermore at various segments you are practically
-     required to doge since there are too many objects on screen. The difficulty only worsens
-     since there are 2 mini-bosses. Despite all of this, the main Boss' patterns aren't that
-     difficult to learn and once you memorize them it is relatively easy to doge its attacks.
+     required to doge since there are too many objects on screen attempting to kill you.
+     The difficulty only worsens since there are 2 mini-bosses. Despite all of this,
+     the main Boss' patterns aren't that difficult to learn and once you memorize them
+     it is relatively easy to doge its attacks.
 
 All Boosts that can be found in the level, are found in this order.
    - 2 S Units
@@ -41,7 +43,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 6 – Secret Base**
 
-This stage take place in a Secret Base, what appears to be underground. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After that the enemy of a line of ball spikes that rotate After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears and we leave the underground base, and find what appears to be a city(we know this through the background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves. After that the only thing left to do is to go  forward until you arrive to the boss, although on the way there a very powerful enemy appears in order to stop you.
+This stage take place in a Secret Base, that appears to be underground. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After that the enemy of a line of ball spikes that rotate After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears and we leave the underground base, and find what appears to be a city(we know this through the background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves. After that the only thing left to do is to go  forward until you arrive to the boss, although on the way there a very powerful enemy appears in order to stop you.
 
      The difficulty: The difficulty is pretty high. At the beginning you must deal with the
      problem of fighting multiple enemies while trying to avoid hitting the ground or ceiling,
