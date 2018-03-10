@@ -21,7 +21,6 @@ The game starts on the surface of the moon and we take on many enemies (the surf
      The Stage Boss though, is one of the easiest ones.
 
 
-
 All Boosts that can be found in the level, are found in this order.
    - BM Unit
    - S Unit
@@ -65,9 +64,28 @@ All Boosts that can be found in the level, are found in this order.
    - BM UNit
    - M Unit
 
-**Stage 3 -**
+**Stage 3 - Alien**
+
+The stage is by far the most straight forward stage in the entire game, you are inside some sort of alien place (with a ceiling and floor, which can kill you if touched). However, despite of the amount it only moving horizontally and forward, in this stage all enemies are unique, and there is a large variety of them coming from multiple places(primarily from the front though). Past all the enemies we find the final boss.
+
+     The difficulty: There isn't too much to say about it, but it is pretty difficult.
+     Enemies coming from multiple sides, even if they primarily come from the front,
+     the variety of enemies and their unique patterns can also prove difficult to
+     overcome. However, the stage Boss is somewhat lackluster and the map itself
+     isn't too difficult to travers.
 
 
+All Boosts that can be found in the level, are found in this order.
+   - U Unit
+   - 4 BM Units
+   - B Unit
+   - BM Unit
+   - S Unit
+   - BM Unit
+   - S Unit
+   - M Unit
+   - BM Unit
+   - U Unit
 
 **Stage 5 – Meteorite**
 
@@ -79,6 +97,7 @@ It takes place in outer space, with multiple meteorites which you either have to
      The difficulty only worsens since there are 2 mini-bosses. Despite all of this,
      the main Boss' patterns aren't that difficult to learn and once you memorize them
      it is relatively easy to doge its attacks.
+
 
 All Boosts that can be found in the level, are found in this order.
    - 2 S Units
@@ -106,7 +125,6 @@ This stage take place in a Secret Base, that appears to be underground. From sli
      missiles. Due to this the overall difficulty of the stage constant. The Final Boss
      is more difficult than the previous one since, the attack are difficult to dodge unless
      you know the exact patterns
-   
 
 
 All Boosts that can be found in the level, are found in this order.
@@ -138,7 +156,6 @@ As you start the stage you approach the ground and enemies appear form your fron
      to get through provided you are careful). The Final Boss' dificulty is hard, it is
      incredibly difficult to doge the attack of the flying object surrounding it. Even when
      only the core is left, it can still manage to kill you a few times.
-
 
 
 All Boosts that can be found in the level, are found in this order.
