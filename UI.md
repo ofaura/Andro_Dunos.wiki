@@ -38,9 +38,13 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
 ## HUD Analysis
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
-- Blue: In this area we have all of each player's information in order to play the game properly
-- Red: Indicates the High Score achieved by other players. However if no player has achieved more than 100,000 points then 
-       the high score's default is 100,000.
+  - Blue: In this area we have all of each player's information in order to play the game properly
+  - Red: Indicates the High Score achieved by other players. However if no player has achieved more than 100,000 points then 
+         the high score's default is 100,000.
+  - Green: Indicates the amount of credits left: These are used once you die three times or you want a second player. More 
+           coins can always be added at any point
+
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
+
 ![2 tired 4 this shit](https://github.com/ofaura/Andro_Dunos/blob/master/Super%20%26%202P%20copy.jpg)
 ![farewell and adieu to you spanish ladies](https://github.com/ofaura/Andro_Dunos/blob/master/all%20weapons%20T4%20copy.jpg)
