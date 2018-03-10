@@ -38,6 +38,7 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
 ## HUD Analysis
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
+
     Blue: In this area we have all of each player's information in order to play the game properly.
 
     Red: Indicates the High Score achieved by other players. However if no player has achieved more than 100,000 points then 
