@@ -13,7 +13,7 @@ All stages have 7 BM
 
 **Stage 1 - The Moon**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/Kakaroto.jpg)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/1-S.jpg)
 
 The game starts on the surface of the moon and we take on many enemies (the surface of the floor causes death) that are pretty straightforward. Afterwards, we go underground (vertically) and we take on a somewhat greater variety of enemies, and he also start moving through this under ground cave diagonally on some ways and vertically on others (touching the "ceiling" causes death). After that we go back to the surface and end up facing the Stage Boss
 
@@ -39,7 +39,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 2 - Mechanized Unit**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.JPG)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/2-S.jpg)
 
 This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss
 
@@ -95,7 +95,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 4 - Caven**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.JPG)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/4-S.jpg)
 
 This stage takes place underground, and it is relatively straightforward. But, it isn't entirely so, the floor and the ceiling (which you can crash on) are sometimes removed and at one point occasionally move. After that you face off with them mini Boss. Then you Proceed to take on more enemies, which are varied, and well-placed to finally take the Stage Boss.
 
@@ -123,7 +123,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 5 – Meteorite**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.JPG)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/5-S.jpg)
 
 It takes place in outer space, with multiple meteorites which you either have to dodge or destroy if you don’t want to die. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. The indestructible meteorites are replaced once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors. After that second mini-boss appears the meteorites disappear for the remainder of the stage. After the death of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. Aside from dying form colliding with enemies, doing so with the metorites is the only other way to die from collisions in this stage 
  
@@ -149,7 +149,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 6 – Secret Base**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.JPG)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/6-S.jpg)
 
 This stage take place in a Secret Base, that appears to be underground. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After that the enemy of a line of ball spikes that rotate After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears and we leave the underground base, and find what appears to be a city(we know this through the background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves. After that the only thing left to do is to go  forward until you arrive to the boss, although on the way there a very powerful enemy appears in order to stop you.
 
@@ -181,7 +181,7 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 7 – Core + Final Boss**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.JPG)
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/7-S.jpg)
 
 As you start the stage you approach the ground and enemies appear form your front and from the ground. During this segment, the multiple enemies are rather similar, not much variety. However, this does not last for long since the path traveled stops being exclusively horizontal and starts being being diagonal too. On top of that you go indoors meaning that know a roof will appear. Once inside, the enemies become much more varied. After traveling inside for a while you find the boss (the Core). However, once the boss is defeated, the stage isn't over since after that you must travel further going through some sort of tunnels with doors that open and close, and also some moving scenery (all of this without any enemies to attack). After going through you end up outside and must face the final boss. Once inside is can be really easy to die due to the collisions/crashing with the floor/ceiling/doors.
 
