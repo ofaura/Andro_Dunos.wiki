@@ -27,7 +27,7 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 
 ### The Team
 
-![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/team.jpg?raw=true)
+![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/images/team.jpg?raw=true)
 
 * Art/Design: [Jacobo Galofré](https://github.com/sherzock)
 * Programmer: [Gerard Albarrán](https://github.com/GAPIntoTheGame)
