@@ -1,5 +1,5 @@
 ## Andro Dunos
-![Andro Dunos' Logo](https://images.launchbox-app.com/1b31ea55-daea-4daf-ae7e-a91745dc30e4.png)
+![couldn't load image](https://images.launchbox-app.com/1b31ea55-daea-4daf-ae7e-a91745dc30e4.png)
 * [The Game](#the-game)
 * [The Team](#the-team)
 * [Index](#index)
@@ -21,13 +21,13 @@ home, rear) weapon settings which the player can switch to at any moment of game
 of these weapons and of enemy ship dropped power-ups, must shoot their way through mobs of enemies and bosses
 to advance through levels and defeat the alien invaders of the Earth (wikipedia reference).
 
-![Andro Dunos](https://www.nosolobits.com/imagenes/juego/andro-dunos-neo-geo_2844015966.jpg)
+![couldn't load image](https://www.nosolobits.com/imagenes/juego/andro-dunos-neo-geo_2844015966.jpg)
 
 ***
 
 ### The Team
 
-![Team Photo couldn't load](https://github.com/ofaura/Andro_Dunos/blob/master/images/team.jpg?raw=true)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/team.jpg?raw=true)
 
 * Art/Design: [Jacobo Galofré](https://github.com/sherzock)
 * Programmer: [Gerard Albarrán](https://github.com/GAPIntoTheGame)
