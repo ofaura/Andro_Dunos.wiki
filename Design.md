@@ -39,6 +39,8 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 2 - Mechanized Unit**
 
+![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/hohoho.jpg)
+
 This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss
 
      The difficulty: Initially the level is relatively difficult, with the enemies coming
