@@ -70,6 +70,31 @@ All Boosts that can be found in the level, are found in this order.
    - 3 BM Unit
    - U Unit
 
+**Stage 7 – Core + Final Boss**
+
+As you start the stage you approach the ground and enemies appear form your front and from the ground. During this segment, the multiple enemies are rather similar, not much variety. However, this does not last for long since the path traveled stops being exclusively horizontal and starts being being diagonal too. On top of that you go indoors meaning that know a roof will appear. Once inside, the enemies become much more varied. After traveling inside for a while you find the boss (the Core). However, once the boss is defeated, the stage isn't over since after that you must travel further going through some sort of tunnels with doors that open and close, and also some moving scenery (all of this without any enemies to attack). After going through you end up outside and must face the final boss. Once inside is can be really easy to die due to the collisions/crashing with the floor/ceiling/doors.
+
+     The difficulty: During the first segment the difficulty isn't too great, since the number
+     of enemies isn't varied and the enemies themselves aren't relatively hard, you aren't
+     going to die much. However, once you are indoors this changes, specially with the enemy
+     situated on the diagonal floor(going down) which is hard to hit. On top of this the
+     closed space and varied and multiple enemies are hard too beat. However, the stage Boss
+     (aka the Core) is easily the easiest Boss to defeat, it is entirely possible to defeat
+     it without dying once. However, the boss being easy is a trap! Since after that you
+     must go through the tunnels and face the Final Boss (the tunnels aren't too difficult
+     to get through provided you are careful). The Final Boss' dificulty is hard, it is
+     incredibly difficult to doge the attack of the flying object surrounding it. Even when
+     only the core is left, it can still manage to kill you a few times.
+
+   - B Unit
+   - 2 S Units
+   - 3 BM Units
+   - M Unit
+   - 2 BM Units
+   - S Unit
+   - 2 Bm units
+   - BM
+
 (s-> b)(b->m)(m->u)(u->s)
 
 #### Enemies
