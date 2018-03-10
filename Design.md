@@ -13,11 +13,12 @@ All stages have 7 BM
 
 **Stage 1 - The Moon**
 
-The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 3 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. 
+The game starts on the surface of the moon and we take on many enemies (the surface of the floor causes death) that are pretty straightforward. Afterwards, we go underground (vertically) and we take on a somewhat greater variety of enemies, and he also start moving through this under ground cave diagonally on some ways and vertically on others (touching the "ceiling" causes death). After that we go back to the surface and end up facing the Stage Boss
 
-
-     The difficult: Generally this level is an introduction to the game with predictable
-     patterns and easy bosses. A straight-forward level 1.
+     The difficult: The difficulty ins't hard, specially at the beginning and at the
+     end when we are at the surface off the moon. However, the difficulty increases
+     when underground, with better strategical placement end variety off enemies.
+     The Stage Boss though, is one of the easiest ones.
 
 
 
