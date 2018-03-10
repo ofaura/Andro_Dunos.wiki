@@ -1,6 +1,6 @@
 ## Workflow of Menus
 
-![lol](https://github.com/ofaura/Andro_Dunos/blob/master/Project1_VS/UI%20Workflow.jpg)
+![lol](https://github.com/ofaura/Andro_Dunos/blob/master/images/UI%20Workflow.jpg)
 
 
 
