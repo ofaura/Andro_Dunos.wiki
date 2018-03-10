@@ -20,14 +20,14 @@ The first part, on the surface of the moon, has two special drops and one missil
 
 |  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
-|  Image   |  1 |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  leaves power up  |
+|  Image   |  1 |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  drops power up  |
 |  Image   |  2 |  1   |  4-5 |  100 |  1,2,4,5,6  |  no ranged attack  |
 |  Image   |  3 |  1   |  3   |  150 |  1,2,4,6  |  -  |
 |  Image   |  4 |  1   |  4-5 |  150 |  1,4  |  -  |
 |  Image   |  5 |  2   |  4   |  200 |  1,2,4,5  |  -  |
 |  Image   |  6 |  1   |  4   |  100 |  1,2,4,6  |  -  |
 |  Image   |  7 |  5   |  1   |  150 |  1,2,4  |  -  |
-|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  2 missile  |
+|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  2 rockets  |
 |  Image   |  9 |  1   |  ?   |  200 |  1,2,4,6  |  -  |
 |  Image   |  10|1 or 2|  3-7 |  200 |  1,4,5,6  |  -  |
 |  Image   |  11|  10  |  1   |  500 |  1  |  -  |
@@ -99,6 +99,19 @@ The first part, on the surface of the moon, has two special drops and one missil
 |  Image   |  30   |  Score  |  5  |  when inside the rock turns invulnerable  |
 |  Image   |  30   |  Score  |  5  |  summons enemies  |
 |  Image   |  100  |  Score  |  6  |  bullets will go for the character  |
+
+#### Bosses
+
+|  Image   |  Hp   |  Score  |Stage|
+|----------|:-----:|:-------:|:---:|
+|  Image   |  50   |  20000  |  1  |
+|  Image   |  60   |  40000  |  2  |
+|  Image   |  100  |  Score  |  3  |
+|  Image   |  120  |  40000  |  4  |
+|  Image   |  100  |  Score  |  5  |
+|  Image   |  150  |  70000  |  6  |
+|  Image   |  70   |  30000  |  7  |
+|  Image   |  210  |  200000 |  8  |
 
 ***
 
