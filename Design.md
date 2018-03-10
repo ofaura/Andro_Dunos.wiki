@@ -11,9 +11,12 @@ There is also the option of playing two persons at once.
 
 Each level has 7 bonus multipliers
 
-Stage 1: The Moon
+**Stage 1 - The Moon**
 The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 3 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. Generally this level is an introduction to the game with predictable patterns and easy bosses. A straight-forward level 1.
 
+
+**Stage 5 – Metiorite**
+It starts in outer space, with múltiple metiorites which you either have to dodge or destroy if you don’t want to die. At the begining of the stage we can esaily find 1 S drop, after that an M drop. Further down the line, the vast amount of destroyable metiorites disapear and are replaces by a few big understructable metiorites and enemies. At this point a singe U drops, past this abonus mutliplier appears on the stage. A bit later a B unit is droped, right at the time when the big indestructible metiories are replaces once again with the smaller, detroyable more freqüent ones, with the diference form before being that enemies still remain, making this segment harder. Once the smalle metiorite segment ends, a mini-boss apears alongisde ground reinforcements
 (s-> b)(b->m)(m->u)(u->s)
 
 #### Enemies
