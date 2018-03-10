@@ -22,12 +22,18 @@ The first part, on the surface of the moon, has two special drops and one missil
 
 
 All Boosts that can be found in the level, are found in this order.
-   - 2 S Units
-   - 3 BM Units
-   - U Units
-   - 3 BM Units
-   - 1 S Unit
-   - 1 BM Unit
+   - BM Unit
+   - S Unit
+   - BM Unit
+   - S Unit
+   - M Unit
+   - BM Unit
+   - U Unit
+   - BM Unit
+   - B unit
+   - 2 BM Units
+   - S Unit
+   - BM Unit
 
 **Stage 5 – Meteorite**
 
