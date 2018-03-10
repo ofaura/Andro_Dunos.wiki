@@ -21,13 +21,13 @@ The first part, on the surface of the moon, has two special drops and one missil
 
 It takes place in outer space, with multiple meteorites which you either have to dodge or destroy if you don’t want to die. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. The indestructible meteorites are replaced once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors. After that second mini-boss appears the meteorites disappear for the remainder of the stage. After the death of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. Aside from dying form colliding with enemies, doing so with the metorites is the only other way to die from collisions in this stage 
  
-     The difficulty: It is relatively high since the screen is littered with multiple enemies
+     The difficulty: It is high since the screen is littered with multiple enemies
      attacking from multiple angles, furthermore at various segments you are practically
      required to doge since there are too many objects on screen. The difficulty only worsens
      since there are 2 mini-bosses. Despite all of this, the main Boss' patterns aren't that
-     difficult to learn and once you know them, it is relatively easy to doge its attacks.
+     difficult to learn and once you memorize them it is relatively easy to doge its attacks.
 
-All Boosts can be found in the level in this order.
+All Boosts that can be found in the level, are found in this order.
    - 2 S Units
    - M unit
    - U Unit
@@ -41,7 +41,34 @@ All Boosts can be found in the level in this order.
 
 **Stage 6 – Secret Base**
 
-This stage take place in a Secret Base, what appears to be underground. As the stage starts a **Bonus Multiplier** is what drops first, quickly followed up by a **U unit drop**. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After the appearance of a line of ball spikes that rotate, a **B uni drops**, post that an **S unit drops**. Further down the line an **extra life** is found, and then a **bonus multiplier**. After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you, in here a **bonus multiplier** can be found. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears, in this bit a **S unit** is dropped when enemies re-appear and we leave the underground base, and find what appears to be a city(happens through background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves and **M-Unit can be found**  
+This stage take place in a Secret Base, what appears to be underground. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After that the enemy of a line of ball spikes that rotate After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears and we leave the underground base, and find what appears to be a city(we know this through the background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves. After that the only thing left to do is to go  forward until you arrive to the boss, although on the way there a very powerful enemy appears in order to stop you.
+
+     The difficulty: The difficulty is pretty high. At the beginning you must deal with the
+     problem of fighting multiple enemies while trying to avoid hitting the ground or ceiling,
+     the difficulty intensifies when both cover more space narrowing the space where you can
+     move and therefor more difficult maneuver. After that, when you get out of the
+     underground base, your mobility increases making it easer not to die, however the number
+     and variety of enemies also increases. The mini-boss ins't particularly hard since it
+     only uses homing missiles, which are easy to dodge once you realize they are homing
+     missiles. Due to this the overall difficulty of the stage constant. The Final Boss
+     is more difficult than the previous one since, the attack are difficult to dodge unless
+     you know the exact patterns
+   
+
+
+All Boosts that can be found in the level, are found in this order.
+   - 2 BM Unit
+   - U Unit
+   - B Unit
+   - S Unit
+   - S Unit
+   - BM Unit
+   - Extra Life
+   - BM Unit
+   - S Unit
+   - M Unit
+   - 3 BM Unit
+   - U Unit
 
 (s-> b)(b->m)(m->u)(u->s)
 
