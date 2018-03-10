@@ -21,8 +21,8 @@ The first part, on the surface of the moon, has two special drops and one missil
 
 It takes place in outer space, with múltiple meteorites which you either have to dodge or destroy if you don’t want to die. At the beginning of the stage we can easily find **2 S unit drops**, after that an **M unit drops**. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. At this point a singe **U unit drops**, past this a **bonus multiplier appears** on the stage. A bit later a **B unit is dropped**, right at the time when the big indestructible meteorites are replaces once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed another **bonus multiplier appears** and a **S unit drops**, and at this point the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors, during this bit an **S unit drops**. After that second mini-boss appears and the meteorites disappear for the remainder of the stage, during this bit another **M unit is dropped**, quickly followed by a **bonus multiplier**. After the death of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. 
 
-     The difficulty: of the level is relatively high since the screen is littered with multiple
-     enemies attacking from multiple angles, furthermore at various segments you are required
+     The difficulty: It is relatively high since the screen is littered with multiple enemies
+     attacking from multiple angles, furthermore at various segments you are required
      to doge, the difficulty only worsens since there are 2 mini-bosses. Despite all of this,
      the main Boss' patterns aren't that difficult to learn and once you know them, it is
      relatively easy to doge its attacks.
