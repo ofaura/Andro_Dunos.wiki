@@ -36,6 +36,7 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
 ***
 
+
 ## HUD Analysis
 ![to life](https://github.com/ofaura/Andro_Dunos/blob/master/both%20copy.jpg)
 
@@ -48,7 +49,27 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
     Green: Indicates the amount of credits left: These are used once you die three times or
            you want a second player. More coins can always be added at any point.
 
-![to life](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
+![Freeza-Sama](https://github.com/ofaura/Andro_Dunos/blob/master/omae%20wa.jpg)
+
+    Green: The Type-N (1<=N<=4) indicates what type of arsenal the player is going to use.
+           Whenever Type-N appears it means that the player has chosen to change their
+           arsenal.
+
+    Blue: A coin can be inserted so another player can join the game, this area indicates
+          that.
+
+    Red: It displays each player's current score, it increases when you kill enemies and
+         get a special power-up.
 
 ![2 tired 4 this shit](https://github.com/ofaura/Andro_Dunos/blob/master/Super%20%26%202P%20copy.jpg)
+
+    Green: Each tiny spaceship indicates how many more tries you have left.
+           Each time you die it will "consume" a tiny spaceship. You can die up to 3 times
+
+    Blue: It indicates the ultimate attack charge, in the top we can see a bar that charges,
+          indicating when the attack can be used. There is also a visual representation of
+          the charge in the spaceship. There are 4 different ultimate attacks.
+
+    Red: It displays each player's current score, it increases when you kill enemies and
+         get a special power-up.
 ![farewell and adieu to you spanish ladies](https://github.com/ofaura/Andro_Dunos/blob/master/all%20weapons%20T4%20copy.jpg)
