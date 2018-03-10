@@ -125,4 +125,4 @@ The Andro Dunos game for arcade has three controls:
 * A button to fire the weapons. If it is pressed for 2 seconds, the special weapon is fired.
 * A button to change the type of weapon.
 
-![Arcade controls](https://github.com/ofaura/Andro_Dunos/blob/master/Project1_VS/ad_contorls.PNG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/ad_contorls.PNG)
