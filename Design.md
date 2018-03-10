@@ -9,6 +9,8 @@ There is also the option of playing two persons at once.
 
 ### Analyisis of each level
 
+All stages have 7 BM
+
 **Stage 1 - The Moon**
 
 The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 3 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. 
@@ -17,6 +19,15 @@ The first part, on the surface of the moon, has two special drops and one missil
      The difficult: Generally this level is an introduction to the game with predictable
      patterns and easy bosses. A straight-forward level 1.
 
+
+
+All Boosts that can be found in the level, are found in this order.
+   - 2 S Units
+   - 3 BM Units
+   - U Units
+   - 3 BM Units
+   - 1 S Unit
+   - 1 BM Unit
 
 **Stage 5 – Meteorite**
 
@@ -38,7 +49,7 @@ All Boosts that can be found in the level, are found in this order.
    - BM Unit
    - 2 S Units
    - 2 BM Units
-   - M
+   - M Units
    - BM Unit  
 
 **Stage 6 – Secret Base**
@@ -88,6 +99,9 @@ As you start the stage you approach the ground and enemies appear form your fron
      incredibly difficult to doge the attack of the flying object surrounding it. Even when
      only the core is left, it can still manage to kill you a few times.
 
+
+
+All Boosts that can be found in the level, are found in this order.
    - B Unit
    - 2 S Units
    - 3 BM Units
@@ -95,7 +109,7 @@ As you start the stage you approach the ground and enemies appear form your fron
    - 2 BM Units
    - S Unit
    - 2 Bm units
-   - BM
+   - BM Unit
 
 (s-> b)(b->m)(m->u)(u->s)
 
