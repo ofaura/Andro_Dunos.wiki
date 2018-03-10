@@ -89,7 +89,13 @@ All Boosts that can be found in the level, are found in this order.
 
 **Stage 4 - Caven**
 
+This stage takes place underground, and it is relatively straightforward. But, it isn't entirely so, the floor and the ceiling (which you can crash on) are sometimes removed and at one point occasionally move. After that you face off with them mini Boss. Then you Proceed to take on more enemies, which are varied, and well-placed to finally take the Stage Boss.
 
+     The difficulty: The level of difficulty is pretty solid. Even though it is
+     straightforward the variety of enemies, their unique patterns, and their
+     positioning in the map makes for a very good challenge. However, the mini-boss is
+     quite lackluster. The final boss manages to somewhat make up for the bad mini-boss,
+     with difficult do doge attacks.
 
 
 All Boosts that can be found in the level, are found in this order.
