@@ -65,11 +65,18 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
     Green: Each tiny spaceship indicates how many more tries you have left.
            Each time you die it will "consume" a tiny spaceship. You can die up to 3 times
-
+    
     Blue: It indicates the ultimate attack charge, in the top we can see a bar that charges,
           indicating when the attack can be used. There is also a visual representation of
           the charge in the spaceship. There are 4 different ultimate attacks.
+    
+    Red: Showcases that the player 2 to can play, provided that the button is pressed.
 
-    Red: It displays each player's current score, it increases when you kill enemies and
-         get a special power-up.
-![farewell and adieu to you spanish ladies](https://github.com/ofaura/Andro_Dunos/blob/master/all%20weapons%20T4%20copy.jpg)
+![farewell and adieu to you Spanish ladies](https://github.com/ofaura/Andro_Dunos/blob/master/all%20weapons%20T4%20copy.jpg)
+
+    Green: This indicates the 4 different weapons in each arsenal. Reading from left to write,
+           the 1st weapon indicates the primary weapon, the 2nd indicates the secondary weapon,
+           the 3rd is the homing missile(constant in all arsenal Types(Type-N)), and the 4th is
+           the "defense"(also constant in all arsenals, but each one uses the it differently).
+
+    Red: Specifies which statistics belong to what player (1P or 2P).
