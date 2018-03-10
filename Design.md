@@ -13,14 +13,14 @@ There is also the option of playing two persons at once.
 
 The first part, on the surface of the moon, has two special drops and one missile drop, as well as 3 bonus multipliers. In the underground cave, there's one U-shield, one bomb drop and 3 bonus multipliers. In the second overground, just before the level 1 boss, there's 1 special drop and a bonus multiplier. 
 
-       The difficult: Generally this level is an introduction to the game with predictable
-       patterns and easy bosses. A straight-forward level 1.
+     The difficult: Generally this level is an introduction to the game with predictable
+     patterns and easy bosses. A straight-forward level 1.
 
 
 **Stage 5 – Meteorite**
 
-It takes place in outer space, with múltiple meteorites which you either have to dodge or destroy if you don’t want to die. At the beginning of the stage we can easily find **2 S unit drops**, after that an **M unit drops**. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. At this point a singe **U unit drops**, past this a **bonus multiplier appears** on the stage. A bit later a **B unit is dropped**, right at the time when the big indestructible meteorites are replaces once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed another **bonus multiplier appears** and a **S unit drops**, and at this point the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors, during this bit an **S unit drops**. After that second mini-boss appears and the meteorites disappear for the remainder of the stage, during this bit another **M unit is dropped**, quickly followed by a **bonus multiplier**. After the death of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. 
-
+It takes place in outer space, with múltiple meteorites which you either have to dodge or destroy if you don’t want to die. At the beginning of the stage we can easily find **2 S unit drops**, after that an **M unit drops**. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. At this point a singe **U unit drops**, past this a **bonus multiplier appears** on the stage. A bit later a **B unit is dropped**, right at the time when the big indestructible meteorites are replaces once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed/leaves another **bonus multiplier appears** and a **S unit drops**, and at this point the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors, during this bit an **S unit drops**. After that second mini-boss appears and the meteorites disappear for the remainder of the stage, during this bit another **M unit is dropped**, quickly followed by a **bonus multiplier**. After the death/absence of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. 
+       
      The difficulty: It is relatively high since the screen is littered with multiple enemies
      attacking from multiple angles, furthermore at various segments you are required
      to doge, the difficulty only worsens since there are 2 mini-bosses. Despite all of this,
@@ -29,7 +29,7 @@ It takes place in outer space, with múltiple meteorites which you either have t
 
 **Stage 6 – Secret Base**
 
-This stage take place in a Secret Base, what appears to be underground. As the stage starts a **Bonus Multiplier** is what drops first, quickly followed up by a **U unit drop**
+This stage take place in a Secret Base, what appears to be underground. As the stage starts a **Bonus Multiplier** is what drops first, quickly followed up by a **U unit drop**. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After the appearance of a line of ball spikes that rotate, a **B uni drops**, post that an **S unit drops**. Further down the line an **extra life** is found, and then a **bonus multiplier**. After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you, in here a **bonus multiplier** can be found. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears, in this bit a **S unit** is dropped when enemies re-appear and we leave the underground base, and find what appears to be a city(happens through background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves and **M-Unit can be found**  
 
 (s-> b)(b->m)(m->u)(u->s)
 
