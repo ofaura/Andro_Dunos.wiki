@@ -214,74 +214,74 @@ All Boosts that can be found in the level, are found in this order.
 
 |  Image   |        Name       |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----------------:|:-----:|:--------------:|:-------:|:-------:|:---------:|
-|  Image   |  1 |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  drops power up  |
-|  Image   |  2 |  1   |  4-5 |  100 |  1,2,4,5,6  |  no ranged attack  |
-|  Image   |  3 |  1   |  3   |  150 |  1,2,4,6  |  -  |
-|  Image   |  4 |  1   |  4-5 |  150 |  1,4  |  -  |
-|  Image   |  5 |  2   |  4   |  200 |  1,2,4,5  |  -  |
-|  Image   |  6 |  1   |  4   |  100 |  1,2,4,6  |  -  |
-|  Image   |  7 |  5   |  1   |  150 |  1,2,4  |  -  |
-|  Image   |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  2 rockets  |
-|  Image   |  9 |  1   |  ?   |  200 |  1,2,4,6  |  -  |
-|  Image   |  10|1 or 2|  3-7 |  200 |  1,4,5,6  |  -  |
-|  Image   |  11|  10  |  1   |  500 |  1  |  -  |
-|  Image   |  12|  2   |  3   |  100 |  1,2,4,5  |  -  |
-|  Image   |  13|  2   |  4   |  200 |  1  |  -  |
-|  Image   |  14|  1   |  4   |  150 |  1,4,5  |  no ranged attack  |
-|  Image   |  15|  40  |  1   |  2000|  1  |  summons enemies  |
-|  Image   |  16|  1   |  6   |  100 |  1  |  -  |
-|  Image   |  17|  10  |  1   |  250 |  1,6  |  -  |
-|  Image   |  18|  2   |  3   |  400 |  2,6  |  -  |
-|  Image   |  19|  5   |  1   |  250 |  2  |  -  |
-|  Image   |  20|  1   |  4-6 |  100 |  3  |  no ranged attack  |
-|  Image   |  21|  4   |  1   |  250 |  3  |  no ranged attack  |
-|  Image   |  22|  5   |  1   |  500 |  3  |  no ranged attack  |
-|  Image   |  23|  4   |  ?   |  200 |  3  |  no ranged attack  |
-|  Image   |  24|  1   |  ?   |  200 |  3  |  no ranged attack  |
-|  Image   |  25|  2   |  ?   |  150 |  -  |  no ranged attack  |
-|  Image   |  26|  10  |  1   |  1000|  3  |  no ranged attack |
-|  Image   |  27|  4   |  ?   |  150 |  3  |  no ranged attack  |
-|  Image   |  28|  5   |  1   |  100 |  3  |  tongue attack  |
-|  Image   |  29|  3   |  ?   |  200 |  3  |  no ranged attack  |
-|  Image   |  30|  5   |  1   |  400 |  3  |  -  |
-|  Image   |  31|  5   |  3   |  200 |  3  |  no ranged attack  |
-|  Image   |  32|  3   |  1   |  320 |  3  |  -  |
-|  Image   |  33|  4   |  2   |  100 |  3  |  -  |
-|  Image   |  34|  5   |  9   |  200 |  3  |  no ranged attack  |
-|  Image   |  35|  1   |  6   |  100 |  3  |  no ranged attack  |
-|  Image   |  36|  6   |  2-4 |  600 |  4  |  -  |
-|  Image   |  37|  1   |  4   |  100 |  4  |  no ranged attack  |
-|  Image   |  38|  1   |  4   |  200 |  4  |  no ranged attack, summoned  |
-|  Image   |  39|  2   |  ?   |  300 |  5  |  no ranged attack  |
-|  Image   |  40|  2   |  ?   |  150 |  5,6  |  no ranged attack  |
-|  Image   |  41|  3   |  4   |  100 |  5,6  |  -  |
-|  Image   |  42|  6   |  ?   |  250 |  5  |  -  |
-|  Image   |  43|  2   |  ?   |  200 |  5  |  no ranged attack  |
-|  Image   |  44|  10  |  1   |  100 |  5  |  -  |
-|  Image   |  45|  2   |  4   |  150 |  5  |  no ranged attack  |
-|  Image   |  46|  1   |  ?   |  50  |  5,6  |  moves to character  |
-|  Image   |  47|  30  |  5   |  150 |  5,6  |  -  |
-|  Image   |  48|  3   |  4   |  200 |  5  |  summoned  |
-|  Image   |  49|  10  |  2   |  250 |  6  |  -  |
-|  Image   |  50|  15  |  1   |  800 |  1,2  |  -  |
-|  Image   |  51|  10  |  1   |  0   |  6  |  extends from underneath, unkillable, no ranged attack  |
-|  Image   |  52|  5   |  1   |  l200|  6  |  drills vertically  |
-|  Image   |  53|  10  |  2   |  1000|  6  |  -  |
-|  Image   |  54|  5   |  6   |  200 |  6  |  -  |
-|  Image   |  55|  5   |  4   |  100 |  6  |  summoned  |
-|  Image   |  56|  6   |  1   |  300 |  1,2,6  |  -  |
-|  Image   |  57|  8   |  1   |  450 |  1,2,4  |  summons enemies  |
-|  Image   |  58|  2   |  1   |  200 |  1,2,4,5,6  |  -  |
-|  Image   |  59|  5   |  1   |  400 |  1,4  |  -  |
-|  Image   |  60|  3   |  1   |  400 |  1,2  |  -  |
-|  Image   |  61|  10  |  1   |  1200|  1  |  -  |
-|  Image   |  62|  7   |  1   |  350 |  2,6  |  -  |
-|  Image   |  63|  2   |  1   |  0   |  2  |  -  |
-|  Image   |  64|  2   |  1   |  200 |  2  |  -  |
-|  Image   |  65|  -   |  1   |  800 |  4  |  -  |
-|  Image   |  66|  20  |  ?   |  1000|  5  |  -  |
-|  Image   |  67|  5   |  1   |  500 |  6  |  -  |
-|  Image   |  68|  Hp  |  Nº of units   |  Score  |  Stage  |  Special  |
+|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)    |  1 |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  drops power up  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__1.PNG)    |  2 |  1   |  4-5 |  100 |  1,2,4,5,6  |  no ranged attack  |
+|  ![3](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__3.PNG)    |  3 |  1   |  3   |  150 |  1,2,4,6  |  -  |
+|  ![4](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__6.PNG)    |  4 |  1   |  4-5 |  150 |  1,4  |  -  |
+|  ![5](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__7.PNG)    |  5 |  2   |  4   |  200 |  1,2,4,5  |  -  |
+|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__9.PNG)    |  6 |  1   |  4   |  100 |  1,2,4,6  |  -  |
+|  ![7](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__10.PNG)    |  7 |  5   |  1   |  150 |  1,2,4  |  -  |
+|  ![8](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__11.PNG)    |  8 |  3   |  2-3 |  700 total  |  1,2,4,5,6  |  2 rockets  |
+|  ![9](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__12.PNG)    |  9 |  1   |  ?   |  200 |  1,2,4,6  |  -  |
+|  ![10](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__16.PNG)   |  10|1 or 2|  3-7 |  200 |  1,4,5,6  |  -  |
+|  ![11](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__13.PNG)   |  11|  10  |  1   |  500 |  1  |  -  |
+|  ![12](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__21.PNG)   |  12|  2   |  3   |  100 |  1,2,4,5  |  -  |
+|  ![13]()   |  13|  2   |  4   |  200 |  1  |  -  |
+|  ![14]()   |  14|  1   |  4   |  150 |  1,4,5  |  no ranged attack  |
+|  ![15]()   |  15|  40  |  1   |  2000|  1  |  summons enemies  |
+|  ![16]()   |  16|  1   |  6   |  100 |  1  |  -  |
+|  ![17]()   |  17|  10  |  1   |  250 |  1,6  |  -  |
+|  ![18]()   |  18|  2   |  3   |  400 |  2,6  |  -  |
+|  ![19]()   |  19|  5   |  1   |  250 |  2  |  -  |
+|  ![20]()   |  20|  1   |  4-6 |  100 |  3  |  no ranged attack  |
+|  ![21]()   |  21|  4   |  1   |  250 |  3  |  no ranged attack  |
+|  ![22]()   |  22|  5   |  1   |  500 |  3  |  no ranged attack  |
+|  ![23]()   |  23|  4   |  ?   |  200 |  3  |  no ranged attack  |
+|  ![24]()   |  24|  1   |  ?   |  200 |  3  |  no ranged attack  |
+|  ![25]()   |  25|  2   |  ?   |  150 |  -  |  no ranged attack  |
+|  ![26]()   |  26|  10  |  1   |  1000|  3  |  no ranged attack |
+|  ![27]()   |  27|  4   |  ?   |  150 |  3  |  no ranged attack  |
+|  ![28]()   |  28|  5   |  1   |  100 |  3  |  tongue attack  |
+|  ![29]()   |  29|  3   |  ?   |  200 |  3  |  no ranged attack  |
+|  ![30]()   |  30|  5   |  1   |  400 |  3  |  -  |
+|  ![31]()   |  31|  5   |  3   |  200 |  3  |  no ranged attack  |
+|  ![32]()   |  32|  3   |  1   |  320 |  3  |  -  |
+|  ![33]()   |  33|  4   |  2   |  100 |  3  |  -  |
+|  ![34]()   |  34|  5   |  9   |  200 |  3  |  no ranged attack  |
+|  ![35]()   |  35|  1   |  6   |  100 |  3  |  no ranged attack  |
+|  ![36]()   |  36|  6   |  2-4 |  600 |  4  |  -  |
+|  ![37]()   |  37|  1   |  4   |  100 |  4  |  no ranged attack  |
+|  ![38]()   |  38|  1   |  4   |  200 |  4  |  no ranged attack, summoned  |
+|  ![39]()   |  39|  2   |  ?   |  300 |  5  |  no ranged attack  |
+|  ![40]()   |  40|  2   |  ?   |  150 |  5,6  |  no ranged attack  |
+|  ![41]()   |  41|  3   |  4   |  100 |  5,6  |  -  |
+|  ![42]()   |  42|  6   |  ?   |  250 |  5  |  -  |
+|  ![43]()   |  43|  2   |  ?   |  200 |  5  |  no ranged attack  |
+|  ![44]()   |  44|  10  |  1   |  100 |  5  |  -  |
+|  ![45]()   |  45|  2   |  4   |  150 |  5  |  no ranged attack  |
+|  ![46]()   |  46|  1   |  ?   |  50  |  5,6  |  moves to character  |
+|  ![47]()   |  47|  30  |  5   |  150 |  5,6  |  -  |
+|  ![48]()   |  48|  3   |  4   |  200 |  5  |  summoned  |
+|  ![49]()   |  49|  10  |  2   |  250 |  6  |  -  |
+|  ![50]()   |  50|  15  |  1   |  800 |  1,2  |  -  |
+|  ![51]()   |  51|  10  |  1   |  0   |  6  |  extends from underneath, unkillable, no ranged attack  |
+|  ![52]()   |  52|  5   |  1   |  l200|  6  |  drills vertically  |
+|  ![53]()   |  53|  10  |  2   |  1000|  6  |  -  |
+|  ![54]()   |  54|  5   |  6   |  200 |  6  |  -  |
+|  ![55]()   |  55|  5   |  4   |  100 |  6  |  summoned  |
+|  ![56]()   |  56|  6   |  1   |  300 |  1,2,6  |  -  |
+|  ![57]()   |  57|  8   |  1   |  450 |  1,2,4  |  summons enemies  |
+|  ![58]()   |  58|  2   |  1   |  200 |  1,2,4,5,6  |  -  |
+|  ![59]()   |  59|  5   |  1   |  400 |  1,4  |  -  |
+|  ![60]()   |  60|  3   |  1   |  400 |  1,2  |  -  |
+|  ![61]()   |  61|  10  |  1   |  1200|  1  |  -  |
+|  ![62]()   |  62|  7   |  1   |  350 |  2,6  |  -  |
+|  ![63]()   |  63|  2   |  1   |  0   |  2  |  -  |
+|  ![64]()   |  64|  2   |  1   |  200 |  2  |  -  |
+|  ![65]()   |  65|  -   |  1   |  800 |  4  |  -  |
+|  ![66]()   |  66|  20  |  ?   |  1000|  5  |  -  |
+|  ![67]()   |  67|  5   |  1   |  500 |  6  |  -  |
+|  ![68]()   |  68|  Hp  |  Nº of units   |  Score  |  Stage  |  Special  |
 
 #### Mni Bosses
 
