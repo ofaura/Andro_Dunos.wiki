@@ -7,5 +7,8 @@ Andro Dunos' art style would be categorised as laserpunk dystopian sci-fi, takin
 Available concept art for Andro Dunos is rather scarce, but what we managed to find can allow you to visualise the basic idea behind the game, which is ultimately a story-light action-heavy arcade shoot 'em up with a comic like sci-fi art style.
 
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_1.jpg?raw=true)
+original concept art
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_2.jpg?raw=true)
+Neo-Geo arcade release box
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_3.jpg?raw=true)
+European box art
