@@ -226,14 +226,14 @@ All Boosts that can be found in the level, are found in this order.
 |  ![10](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__16.PNG)   |  10|1 or 2|  3-7 |  200 |  1,4,5,6  |  -  |
 |  ![11](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__13.PNG)   |  11|  10  |  1   |  500 |  1  |  -  |
 |  ![12](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__21.PNG)   |  12|  2   |  3   |  100 |  1,2,4,5  |  -  |
-|  ![13]()   |  13|  2   |  4   |  200 |  1  |  -  |
-|  ![14]()   |  14|  1   |  4   |  150 |  1,4,5  |  no ranged attack  |
-|  ![15]()   |  15|  40  |  1   |  2000|  1  |  summons enemies  |
-|  ![16]()   |  16|  1   |  6   |  100 |  1  |  -  |
-|  ![17]()   |  17|  10  |  1   |  250 |  1,6  |  -  |
-|  ![18]()   |  18|  2   |  3   |  400 |  2,6  |  -  |
+|  ![13](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__22.PNG)   |  13|  2   |  4   |  200 |  1  |  -  |
+|  ![14](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__17.PNG)   |  14|  1   |  4   |  150 |  1,4,5  |  no ranged attack  |
+|  ![15](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__24.PNG)   |  15|  40  |  1   |  2000|  1  |  summons enemies  |
+|  ![16](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__20.PNG)   |  16|  1   |  6   |  100 |  1  |  -  |
+|  ![17](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%202/4_.PNG)   |  17|  10  |  1   |  250 |  1,6  |  -  |
+|  ![18](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%202/5_.PNG)   |  18|  2   |  3   |  400 |  2,6  |  -  |
 |  ![19]()   |  19|  5   |  1   |  250 |  2  |  -  |
-|  ![20]()   |  20|  1   |  4-6 |  100 |  3  |  no ranged attack  |
+|  ![20](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%203/7_.PNG)   |  20|  1   |  4-6 |  100 |  3  |  no ranged attack  |
 |  ![21]()   |  21|  4   |  1   |  250 |  3  |  no ranged attack  |
 |  ![22]()   |  22|  5   |  1   |  500 |  3  |  no ranged attack  |
 |  ![23]()   |  23|  4   |  ?   |  200 |  3  |  no ranged attack  |
