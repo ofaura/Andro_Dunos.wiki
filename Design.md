@@ -64,19 +64,19 @@ The first part, on the surface of the moon, has two special drops and one missil
 |  Image   |  42|  6   |  ?   |  250 |  5  |  -  |
 |  Image   |  43|  2   |  ?   |  200 |  5  |  no ranged attack  |
 |  Image   |  44|  10  |  1   |  100 |  5  |  -  |
-|  Image   |  45|  2   |  4   |  -   |  5  |  no ranged attack  |
+|  Image   |  45|  2   |  4   |  150 |  5  |  no ranged attack  |
 |  Image   |  46|  1   |  ?   |  50  |  5,6  |  moves to character  |
 |  Image   |  47|  30  |  5   |  150 |  5,6  |  -  |
-|  Image   |  48|  3   |  4   |  -   |  5  |  summoned  |
-|  Image   |  49|  10  |  2   |  -   |  6  |  -  |
+|  Image   |  48|  3   |  4   |  200 |  5  |  summoned  |
+|  Image   |  49|  10  |  2   |  250 |  6  |  -  |
 |  Image   |  50|  15  |  1   |  800 |  1,2  |  -  |
 |  Image   |  51|  10  |  1   |  0   |  6  |  extends from underneath, unkillable, no ranged attack  |
 |  Image   |  52|  5   |  1   |  l200|  6  |  drills vertically  |
 |  Image   |  53|  10  |  2   |  1000|  6  |  -  |
 |  Image   |  54|  5   |  6   |  200 |  6  |  -  |
-|  Image   |  55|  5   |  4   |  -   |  6  |  summoned  |
+|  Image   |  55|  5   |  4   |  100 |  6  |  summoned  |
 |  Image   |  56|  6   |  1   |  300 |  1,2,6  |  -  |
-|  Image   |  57|  8   |  1   |  -   |  1,2,4  |  summons enemies  |
+|  Image   |  57|  8   |  1   |  450 |  1,2,4  |  summons enemies  |
 |  Image   |  58|  2   |  1   |  200 |  1,2,4,5,6  |  -  |
 |  Image   |  59|  5   |  1   |  400 |  1,4  |  -  |
 |  Image   |  60|  3   |  1   |  400 |  1,2  |  -  |
@@ -85,18 +85,20 @@ The first part, on the surface of the moon, has two special drops and one missil
 |  Image   |  63|  2   |  1   |  0   |  2  |  -  |
 |  Image   |  64|  2   |  1   |  200 |  2  |  -  |
 |  Image   |  65|  -   |  1   |  800 |  4  |  -  |
-|  Image   |  66|  20  |  ?   |  -   |  5  |  -  |
+|  Image   |  66|  20  |  ?   |  1000|  5  |  -  |
 |  Image   |  67|  5   |  1   |  500 |  6  |  -  |
 |  Image   |  68|  Hp  |  Nº of units   |  Score  |  Stage  |  Special  |
 
 #### Mni Bosses
 
+|  Image   |  Hp   |  Score  |  Stage  |  Special  |
+|----------|:-----:|:-------:|:-------:|:---------:|
 |  Image   |  180  |  Score  |  2  |  moves horizontally and shoots  |
 |  Image   |  50   |  Score  |  4  |  -  |
 |  Image   |  50   |  Score  |  4,5  |  shoots a group of bullets and goes away  |
 |  Image   |  30   |  Score  |  5  |  when inside the rock turns invulnerable  |
-|  Image   |  30   |  Score  |  5  |  Special  |
-|  Image   |  100  |  Score  |  6  |  Special  |
+|  Image   |  30   |  Score  |  5  |  summons enemies  |
+|  Image   |  100  |  Score  |  6  |  bullets will go for the character  |
 
 ***
 
