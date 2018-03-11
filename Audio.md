@@ -108,25 +108,25 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
   * [Boss 2 yellow towers  end closing](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_2_yellow_towers%20_END_CLOSING.wav).
   * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 3  
-  * [Boss 3 death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Death.wav).
-  * [Boss 3 punch attack](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Punch_ATTACK.wav).
+   * [Boss 3 punch attack](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Punch_ATTACK.wav).
+   * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Death.wav).
 * Boss 4
   * [Boss 4 1st stage movement loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_4_1st_stage_MOVEMENT%20Loop.wav).
   * [Boss 4 flamethrower sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_4_FLAMETHROWER_Sound.wav).
   * [Boss 4 stage 2 oval laser shot](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_4_Stage_2_OVAL_LASER_SHOT.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 6
   * [Boss 6 appears](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_6_APPEARS.wav).
   * [Boss 6 lower part explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_6_Lower_Part_EXPLOSION.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 7
   * [Boss 7 moving core rotation loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_7_MOVING_Core_rotation_Loop.wav).
   * [Boss 7 moving laser active loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_7_Moving_Laser_ACTIVE_Loop.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 8
   * [Boss final thug shot](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Final_Thug_Shot.wav).
   * [Boss final pre explosion explosion sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Final_pre_explosion_Explosion_sound.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Midboss
   * [Midboss predeath explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Midboss_preDeath_EXPLOSION.wav).
   * [Midboss lvl 2 until death to loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Midboss_lvl2_UNTIL_DEATH_toloop.wav).
