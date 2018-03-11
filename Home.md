@@ -1,7 +1,7 @@
 ## Andro Dunos
 ![couldn't load image](https://images.launchbox-app.com/1b31ea55-daea-4daf-ae7e-a91745dc30e4.png)
 
-Content of the section:
+### Content of the section:
 * [The Game](#the-game)
 * [The Team](#the-team)
 * [Index](#index)
