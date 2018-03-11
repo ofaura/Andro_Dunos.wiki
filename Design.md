@@ -2,6 +2,8 @@
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
 * [Enemies](#enemies)
+  * [Enemies](#enemies)
+  * [Bosses](#bosses)
 * [Gameplay](#gameplay)
   * [Items](#items)
   * [Arsenal](#arsenal)
