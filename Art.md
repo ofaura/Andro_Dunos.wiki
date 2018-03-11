@@ -2,6 +2,7 @@
 * [Mood analysis](#mood-analysis)
 * [Concept art](#concept-art)
 * [Sprites](#sprites)
+* [Level art](#level-art)
 
 ## Mood analysis
 Andro Dunos' art style would be categorised as laserpunk dystopian sci-fi, taking clear inspiration from japanese classics such as Masamune Shirow's Ghost in the Shell in its more building-heavy stages such as Secret Base and Katsuhiro Otomo's Akira in its body horror infested Stage 3: Alien. This sort of semi-dystopian highly militarised sci-fi setting was very common in the 80's and 90's.
@@ -31,7 +32,7 @@ All sprites of the game are available [here](https://github.com/ofaura/Andro_Dun
 
 ***
 
-## Level Art
+## Level art
 As we previously mentioned, the game follows a comic inspired sci-fi style, but each level brings something uniqye to the game:
 
 ### Stage 1 - The Moon
