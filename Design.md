@@ -32,7 +32,7 @@ The game starts on the surface of the moon and we take on many enemies (the surf
      The Stage Boss though, is one of the easiest ones.
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - BM Unit
    - S Unit
    - BM Unit
@@ -65,7 +65,7 @@ This level starts in, as the stage name implies, what appears some sort of mecha
      the main gun).
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - S Unit
    - BM Unit
    - M Unit
@@ -90,7 +90,7 @@ The stage is by far the most straight forward stage in the entire game, you are 
      isn't too difficult to travers.
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - U Unit
    - 4 BM Units
    - B Unit
@@ -115,7 +115,7 @@ This stage takes place underground, and it is relatively straightforward. But, i
      with difficult do doge attacks.
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - B Unit
    - S Unit
    - 2 BM Unit
@@ -144,7 +144,7 @@ It takes place in outer space, with multiple meteorites which you either have to
      it is relatively easy to doge its attacks.
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - 2 S Units
    - M unit
    - U Unit
@@ -174,7 +174,7 @@ This stage take place in a Secret Base, that appears to be underground. From sli
      you know the exact patterns
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - 2 BM Unit
    - U Unit
    - B Unit
@@ -207,7 +207,7 @@ As you start the stage you approach the ground and enemies appear form your fron
      only the core is left, it can still manage to kill you a few times.
 
 
-All Boosts that can be found in the level, are found in this order.
+All Boosts that can be found in the level, are found in this order:
    - B Unit
    - 2 S Units
    - 3 BM Units
