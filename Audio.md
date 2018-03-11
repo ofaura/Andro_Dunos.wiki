@@ -1,10 +1,16 @@
+### Content of the page:
 * [Music](#music)
 * [Menu music](#menu-music)
 * [Stage music](#stage-music)
 * [Boss music](#boss-music)
 * [Other music](#other-music)
 * [Sound effects](#sound-effects)
-
+* [Bosses](#bosses)
+* [Enemies](#enemies)
+* [Environmental](#environmental)
+* [Character (ship)](#character-(ship))
+* [Power up](#power-up)
+* [UI](#UI)
 
 ## Music
 
@@ -84,7 +90,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 ***
 
-## Sound Effects
+## Sound effects
 
 Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up and UI. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
 
