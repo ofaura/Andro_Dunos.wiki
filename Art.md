@@ -12,3 +12,9 @@ Available concept art for Andro Dunos is rather scarce, but what we managed to f
 * Neo-Geo arcade release box
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_3.jpg?raw=true)
 * European box art
+
+***
+
+### Mood Analysis
+In order to rip the sprites we have used the program ~WinKawaks~
+All sprites avaliable [here](https://github.com/ofaura/Andro_Dunos/tree/master/Andro_Dunos_Sprites) 
