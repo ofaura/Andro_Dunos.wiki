@@ -298,15 +298,14 @@ All Boosts that can be found in the level, are found in this order.
 
 |  Image   |  Hp   |  Score  |Stage|
 |----------|:-----:|:-------:|:---:|
-|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%201.png)   |  50   |  20000  |  1  |
-|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%202.png)   |  60   |  40000  |  2  |
-|  ![3](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%203.png)   |  100  |  Score  |  3  |
-|  ![4](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%204.png)   |  120  |  40000  |  4  |
-|  ![5](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%205.png)   |  100  |  Score  |  5  |
-|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%206.png)   |  150  |  70000  |  6  |
-|  ![7](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%207.png)   |  70   |  30000  |  7  |
-|  ![8](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Final%20boss.png)   |  210  |  200000 |  8  |
-
+|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%201.png)   |  100   |  20000  |  1  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%202.png)   |  100   |  40000  |  2  |
+|  ![3](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%203.png)   |  100  |  30000  |  3  |
+|  ![4](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%204.png)   |  240  |  40000  |  4  |
+|  ![5](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%205.png)   |  100  |  40000  |  5  |
+|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%206.png)   |  200  |  70000  |  6  |
+|  ![7](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%207.png)   |  80   |  30000  |  7  |
+|  ![8](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Final%20boss.png)   |  300  |  200000 |  8  |
 ***
 
 ## Gameplay
