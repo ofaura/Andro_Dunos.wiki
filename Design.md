@@ -287,12 +287,12 @@ All Boosts that can be found in the level, are found in this order.
 
 |  Image   |  Hp   |  Score  |  Stage  |  Special  |
 |----------|:-----:|:-------:|:-------:|:---------:|
-|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl2.png)   |  180  |  Score  |  2  |  moves horizontally and shoots  |
-|  ![4_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl4.png)   |  50   |  Score  |  4  |  -  |
-|  ![4_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%204%202.png)   |  50   |  Score  |  4,5  |  shoots a group of bullets and goes away  |
-|  ![5_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5.png)   |  30   |  Score  |  5  |  when inside the rock turns invulnerable  |
-|  ![5_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5%202.png)   |  30   |  Score  |  5  |  summons enemies  |
-|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%206.png)   |  100  |  Score  |  6  |  bullets will go for the character  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl2.png)   |  180  |  15000  |  2  |  moves horizontally and shoots  |
+|  ![4_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl4.png)   |  50   |  0  |  4  |  -  |
+|  ![4_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%204%202.png)   |  50   |  800  |  4,5  |  shoots a group of bullets and goes away  |
+|  ![5_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5.png)   |  30   |  20000  |  5  |  when inside the rock turns invulnerable  |
+|  ![5_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5%202.png)   |  30   |  200  |  5  |  summons enemies  |
+|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%206.png)   |  100  |  5500  |  6  |  bullets will go for the character  |
 
 #### Bosses
 
