@@ -1,6 +1,9 @@
 * [Music](#music)
- * [Menu music](#menu-music)
- * [Stage music](#stage-music)
+* [Menu music](#menu-music)
+* [Stage music](#stage-music)
+* [Boss music](#boss-music)
+* [Other music](#other-music)
+* [Sound effects](#sound-effects)
 
 
 # Music
