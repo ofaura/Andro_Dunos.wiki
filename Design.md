@@ -376,7 +376,7 @@ Weapon 2 (S): Drops a  bomb which moves parabolically downwards.
      Other upgrades will also increase its power and make the ship shoot
      2 bombs, backwards in the same way as the ones in the front
 
-Weapon 4 (U): The weapon adds two spherical things that spin circularly that will position themselves on top and below the player respectively in order to protect them.
+Weapon 4 (U): The weapon adds two spherical things that will position themselves on front the player in order to protect them.
 
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
