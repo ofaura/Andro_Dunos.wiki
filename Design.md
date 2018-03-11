@@ -34,7 +34,7 @@ The game starts on the surface of the moon and we take on many enemies (the surf
      The Stage Boss though, is one of the easiest ones.
 
 
-All Boosts that can be found in the level, are found in this order:
+All Boosts that can be found in the level, are found in this order, in order to understand the following go [here](#items):
    - BM Unit
    - S Unit
    - BM Unit
@@ -235,8 +235,6 @@ All Boosts that can be found in the level, are found in this order:
 
 [Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Final%20Boss/Floor/BackGround_lv8_colision%20map%20(1).png) of the Final Boss' level.
 
-(s-> b)(b->m)(m->u)(u->s)
-
 ## Enemies
 
 |  Image   |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
@@ -343,7 +341,7 @@ There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item. The 
 
 ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)
 
-And the Bonus Multipliers are found throughout the stage, when certain enemies are killed, there are 7 per level.
+And the Bonus Multipliers are found throughout the stage, when certain enemies are killed, there are 7 per stage.
 
 Power Up - S: Increases the level of weapon 1 for all arsenals by 1.
 
@@ -360,6 +358,13 @@ Power Up - M: Increases the level of weapon 3 for all arsenals by 1.
 Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
 
 ![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/U.JPG)
+
+Whenever a power up drops, given a certain time it will change what kind of upgrade it gives. For example
+If a S Unit drops then it will give us B Unit later, after a certain time it will go to S once again, and so on:
+(S -> B)* This is the example
+(B -> M)
+(M -> U)
+(U-> S)
 
 Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
 
