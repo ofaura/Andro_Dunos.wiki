@@ -317,7 +317,7 @@ Easily one of the most important aspects of the game are the types of weapons yo
 **Type-1**
 Weapon 1 (B): Shoots laser beams horizontally, perfect for enemies in front of you
 
-   power up: Each of them will increase the number of laser beams shot and/or their size (aka Damage)
+     power up: Each of them will increase the number of laser beams shot and/or their size (aka Damage)
 
 Weapon 2 (
 
