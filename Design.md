@@ -166,7 +166,7 @@ All Boosts that can be found in the level, are found in this order:
    - M Units
    - BM Unit  
 
-FALTA ESTE COLLISION LAYOUT
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%205/Floor/collisionlayout5_1.png)(https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%205/Floor/collisionlayout5_2.png) of level 5.
 
 **Stage 6 – Secret Base**
 
