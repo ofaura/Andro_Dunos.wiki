@@ -17,4 +17,5 @@ Available concept art for Andro Dunos is rather scarce, but what we managed to f
 
 ### Sprites
 In order to rip the sprites we have used the program _WinKawaks_
+
 All sprites avaliable [here](https://github.com/ofaura/Andro_Dunos/tree/master/Andro_Dunos_Sprites) 
