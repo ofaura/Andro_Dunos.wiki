@@ -1,3 +1,6 @@
+* [Menu music](#menu music)
+* [Stage music](#stage-music)
+
 # Music
 
 Inside music we can subdivide them in different sections: menus, stages, bosses and others. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Music) to go to the music folder with all the audios.
