@@ -1,4 +1,4 @@
-### Content of the page:
+### Content of the section:
 * [Workflow of Menus](#workflow-of-menus)
 * [HUD Analysis](#hud-analysis)
 
