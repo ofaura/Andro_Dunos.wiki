@@ -281,7 +281,7 @@ All Boosts that can be found in the level, are found in this order.
 |  ![68](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/5_.PNG)   |  10   |  3   |  0 |  7  |  -  |
 |  ![69](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/3_.PNG)   |  2   |  6   |  100 |  7  |  -  |
 |  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/4_.PNG)   |  3   |  3   |  300 |  7  |  -  |
-|  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/4_.PNG)   |  15   |  1   |  1000 |  7  |  -  |
+|  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/1_.PNG)   |  15   |  1   |  1000 |  7  |  -  |
 
 #### Tank enemies
 
