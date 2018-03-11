@@ -144,15 +144,18 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 
 ### Enviromental
 
-- Environment attach sound.
-- Environment structures rising.
-- Environment vertical gravity laser actioning  gravity change loop.
-- Environment lvl2 elevator reaches end.
-- Environment lvl2 roof starts falling and reaches ground.
-- Environment lvl2 elevator start.
-- Environment lvl4 thunder.
-- Environment lvl4 roof falling.
-- Evironment lvl 5 meteorite pillar joiners destroyed.
+- [Environment attach sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_ATTACH_sound.wav).
+- [Structures rising sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Structures_RISING.wav).
+- [Vertical gravity laser actioning the gravity change loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Vertical_Gravity_Laser_ACTIONING_%20gravity_change_Loop.wav).
+*Level 2
+  - [The elevator in level 2 starts](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_elevator_START.wav).
+  - [The elevator in level 2 reaches the end](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav).
+  - [The roof in level 2 starts falling and reaches ground](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav).
+* Level 4
+  - [Level 4's thunder](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_Thunder.wav).
+  - [The roof in level 4 falls](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_roof_FALLING.wav).
+* Level 5
+  - [Meteorite pillar joiners in level 5 is destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
 
 ### Character (ship)
 
