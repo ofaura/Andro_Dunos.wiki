@@ -356,7 +356,7 @@ Weapon 2 (S): Drops a  bomb/missile downwards.
      forward, its power will also increase. And the rest will increase the power
      and/or the frequency of the shots. It has 5 levels.
 
-Weapon 4 (U): The weapon adds two spherical things that spin circularly that will position themselves on top and below the player respectively in order to protect them.
+Weapon 4 (U): The weapon adds two spherical things that will position themselves on top and below the player respectively in order to protect them.
 
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
@@ -372,10 +372,9 @@ Weapon 1 (B): Shots a laser beam on the front going forward, with high frequency
 
 Weapon 2 (S): Drops a  bomb which moves parabolically downwards.
 
-     power up: The first one will add a second missile/bomb which shoots upwards.
-     Another upgrade will add two more bombs/missiles that will shot diagonally
-     forward, its power will also increase. And the rest will increase the power
-     and/or the frequency of the shots. It has 5 levels.
+     power up: Next upgrade will add a bomb that moves parabolically upwards.
+     Other upgrades will also increase its power and make the ship shoot
+     2 bombs, backwards in the same way as the ones in the front
 
 Weapon 4 (U): The weapon adds two spherical things that spin circularly that will position themselves on top and below the player respectively in order to protect them.
 
