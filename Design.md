@@ -388,7 +388,7 @@ Easily one of the most important aspects of the game are the types of weapons yo
 Weapon 3 (M): Shoots Homing Missiles, which follow enemies anywhere on the screen in order to destroy them.
 
      Power up: Power ups will increase the damage and fire rate of the homing missiles.
-     It has 5 levels.
+     It has 8 levels.
 
 
 
