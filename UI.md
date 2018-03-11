@@ -93,4 +93,4 @@ You can check out the sprites of the HUD if you click [here](https://github.com/
 
     Red: Specifies which statistics belong to what player (1P or 2P).
 
-[Back to top](#content-of-the-section)
+Go [back to top](#content-of-the-section).
