@@ -149,36 +149,44 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - [Vertical gravity laser actioning the gravity change loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Vertical_Gravity_Laser_ACTIONING_%20gravity_change_Loop.wav).
 
 * Level 2
-  - [The elevator in level 2 starts](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_elevator_START.wav).
-  - [The elevator in level 2 reaches the end](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav).
-  - [The roof in level 2 starts falling and reaches ground](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav).
+  - [The elevator starts](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_elevator_START.wav).
+  - [The elevator reaches the end](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav).
+  - [The roof starts falling and reaches ground](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav).
 
 * Level 4
-  - [Level 4's thunder](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_Thunder.wav).
-  - [The roof in level 4 falls](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_roof_FALLING.wav).
+  - [Thunder](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_Thunder.wav).
+  - [The roof falls](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_roof_FALLING.wav).
 
 * Level 5
-  - [Meteorite pillar joiners in level 5 is destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
+  - [Meteorite pillar joiners is destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
 
 ### Character (ship)
 
-- Charged special attack loop.
-- Charging special attack.
-- Laser shot type-1 (main ships).
-- Laser shot type-2 (main ships).
-- Laser shot type-3 (main ships).
-- Laser shot type-4 (main ships).
-- Laser shot type change.
-- Laser special attack type-1 (main ships).
-- Laser special attack type-2 (main ships).
-- Laser special attack type-3 (main ships).
-- Laser special attack type-4 (main ships).
-- Level exit ship jumping speed of light.
-- Level exit after succes (speed of light).
-- Main ships ally bomb hit.
-- Main ships ally missile explosion.
-- Main ships protective units destroyed.
-- Player death explosion.
+* Weapon charge
+  - [Charging special](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Charging_Special_Attack.wav).
+  - [Charged special attack loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Charged_Special_Attack_Loop.wav).
+
+* Laser shots
+  - [Laser shot type-1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-1_(Main_Ships).wav).
+  - [Laser shot type-2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-2_(Main_Ships).wav).
+  - [Laser shot type-3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-3_(Main_Ships).wav).
+  - [Laser shot type-4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-4_(Main_Ships).wav).
+  - [Laser shot type change](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type_CHANGE.wav).
+  - [Laser special attack type-1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-1_(Main_Ships).wav).
+  - [Laser special attack type-2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-2_(Main_Ships).wav).
+  - [Laser special attack type-3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-3_(Main_Ships).wav).
+  - [Laser special attack type-4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-4_(Main_Ships).wav).
+
+* Level exit
+  - [Level exit ship jumping at speed of light](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Level_Exit_Ship_jumping_Speed_of_Light.wav).
+  - [Level exit after succes at speed of light](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Level_Exit_after_Succes_(Speed_of_light).wav).
+
+* Ships' sound
+  - [Ally missile hit](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Main_Ships_Ally_BOMB_hit.wav).
+  - [Ally missile explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Main_Ships_Ally_missile_EXPLOSION.wav).
+  - [Protector units destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Main_Ships_Protective_Units_DESTROYED.wav).
+
+- [Player death explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Player_Death_Explosion.wav).
 
 ### Power Up
 
