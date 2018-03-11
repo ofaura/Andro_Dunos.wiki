@@ -210,7 +210,7 @@ All Boosts that can be found in the level, are found in this order.
 
 (s-> b)(b->m)(m->u)(u->s)
 
-### Enemies
+## Enemies
 
 |  Image   |  Hp   |  Nº of units   |  Score  |  Stage  |  Special  |
 |----------|:-----:|:--------------:|:-------:|:-------:|:---------:|
