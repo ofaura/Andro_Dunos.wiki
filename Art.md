@@ -38,5 +38,14 @@ In this stage, the player enters a giant building controlled by an AI unit which
 ### Stage 3 - Alien
 What would a Japanese sci-fi game be without a level inside of some giant alive alien? Andro Dunos' Stage 3 covers an art style that is extremely common in the genre as can be seen in games like Salamander and X-Multiply. With heaps of level-unique enemies that represent different bodily defences, as well as a frog-like alien boss with 3 tongues.
 
-### Stage 4 - Cavern
+### Stage 4 - Caven
 From an artistic point of view, this level is extremely well done, it adds lots of detail in the gameplay that would be unique to caverns, your space to move is reduced, and you sometimes have to shoot your way past walls. The final boss of this level is a massive steampunk inspired flamethrower truck, reminiscent of Mad Max.
+
+### Stage 5 - Meteorite
+Meteorite is and interesting level form a gameplay stand-point, but artistically it offers very little, the boss and mini-boss being inside of a meteorite is a nice detail, but other than that it's basically just a repetitive background and a bunch of rocks to shoot.
+
+### Stage 6 - Secret Base
+The artists did a good job of making the base feel hidden by slowly adding more and more artificial pieces to the map as the level continues it, which takes inspiration from the Thunderbird's Tracey Island and a giant city mega boss coming straight out of a 2000 AD comic.
+
+### - Core + Final Boss
+After breaching the final defences of man-kinds greatest threat, you've reached "The Core". The design of this part of the game is a much less human looking technology, with its use of purple and yellow and its overcomplicated circuits. 
