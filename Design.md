@@ -361,9 +361,13 @@ Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
 
 Whenever a power up drops, given a certain time it will change what kind of upgrade it gives. For example
 If a S Unit drops then it will give us B Unit later, after a certain time it will go to S once again, and so on:
+
 (S -> B)* This is the example
+
 (B -> M)
+
 (M -> U)
+
 (U-> S)
 
 Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
