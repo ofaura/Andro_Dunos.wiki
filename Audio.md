@@ -6,7 +6,7 @@
 * [Sound effects](#sound-effects)
 
 
-# Music
+## Music
 
 Inside music we can subdivide them in different sections: menus, stages, bosses and others. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Music) to go to the music folder with all the audios.
 
@@ -84,7 +84,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 ***
 
-# Sound Effects
+## Sound Effects
 
 Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up and UI. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
 
