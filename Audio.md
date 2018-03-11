@@ -184,8 +184,8 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 
 ### UI
 
-- Coin inserted.
-- Continue seconds counter.
-- Highscore name entry letter pass.
-- Highscore name entry letter select.
-- Intro cinematic both ships start engines.
+- [Inserted coin](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/COIN_inserted.wav).
+- [Continue seconds counter](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Continue_Seconds_COUNTER.wav).
+- [Highscore name entry letter pass](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/HighScore_Name_Entry_Letter_PASS.wav).
+- [Highscore name entry letter select](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/HighScore_Name_Entry_Letter_SELECT.wav).
+- [Starting engines in the intro cinematic](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Intro_cinematic_both_ships_Start_ENGINES.wav).
