@@ -147,7 +147,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - [Environment attach sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_ATTACH_sound.wav).
 - [Structures rising sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Structures_RISING.wav).
 - [Vertical gravity laser actioning the gravity change loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Vertical_Gravity_Laser_ACTIONING_%20gravity_change_Loop.wav).
-*Level 2
+* Level 2
   - [The elevator in level 2 starts](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_elevator_START.wav).
   - [The elevator in level 2 reaches the end](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav).
   - [The roof in level 2 starts falling and reaches ground](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav).
