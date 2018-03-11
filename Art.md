@@ -23,3 +23,11 @@ Available concept art for Andro Dunos is rather scarce, but what we managed to f
 ## Sprites
 In order to rip the sprites we have used the program _WinKawaks_.
 All sprites of the game are available [here](https://github.com/ofaura/Andro_Dunos/tree/master/Andro_Dunos_Sprites).
+
+***
+
+## Level Art
+As we previously mentioned, the game follows a comic inspired sci-fi style, but each level brings something uniqye to the game:
+
+### ** Act 1 - The Moon **
+The first level follows a very generic level 1 simplistic design, where the player flies over the surface if the moon to then enter a crater with sandworms lurking in their depths to then come back out and defeat the boss. While being generic, the level takes inspiration from the likes of Frank Herbert's Dune. 
