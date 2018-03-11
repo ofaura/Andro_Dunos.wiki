@@ -167,15 +167,15 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
   - [Charged special attack loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Charged_Special_Attack_Loop.wav).
 
 * Laser shots
-  - [Laser shot type-1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-1_(Main_Ships).wav).
-  - [Laser shot type-2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-2_(Main_Ships).wav).
-  - [Laser shot type-3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-3_(Main_Ships).wav).
-  - [Laser shot type-4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-4_(Main_Ships).wav).
+  - [Laser shot Type - 1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-1_(Main_Ships).wav).
+  - [Laser shot Type - 2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-2_(Main_Ships).wav).
+  - [Laser shot Type - 3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-3_(Main_Ships).wav).
+  - [Laser shot Type - 4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type-4_(Main_Ships).wav).
   - [Laser shot type change](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Shot_Type_CHANGE.wav).
-  - [Laser special attack type-1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-1_(Main_Ships).wav).
-  - [Laser special attack type-2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-2_(Main_Ships).wav).
-  - [Laser special attack type-3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-3_(Main_Ships).wav).
-  - [Laser special attack type-4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-4_(Main_Ships).wav).
+  - [Laser special attack Type - 1](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-1_(Main_Ships).wav).
+  - [Laser special attack Type - 2](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-2_(Main_Ships).wav).
+  - [Laser special attack Type - 3](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-3_(Main_Ships).wav).
+  - [Laser special attack Type - 4](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Laser_Special_Attack_Type-4_(Main_Ships).wav).
 
 * Level exit
   - [Level exit ship jumping at speed of light](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Level_Exit_Ship_jumping_Speed_of_Light.wav).
