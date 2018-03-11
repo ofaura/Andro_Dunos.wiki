@@ -8,7 +8,7 @@
   * [Bosses](#bosses)
   * [Enemies](#enemies)
   * [Environmental](#environmental)
-  * [Character (ship)](#character-ship)
+  * [Spaceship](#spcaceship)
   * [Power up](#power-up)
   * [UI](#ui)
 
