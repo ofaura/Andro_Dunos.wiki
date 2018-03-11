@@ -32,9 +32,9 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Stage 1: The Moon Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/04_Stage_1%20-The%20Moon-Loop.ogg).
 
-[stage 2: Mechanized Unit Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2-Mechanized-Unit-Intro.ogg).
+[Stage 2: Mechanized Unit Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2-Mechanized-Unit-Intro.ogg).
 
-[stage 2: Mechanized Unit Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2%20-Mechanized-Unit-Loop.ogg).
+[Stage 2: Mechanized Unit Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2%20-Mechanized-Unit-Loop.ogg).
 
 [Stage 3: Alien Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/09_Stage_3-Alien-Intro.ogg).
 
