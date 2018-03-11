@@ -9,7 +9,7 @@ Here we have put all the reference links to the pages where we have checked some
 * [Wikipedia Shoot 'em up](https://en.wikipedia.org/wiki/Shoot_%27em_up)
 * [Wikipedia SNK](https://en.wikipedia.org/wiki/SNK)
 
-Technical Profile webpages:
+Technical profile webpages:
 * [Egameaddiction](http://www.egameaddiction.com/neogeocd/original/neocdspecs.html)
-* [videogameconsolelibrary](http://www.videogameconsolelibrary.com/pg90-neo_geo.htm#page=reviews)
+* [Video Game Console Library](http://www.videogameconsolelibrary.com/pg90-neo_geo.htm#page=reviews)
 * [elotrolado](https://www.elotrolado.net/hilo_manual-neogeo-mvs-faqs-specs_683071)
