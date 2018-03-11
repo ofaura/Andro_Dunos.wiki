@@ -117,9 +117,9 @@ MVS Specs:
 
 Andro Dunos was developed by Visco Corporation,a Japanese company founded in 1982 which developed multiple games for different platforms (such as: NES, Neo Geo...). However due to corporate reasons, as of 2008, Visco corporation no longer develops video-games and instead manufactures slot machines and produces LCD TVs. The game was released on the Neo Geo MVS on June 15 1992 (exclusively in Japan) and on the Neo Geo AES on the 17th of July 1992 (on both Japan and The US). The team that created the game was composed by:
 
-* **Producer** : Tetsuo Akiyama.
-* **Director** : Don Gabacho.
-* **Assistant Director** : Keisuke Usami.
-* **Programmers** : R. Mutoh, Danna, City.
-* **Character Designers** : Yuji Masuda, Tel. Y, Yasushi.
+* **Producer** : Tetsuo Akiyama
+* **Director** : Don Gabacho
+* **Assistant Director** : Keisuke Usami
+* **Programmers** : R. Mutoh, Danna, City
+* **Character Designers** : Yuji Masuda, Tel. Y, Yasushi
 
