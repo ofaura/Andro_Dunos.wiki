@@ -279,29 +279,29 @@ All Boosts that can be found in the level, are found in this order.
 |  ![66](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/10_.PNG)  |  20  |  ?   |  1000|  5  |  -  |
 |  ![67](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/9_.PNG)   |  5   |  1   |  500 |  6  |  -  |
 
-#### Mni Bosses
+#### Tank enemies
 
 |  Image   |  Hp   |  Score  |  Stage  |  Special  |
 |----------|:-----:|:-------:|:-------:|:---------:|
-|  Image   |  180  |  Score  |  2  |  moves horizontally and shoots  |
-|  Image   |  50   |  Score  |  4  |  -  |
-|  Image   |  50   |  Score  |  4,5  |  shoots a group of bullets and goes away  |
-|  Image   |  30   |  Score  |  5  |  when inside the rock turns invulnerable  |
-|  Image   |  30   |  Score  |  5  |  summons enemies  |
-|  Image   |  100  |  Score  |  6  |  bullets will go for the character  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl2.png)   |  180  |  Score  |  2  |  moves horizontally and shoots  |
+|  ![4_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl4.png)   |  50   |  Score  |  4  |  -  |
+|  ![4_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%204%202.png)   |  50   |  Score  |  4,5  |  shoots a group of bullets and goes away  |
+|  ![5_1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5.png)   |  30   |  Score  |  5  |  when inside the rock turns invulnerable  |
+|  ![5_2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl5%202.png)   |  30   |  Score  |  5  |  summons enemies  |
+|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/mini%20boss/lvl%206.png)   |  100  |  Score  |  6  |  bullets will go for the character  |
 
 #### Bosses
 
 |  Image   |  Hp   |  Score  |Stage|
 |----------|:-----:|:-------:|:---:|
-|  Image   |  50   |  20000  |  1  |
-|  Image   |  60   |  40000  |  2  |
-|  Image   |  100  |  Score  |  3  |
-|  Image   |  120  |  40000  |  4  |
-|  Image   |  100  |  Score  |  5  |
-|  Image   |  150  |  70000  |  6  |
-|  Image   |  70   |  30000  |  7  |
-|  Image   |  210  |  200000 |  8  |
+|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%201.png)   |  50   |  20000  |  1  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%202.png)   |  60   |  40000  |  2  |
+|  ![3](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%203.png)   |  100  |  Score  |  3  |
+|  ![4](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%204.png)   |  120  |  40000  |  4  |
+|  ![5](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%205.png)   |  100  |  Score  |  5  |
+|  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%206.png)   |  150  |  70000  |  6  |
+|  ![7](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%207.png)   |  70   |  30000  |  7  |
+|  ![8]()   |  210  |  200000 |  8  |
 
 ***
 
