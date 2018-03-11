@@ -338,7 +338,7 @@ Easily one of the most important aspects of the game are the types of weapons yo
 
 Weapon 3 (M): Shoots Homing Missiles, which follow enemies anywhere on the screen in order to destroy them.
 
-     power up: Power ups will increase the damage and fire rate of the homing missiles.
+     Power up: Power ups will increase the damage and fire rate of the homing missiles.
      It has 5 levels.
 
 
@@ -347,18 +347,18 @@ Weapon 3 (M): Shoots Homing Missiles, which follow enemies anywhere on the scree
 
 Weapon 1 (B): Shoots laser beams horizontally, perfect for enemies in front of you
 
-     power up: Each of them will increase the number of laser beams shot and/or their size
-     (aka Damage). It has 7 levels.
+     Power up: Each of them will increase the number of laser beams shot and/or their size
+     making it increase your damage. It has 7 levels.
 
 Weapon 2 (S): Shoots a missile which travels horizontally towards the ground.
 
-     power up: The first one will add a second missile which shoots diagonally upwards.
+     Power up: The first one will add a second missile which shoots diagonally upwards.
      And the rest will increase the power and/or the frequency of the shots. It has
      5 levels.
 
 Weapon 4 (U): The weapon adds two spherical things that spin circularly around the player spaceship in order to protect it from enemies and their attacks
 
-     power up: Each power up will change the energy color in the spherical object and
+     Power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
 Special Attack: Shoots a multiple energy ellipses forwards covering a large area and also shoots multiple spheres upwards and downwards.
@@ -369,7 +369,7 @@ Special Attack: Shoots a multiple energy ellipses forwards covering a large area
 
 Weapon 1 (B): Shots a laser beam on the front going forward, and on the back going backwards.
 
-     power up: The power ups will increase the power of the lasers, but it doesn't
+     Power up: The power ups will increase the power of the lasers, but it doesn't
      work the same for the front and back, for both it will increase the amount of
      lasers in a single shot. The backwards shot will increase the area of shot,
      but shots will be less concerted. The front will focus on attacking a specific
@@ -377,14 +377,14 @@ Weapon 1 (B): Shots a laser beam on the front going forward, and on the back goi
 
 Weapon 2 (S): Drops a  bomb/missile downwards.
 
-     power up: The first one will add a second missile/bomb which shoots upwards.
+     Power up: The first one will add a second missile/bomb which shoots upwards.
      Another upgrade will add two more bombs/missiles that will shot diagonally
      forward, its power will also increase. And the rest will increase the power
      and/or the frequency of the shots. It has 5 levels.
 
 Weapon 4 (U): The weapon adds two spherical things that will position themselves on top and below the player respectively in order to protect them.
 
-     power up: Each power up will change the energy color in the spherical object and
+     Power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
 Special Attack: Shoots multiple energy spheres towards the front and towards the back. With the back shot having a greater angle of its spread shot
@@ -395,21 +395,21 @@ Special Attack: Shoots multiple energy spheres towards the front and towards the
 
 Weapon 1 (B): Shots a laser beam on the front going forward, with high frequency.
 
-     power up: First power up will make the ship shoot 2 laser diagonally forward
+     Power up: First power up will make the ship shoot 2 laser diagonally forward
      instead of 1 horizontally forward. The next make the space ship also shoot
      2 lasers diagonally, but backwards. The rest will increase the size of the laser
      (aka power). It has 7 levels.
 
 Weapon 2 (S): Drops a  bomb which moves parabolically downwards.
 
-     power up: Next upgrade will add a bomb that moves parabolically upwards.
+     Power up: Next upgrade will add a bomb that moves parabolically upwards.
      Other upgrades will also increase its power and make the ship shoot
      2 bombs, backwards in the same way as the ones in the front. it has 5
      levels.
 
 Weapon 4 (U): The weapon adds two spherical things that will position themselves on front the player in order to protect them.
 
-     power up: Each power up will change the energy color in the spherical object and
+     Power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
 Special Attack: Shoots 3 continuous lightning lasers (with an angle of 120º between them) that spin around the player.
@@ -420,18 +420,18 @@ Special Attack: Shoots 3 continuous lightning lasers (with an angle of 120º bet
 
 Weapon 1 (B): This weapon shoots and attack that acts as a shotgun (spread out shot), However the rate of fire is the same as the other weapons 1 (unlike a shotgun).
 
-     power up: The upgrades increase the angle of the spread shot and the amount of
+     Power up: The upgrades increase the angle of the spread shot and the amount of
      "bullets" in one shot. It has 7 levels
 
 Weapon 2 (S): Shots green lasers horizontally, both upwards and downwards.
 
-     power up: As you upgrade the attack, you will increase the rate of fire and
+     Power up: As you upgrade the attack, you will increase the rate of fire and
      at a certain point the spaceship will also shot lasers diagonally and backwards,
      one upwards and one downwards.
 
 Weapon 4 (U): The weapon adds two spherical things that will position themselves behind the player in order to protect them.
 
-     power up: Each power up will change the energy color in the spherical object and
+     Power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
 Special Attack: Shoots 2 rounds of explosives forwards in the way of a spread out shot (like a shotgun).
