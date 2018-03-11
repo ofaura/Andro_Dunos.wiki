@@ -123,3 +123,4 @@ Andro Dunos was developed by Visco Corporation,a Japanese company founded in 198
 * **Programmers** : R. Mutoh, Danna, City
 * **Character Designers** : Yuji Masuda, Tel. Y, Yasushi
 
+Go [back to top](#content-of-the-section).
