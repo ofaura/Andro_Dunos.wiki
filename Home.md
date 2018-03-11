@@ -8,7 +8,7 @@
 
 ***
 
-### The Game
+## The Game
 The space battle of a century has just begun.
 The invasion of an unknown life source is getting worse.
 Nobody knows if the defensive line or the heart of the enemy base will be ruined first.
@@ -27,7 +27,7 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 
 ***
 
-### The Team
+## The Team
 
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/team.jpg?raw=true)
 
@@ -39,7 +39,7 @@ to advance through levels and defeat the alien invaders of the Earth (wikipedia 
 
 ***
 
-### Index
+## Index
 * Home Page
 * [General Analysis](https://github.com/ofaura/Project1/wiki/General-Analysis)  
 * [Design](https://github.com/ofaura/Project1/wiki/Design)  
