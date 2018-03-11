@@ -343,11 +343,19 @@ There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item
 
 Power Up - S: Increases the level of weapon 1 for all arsenals by 1.
 
-![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/B.JPG)
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/S.jpg)
 
 Power Up - B: Increases the level of weapon 2 for all arsenals by 1.
+
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/B.JPG)
+
 Power Up - M: Increases the level of weapon 3 for all arsenals by 1.
+
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/M.JPG)
+
 Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
+
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/U.JPG)
 
 Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
 
