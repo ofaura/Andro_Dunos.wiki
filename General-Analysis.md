@@ -9,9 +9,9 @@
 
 ## Genre
 
-Andro Dunos is a Horizontal side-scrolling Shoot 'em up game, developed by Visco Game and released by SNK. The side-scrolling Shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frenetically try to shoot them down while dodging all of their attacks. "Spacewar!" is considered the first Shoot 'em up game in the history of video games.
+Andro Dunos is a Horizontal side-scrolling shoot 'em up game, developed by Visco Games and released by SNK. The side-scrolling shoot 'em up genre is characterized by having multiple enemies appearing on screen while you frenetically try to shoot them down while also dodging all of their attacks. "Spacewar!" is considered the first of the genre in the history of video games.
 
-![Spacewar!](http://mstatic.mit.edu/mit150/025p.jpg)
+![couldn't load image](http://mstatic.mit.edu/mit150/025p.jpg)
 
 Shoot 'em ups can be categorized by design elements, particularly viewpoint and movement:
 
@@ -29,9 +29,9 @@ Shoot 'em ups can be categorized by design elements, particularly viewpoint and 
 
 - Multidirectional shooters: The player is able to move and rotate in any direction (360º).
 
-- Bullet hell is a shoot 'em up in which the entire screen is often almost completely filled with enemy bullets.
+- Bullet hell: A shoot 'em up in which the entire screen is often almost completely filled with enemy bullets.
 
-- Cute 'em ups feature brightly coloured graphics depicting surreal settings and enemies. 
+- Cute 'em up: Featuring brightly coloured graphics depicting surreal settings and enemies. 
 
 - Run and gun: The protagonist fights on foot.
 
@@ -41,23 +41,23 @@ Shoot 'em ups can be categorized by design elements, particularly viewpoint and 
 
 - Last resort
 
-![last resort](https://i.ytimg.com/vi/E1TN5KADIF4/maxresdefault.jpg)
+![couldn't load image](https://i.ytimg.com/vi/E1TN5KADIF4/maxresdefault.jpg)
 
 - Gradius
 
-![Gradius](https://i.ytimg.com/vi/bEsI56kRR78/maxresdefault.jpg)
+![couldn't load image](https://i.ytimg.com/vi/bEsI56kRR78/maxresdefault.jpg)
 
 - R-type
 
-![R-type](https://i2.wp.com/www.thezombiechimp.com/wp-content/uploads/2018/01/rtype-e1514897184278.jpg?resize=769%2C445&ssl=1)
+![couldn't load image](https://i2.wp.com/www.thezombiechimp.com/wp-content/uploads/2018/01/rtype-e1514897184278.jpg?resize=769%2C445&ssl=1)
 
 - Axelay
 
-![Axelay](https://i.ytimg.com/vi/AhxO0Irw1PM/maxresdefault.jpg)
+![couldn't load image](https://i.ytimg.com/vi/AhxO0Irw1PM/maxresdefault.jpg)
 
 - Salamander
 
-![Salamander](https://cdn.wikimg.net/strategywiki/images/a/a0/Salamander_arcade_art.jpg)
+![couldn't load image](https://cdn.wikimg.net/strategywiki/images/a/a0/Salamander_arcade_art.jpg)
 
 Essentially, Andro Dunos is very similar to all other side-scrolling Shoot 'em ups.
 
@@ -65,7 +65,7 @@ Essentially, Andro Dunos is very similar to all other side-scrolling Shoot 'em u
 
 ## Market Positioning
 
-Since the start of the video game industry (1972) to the year Andro Dunos was launched (1992) the video game market had escalated a lot, there were multiple companies in the industry, which had a great competitivity between them which made it harder for a game to stand out between other similar games. When Andro Dunos came out the Genre of Shoot 'me up had already got into the market which meant that there were many games like Andro Dunos in the market. Andro Dunos didn't innovate as much as other shoot them up games did and had poor graphics in comparison to other games at that time, that's why, that's why Andro Dunos didn't have a big impact on the market when it came out.
+From the start of the video game industry (1972) to the year Andro Dunos was launched (1992) the video game market had massively escalated, there were multiple companies in the industry, creating harsh competition and making it harder for a game to stand out. When Andro Dunos came out the shoot 'me up genre was already prevailent. Andro Dunos didn't innovate as much as other shoot 'em ups did and had poor graphics for the Neo Geo, for this reason Andro Dunos had little impact on the market when it came out.
 
 ***
 
@@ -75,11 +75,11 @@ As stated above, Andro Dunos was released on the Neo Geo AES (1990) and Neo Geo 
 
 - Neo Geo AES
 
-![Neo Geo aes](http://img1.meristation.as.com/files/imagenes/general/neo_geo_switch.jpg) 
+![couldn't load image](http://img1.meristation.as.com/files/imagenes/general/neo_geo_switch.jpg) 
 
 - Neo Geo MVS
 
-![Neo Geo mvs](http://www.racketboy.com/images/mvs-models.png)
+![couldn't load image](http://www.racketboy.com/images/mvs-models.png)
 
 MVS Specs: 
   - CPU: MC68000 @ 12MHz
@@ -115,7 +115,7 @@ MVS Specs:
 
 ## History of the game
 
-Andro Dunos was developed by Visco Corporation. Visoc corp. is a Japanese company founded in 1982 which originally developed multiple games from different platforms (such as: NES, Neo Geo...). However due to corporate reasons, as of 2008, Visco corporation no longer develops video-games and instead manufactures slot machines and produces LCD TVs. The game was released on the Neo Geo MVS on June 15 1992 (exclusively in Japan) and on the Neo Geo AES on the 17th of July 1992 (on both Japan and The US). The team that created the game was composed by:
+Andro Dunos was developed by Visco Corporation,a Japanese company founded in 1982 which developed multiple games for different platforms (such as: NES, Neo Geo...). However due to corporate reasons, as of 2008, Visco corporation no longer develops video-games and instead manufactures slot machines and produces LCD TVs. The game was released on the Neo Geo MVS on June 15 1992 (exclusively in Japan) and on the Neo Geo AES on the 17th of July 1992 (on both Japan and The US). The team that created the game was composed by:
 
 * **Producer** : Tetsuo Akiyama.
 * **Director** : Don Gabacho.
