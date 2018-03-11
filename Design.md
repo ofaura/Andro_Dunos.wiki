@@ -317,9 +317,19 @@ Easily one of the most important aspects of the game are the types of weapons yo
 **Type-1**
 Weapon 1 (B): Shoots laser beams horizontally, perfect for enemies in front of you
 
-     power up: Each of them will increase the number of laser beams shot and/or their size (aka Damage)
+     power up: Each of them will increase the number of laser beams shot and/or their size
+     (aka Damage). It has 7 levels.
 
-Weapon 2 (
+Weapon 2 (S): Shoots a missile which travels horizontally towards the ground.
+
+     power up: The first one will add a second missile which shoots diagonally upwards.
+     And the rest will increase the power and/or the frequency of the shots. It has
+     5 levels.
+
+Weapon 4 (U): The weapon adds two spherical things that spin circularly around the player spaceship in order to protect it from enemies and their attacks
+
+     power up: Each power up will change the energy color in the spherical object and
+     also increase defensive capabilities. It has 3 levels.
 
 
 ### Controls
