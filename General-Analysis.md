@@ -1,5 +1,5 @@
 * [Genre](#genre)
-* [Similar games](#Similar-games)
+* [Similar games](#similar-games)
 * [Market Positioning](#Market-Positioning)
 * [Technical Profile](#Technical-Profile)
 * [History of the game](#History-of-the-game)
