@@ -81,6 +81,9 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 # Effects
 
 - bonus pickup
+
+## Bosses
+
 - boss 1 pads deattach
 - boss 1 pads attach to core
 - boss 1 shooting sound
@@ -100,6 +103,9 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - boss final thug shot
 - boss final pre explosion explosion sound
 - boss midboss predeath explosion
+- midboss lvl 2 until death to loop
+
+
 - coin inserted
 - charged special attack loop
 - charging special attack
@@ -139,6 +145,5 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - main ships ally bomb hit
 - main ships ally missile explosion
 - main ships protective units destroyed
-- midboss lvl 2 until death to loop
 - player death explosion
 - power up picked
