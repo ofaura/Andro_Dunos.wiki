@@ -1,6 +1,6 @@
 ### Content of the section:
 * [Workflow of Menus](#workflow-of-menus):
-* * [Sequence 1](#sequence-1)
+  * [Sequence 1](#sequence-1)
 * [Sequence 2](#sequence-2)
 * [Sequence 3](#sequence-3)
 * [HUD Analysis](#hud-analysis)
