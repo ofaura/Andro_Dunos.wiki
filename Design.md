@@ -3,6 +3,8 @@
 * [Analysis of each level](#analysis-of-each-level)
 * [Enemies](#enemies)
 * [Gameplay](#gameplay)
+  * [Items](#items)
+  * [Arsenal](#arsenal)
 * [Controls](#controls)
 
 ***
