@@ -133,14 +133,14 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 
 ### Enemies
 
-- Enemy green rockets launched.
-- Enemy medium explosion.
-- Enemy small explosion.
-- Enemy white sprite hit.
-- Enemy lvl1 3 shooter shot sound.
-- Enemy lvl4 multiple shooter shot (next to midboss).
-- Enemy lvl6 drills collide withplayerorshield.
-- Enemy lvl 3 shooting sound.
+- [Enemy green rockets are launched](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_Green_Rockets_LAUNCHED.wav).
+- [Enemy medium explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_Medium_EXPLOSION.wav).
+- [Enemy small explosion](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_Small_EXPLOSION.wav).
+- [Enemy white sprite hit](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_WHITE_SPRITE_Hit.wav).
+- [Enemy level 1 and 3 shot sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl1_3_shooter_Shot_SOUND.wav).
+- [Enemy level 4 multiple shot sound (next to midboss)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl4_multiple_shooter_SHOT_(next%20to%20midboss).wav).
+- [Enemy level 6 drills colliding with the player or with the shield](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl6_Drills_COLLIDE_withPlayerorShield.wav).
+- [Enemy level 3 shooting sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl_3_SHOOTING_sound.wav).
 
 ### Enviromental
 
