@@ -22,7 +22,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Neo Geo Logo](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/01_Neo_Geo_Logo.ogg)
 
-![Neo Geo Logo](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/NEOGEOlogo.png)
+![Neo Geo Logo](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/neo%20logo.PNG)
 
 [Take Off](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/03_Take_Off.ogg)
 
@@ -141,19 +141,19 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Title](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/02_Title.ogg)
 
-![Title](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/02_Title.ogg)
+![Title](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/title.PNG)
 
 [Stage Clear](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/06_Stage_Clear.ogg)
 
-![Stage Clear](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/06_Stage_Clear.ogg)
+![Stage Clear](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/stage%20clear.PNG)
 
 [Game Over](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/18_Game_Over.ogg)
 
-![Game Over](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/18_Game_Over.ogg)
+![Game Over](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/game%20over.PNG)
 
 [Name Entry](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/19_Name-Entry-Loop.ogg)
 
-![Name Entry](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/19_Name-Entry-Loop.ogg)
+![Name Entry](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/name.PNG)
 
 ***
 
