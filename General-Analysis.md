@@ -1,8 +1,8 @@
 * [Genre](#genre)
 * [Similar games](#similar-games)
-* [Market Positioning](#Market-Positioning)
-* [Technical Profile](#Technical-Profile)
-* [History of the game](#History-of-the-game)
+* [Market Positioning](#market-positioning)
+* [Technical Profile](#technical-profile)
+* [History of the game](#history-of-the-game)
 
 ### Genre
 
