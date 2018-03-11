@@ -3,6 +3,7 @@
 * [Analysis of each level](#analysis-of-each-level)
 * [Enemies](#enemies)
   * [Enemies](#enemies)
+  * [Tank enemies](#tank-enemies)
   * [Bosses](#bosses)
 * [Gameplay](#gameplay)
   * [Items](#items)
