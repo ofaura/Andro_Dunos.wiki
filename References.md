@@ -10,6 +10,6 @@ Here we have put all the reference links to the pages where we have checked some
 * [Wikipedia SNK](https://en.wikipedia.org/wiki/SNK)
 
 Technical Profile webpages:
-* [egameaddiction](http://www.egameaddiction.com/neogeocd/original/neocdspecs.html)
+* [Egameaddiction](http://www.egameaddiction.com/neogeocd/original/neocdspecs.html)
 * [videogameconsolelibrary](http://www.videogameconsolelibrary.com/pg90-neo_geo.htm#page=reviews)
 * [elotrolado](https://www.elotrolado.net/hilo_manual-neogeo-mvs-faqs-specs_683071)
