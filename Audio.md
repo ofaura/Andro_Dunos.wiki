@@ -269,4 +269,4 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - [Highscore name entry letter select](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/HighScore_Name_Entry_Letter_SELECT.wav).
 - [Starting engines in the intro cinematic](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Intro_cinematic_both_ships_Start_ENGINES.wav).
 
-[Back to top](#content-of-the-section)
+Go [back to top](#content-of-the-section).
