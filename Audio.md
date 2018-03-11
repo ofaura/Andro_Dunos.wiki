@@ -68,7 +68,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Stage 5: Meteorite Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/12_Stage_5-Meteorite-Loop.ogg)
 
-![Stage 5: Meteorite Loop]https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/stage%205.PNG)
+![Stage 5: Meteorite Loop](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/stage%205.PNG)
 
 [Stage 6: Secret Base Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/13_Stage_6%20-Secret-Base-Intro.ogg)
 
