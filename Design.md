@@ -2,7 +2,7 @@
 * [Analysis of each level](#analysis-of-each-level)
 * [Enemies](#enemies)
 * [Gameplay](#gameplay)
-* [History of the game](#history-of-the-game)
+* [Controls](#controls)
 
 ## Narrative structure
 The Earth has been compromised because an unknown life source is trying to invade us. As a response, the best fighter of our planet is sent into space with the most advanced spacecraft to protect us. 
