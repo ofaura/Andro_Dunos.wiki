@@ -26,7 +26,7 @@ All stages have 7 BM
 
 The game starts on the surface of the moon and we take on many enemies (the surface of the floor causes death) that are pretty straightforward. Afterwards, we go underground (vertically) and we take on a somewhat greater variety of enemies, and he also start moving through this under ground cave diagonally on some ways and vertically on others (touching the "ceiling" causes death). After that we go back to the surface and end up facing the Stage Boss
 
-     The difficult: The difficulty ins't hard, specially at the beginning and at the
+     The difficulty: The difficulty ins't hard, specially at the beginning and at the
      end when we are at the surface off the moon. However, the difficulty increases
      when underground, with better strategical placement end variety off enemies.
      The Stage Boss though, is one of the easiest ones.
