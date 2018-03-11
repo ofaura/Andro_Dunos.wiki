@@ -1,7 +1,7 @@
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
-* [Market Positioning](#market-positioning)
-* [Technical Profile](#technical-profile)
+* [Enemies](#enemies)
+* [Gameplay](#gameplay)
 * [History of the game](#history-of-the-game)
 
 ## Narrative structure
