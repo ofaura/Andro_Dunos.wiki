@@ -273,8 +273,8 @@ All Boosts that can be found in the level, are found in this order.
 |  ![60](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__8.PNG)   |  60|  3   |  1   |  400 |  1,2  |  -  |
 |  ![61](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__18.PNG)   |  61|  10  |  1   |  1200|  1  |  -  |
 |  ![62](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%202/1_.PNG)   |  62|  7   |  1   |  350 |  2,6  |  -  |
-|  ![63]()   |  63|  2   |  1   |  0   |  2  |  -  |
-|  ![64]()   |  64|  2   |  1   |  200 |  2  |  -  |
+|  ![63](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%202/gun.PNG)   |  63|  2   |  1   |  0   |  2  |  -  |
+|  ![64](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%202/vml.PNG)   |  64|  2   |  1   |  200 |  2  |  -  |
 |  ![65](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%204/3__.PNG)   |  65|  -   |  1   |  800 |  4  |  -  |
 |  ![66](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/10_.PNG)   |  66|  20  |  ?   |  1000|  5  |  -  |
 |  ![67](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/9_.PNG)   |  67|  5   |  1   |  500 |  6  |  -  |
