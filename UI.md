@@ -43,6 +43,7 @@ At the beginning of this sequence we are introduced to **What Stage the Player w
 
 
 ## HUD Analysis
+You can check out the sprites of the HUD if you click [here](https://github.com/ofaura/Andro_Dunos/tree/master/Andro_Dunos_Sprites/UI%20%26%20level%20elements).
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/both%20copy.jpg)
 
     Blue: In this area we have all of each player's information in order to play the game
