@@ -48,7 +48,7 @@ All Boosts that can be found in the level, are found in this order:
    - S Unit
    - BM Unit
 
-[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%201/Background/Background_Heat_mapl.png) of the level 1.
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%201/Background/Background_Heat_mapl.png) of level 1.
 
 **Stage 2 - Mechanized Unit**
 
@@ -81,7 +81,7 @@ All Boosts that can be found in the level, are found in this order:
    - BM UNit
    - M Unit
 
-[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%202/Floor/Map%20colision%20stage%202.png) of the level 2.
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%202/Floor/Map%20colision%20stage%202.png) of level 2.
 
 **Stage 3 - Alien**
 
@@ -108,7 +108,7 @@ All Boosts that can be found in the level, are found in this order:
    - BM Unit
    - U Unit
 
-[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%203/Floor/collision%20layout%20lvl%203.png) of the level 3.
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%203/Floor/collision%20layout%20lvl%203.png) of level 3.
 
 **Stage 4 - Caven**
 
