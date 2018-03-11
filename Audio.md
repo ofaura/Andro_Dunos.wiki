@@ -176,11 +176,11 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 
 ### Power Up
 
-- Bonus pickup.
-- Extra life pick up.
-- Power up picked.
-- Power up until shields equipped.
-- Power up until shields equipping.
+- [Bonus pickup](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Bonus_Pickup.wav).
+- [Extra life pickup](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Extra_Life_Pick_Up.wav).
+- [Power up is picked](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Power_Up_Picked.wav).
+- [Power up when shields are equipped](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPED.wav).
+- [Power up while shields are equipping](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPING.wav).
 
 ### UI
 
