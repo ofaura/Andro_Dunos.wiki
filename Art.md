@@ -12,11 +12,16 @@ Andro Dunos' art style would be categorised as laserpunk dystopian sci-fi, takin
 Available concept art for Andro Dunos is rather scarce, but what we managed to find can allow you to visualise the basic idea behind the game, which is ultimately a story-light action-heavy arcade shoot 'em up with a comic like sci-fi art style.
 
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_1.jpg?raw=true)
-* original concept art
+
+* Original concept art.
+
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_2.jpg?raw=true)
-* Neo-Geo arcade release box
+
+* Neo-Geo arcade release box.
+
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/concept_3.jpg?raw=true)
-* European box art
+
+* European box art.
 
 ***
 
@@ -47,5 +52,5 @@ Meteorite is and interesting level form a gameplay stand-point, but artistically
 ### Stage 6 - Secret Base
 The artists did a good job of making the base feel hidden by slowly adding more and more artificial pieces to the map as the level continues it, which takes inspiration from the Thunderbird's Tracey Island and a giant city mega boss coming straight out of a 2000 AD comic.
 
-### - Core + Final Boss
+### Stage 7 - Core + Final Boss
 After breaching the final defences of man-kinds greatest threat, you've reached "The Core". The design of this part of the game is a much less human looking technology, with its use of purple and yellow and its over complicated circuits. It all hypes up to an alien-looking, appropriately named, core, which could be compared to something from Fritz Lang's Metropolis. After you gun it down you get the Stage Clear screen, but instead of ending, the level continues in an escape mini-level to then fight the final boss. Which is a mech-suit covered brain, very classical alien boss.
