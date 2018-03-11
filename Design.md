@@ -1,3 +1,9 @@
+* [Narrative structure](#narrative-structure)
+* [Analysis of each level](#analysis-of-each-level)
+* [Market Positioning](#market-positioning)
+* [Technical Profile](#technical-profile)
+* [History of the game](#history-of-the-game)
+
 ## Narrative structure
 The Earth has been compromised because an unknown life source is trying to invade us. As a response, the best fighter of our planet is sent into space with the most advanced spacecraft to protect us. 
 
