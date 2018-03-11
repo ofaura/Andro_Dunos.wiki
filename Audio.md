@@ -8,7 +8,7 @@
   * [Bosses](#bosses)
   * [Enemies](#enemies)
   * [Environmental](#environmental)
-  * [Spaceship](#spcaceship)
+  * [Spaceship](#spaceship)
   * [Power up](#power-up)
   * [UI](#ui)
 
@@ -160,7 +160,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 * Level 5
   - [Meteorite pillar joiners is destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
 
-### Character (ship)
+### Spaceship
 
 * Weapon charge
   - [Charging special](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Charging_Special_Attack.wav).
