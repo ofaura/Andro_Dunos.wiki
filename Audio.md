@@ -158,7 +158,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
   - [The roof falls](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_lvl4_roof_FALLING.wav).
 
 * Level 5
-  - [Meteorite pillar joiners is destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
+  - [Meteorite pillar joiners are destroyed](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav).
 
 ### Spaceship
 
