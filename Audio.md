@@ -79,3 +79,66 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 ***
 
 # Effects
+
+- bonus pickup
+- boss 1 pads deattach
+- boss 1 pads attach to core
+- boss 1 shooting sound
+- boss 2 laser shots
+- boss 2 machine gun shots
+- boss 2 yellow towers  end closing
+- boss 3 death
+- boss 3 punch attack
+- boss 4 1st stage movement loop
+- boss 4 flamethrower sound
+- boss 4 stage 2 oval laser shot
+- boss 6 appears
+- boss 6 lower part explosion
+- boss 7 moving core rotation loop
+- boss 7 moving laser active loop
+- boss death(1,2,4,5,6,7,8)
+- boss final thug shot
+- boss final pre explosion explosion sound
+- boss midboss predeath explosion
+- coin inserted
+- charged special attack loop
+- charging special attack
+- continue seconds counter
+- enemy green rockets launched
+- enemy medium explosion
+- enemy small explosion
+- enemy white sprite hit
+- enemy lvl1 3 shooter shot sound
+- enemy lvl4 multiple shooter shot (next to midboss)
+- enemy lvl6 drills collide withplayerorshield
+- enemy lvl 3 shooting sound
+- environment attach sound
+- environment structures rising
+- environment vertical gravity laser actioning  gravity change loop
+- environment lvl2 elevator reaches end
+- environment lvl2 roof starts falling and reaches ground
+- environment lvl2 elevator start
+- environment lvl4 thunder
+- environment lvl4 roof falling
+- evironment lvl 5 meteorite pillar joiners destroyed
+- extra life pick up
+- highscore name entry letter pass
+- highscore name entry letter select
+- intro cinematic both ships start engines
+- laser shot type-1 (main ships)
+- laser shot type-2 (main ships)
+- laser shot type-3 (main ships)
+- laser shot type-4 (main ships)
+- laser shot type change
+- laser special attack type-1 (main ships)
+- laser special attack type-2 (main ships)
+- laser special attack type-3 (main ships)
+- laser special attack type-4 (main ships)
+- level exit ship jumping speed of light
+- level exit after succes (speed of light)
+- main ships ally bomb hit
+- main ships ally missile explosion
+- main ships protective units destroyed
+- midboss lvl 2 until death to loop
+- player death explosion
+- power up picked
