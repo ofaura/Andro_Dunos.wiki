@@ -10,7 +10,7 @@
 * [Environmental](#environmental)
 * [Character (ship)](#character-(ship))
 * [Power up](#power-up)
-* [UI](#UI)
+* [UI](#ui)
 
 ## Music
 
