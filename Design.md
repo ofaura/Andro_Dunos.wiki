@@ -48,11 +48,13 @@ All Boosts that can be found in the level, are found in this order:
    - S Unit
    - BM Unit
 
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%201/Background/Background_Heat_mapl.png) of the level 1.
+
 **Stage 2 - Mechanized Unit**
 
 ![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/2-S.jpg)
 
-This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss
+This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss.
 
      The difficulty: Initially the level is relatively difficult, with the enemies coming
      from behind, they can surprise you and catch you off guard. But even If you are
@@ -79,6 +81,8 @@ All Boosts that can be found in the level, are found in this order:
    - BM UNit
    - M Unit
 
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%202/Floor/Map%20colision%20stage%202.png) of the level 2.
+
 **Stage 3 - Alien**
 
 ![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/kill%20u%20all.JPG)
@@ -103,6 +107,8 @@ All Boosts that can be found in the level, are found in this order:
    - M Unit
    - BM Unit
    - U Unit
+
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%203/Floor/collision%20layout%20lvl%203.png) of the level 3.
 
 **Stage 4 - Caven**
 
@@ -132,6 +138,8 @@ All Boosts that can be found in the level, are found in this order:
    - B UNit
    - BM Unit
 
+FALTA ESTE COLLISION LAYOUT
+
 **Stage 5 – Meteorite**
 
 ![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/5-S.JPG)
@@ -157,6 +165,8 @@ All Boosts that can be found in the level, are found in this order:
    - 2 BM Units
    - M Units
    - BM Unit  
+
+FALTA ESTE COLLISION LAYOUT
 
 **Stage 6 – Secret Base**
 
@@ -190,11 +200,13 @@ All Boosts that can be found in the level, are found in this order:
    - 3 BM Unit
    - U Unit
 
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%206/Floor/Collisions%20layout%20lvl%206.png) of the level 6.
+
 **Stage 7 – Core + Final Boss**
 
 ![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/7-S.JPG)
 
-As you start the stage you approach the ground and enemies appear form your front and from the ground. During this segment, the multiple enemies are rather similar, not much variety. However, this does not last for long since the path traveled stops being exclusively horizontal and starts being being diagonal too. On top of that you go indoors meaning that know a roof will appear. Once inside, the enemies become much more varied. After traveling inside for a while you find the boss (the Core). However, once the boss is defeated, the stage isn't over since after that you must travel further going through some sort of tunnels with doors that open and close, and also some moving scenery (all of this without any enemies to attack). After going through you end up outside and must face the final boss. Once inside is can be really easy to die due to the collisions/crashing with the floor/ceiling/doors.
+As you start the stage you approach the ground and enemies appear form your front and from the ground. During this segment, the multiple enemies are rather similar, not much variety. However, this does not last for long since the path traveled stops being exclusively horizontal and starts being being diagonal too. On top of that you go indoors meaning that know a roof will appear. Once inside, the enemies become much more varied. After traveling inside for a while you find the boss (the Core). However, once the boss is defeated, the stage isn't over since after that you must travel further going through some sort of tunnels with doors that open and close, and also some moving scenery (all of this without any enemies to attack). After going through you end up outside and must face the final boss. Once inside it can be really easy to die due to the collisions/crashing with the floor/ceiling/doors.
 
      The difficulty: During the first segment the difficulty isn't too great, since the number
      of enemies isn't varied and the enemies themselves aren't relatively hard, you aren't
@@ -218,6 +230,10 @@ All Boosts that can be found in the level, are found in this order:
    - S Unit
    - 2 Bm units
    - BM Unit
+
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%207/Floor/Map%20colision%20stage%207.png) of the level 7.
+
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Final%20Boss/Floor/BackGround_lv8_colision%20map%20(1).png) of the path before the final boss.
 
 (s-> b)(b->m)(m->u)(u->s)
 
