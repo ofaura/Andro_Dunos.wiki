@@ -1,10 +1,10 @@
-We can divide the audio of Andro Dunos between effects and music. If you want to check all the sounds of the game [click here](https://downloads.khinsider.com/game-soundtracks/album/andro-dunos-arcade).
+
 
 ***
 
 # Music
 
-Inside music we can subdivide them in different sections: menus, stages, bosses and others.
+Inside music we can subdivide them in different sections: menus, stages, bosses and others. click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Music) to go to the music folder with all the audios.
 
 ### Menu music
 
@@ -81,6 +81,8 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 ***
 
 # Sound Effects
+
+Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up, UI. click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
 
 ## Bosses
 
