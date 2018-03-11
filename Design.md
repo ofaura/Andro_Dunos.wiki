@@ -359,6 +359,8 @@ Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
 
 Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
 
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/mmmmm.jpg)
+
 Extra Life - Gives another free life to the player
 
 ### Arsenal
