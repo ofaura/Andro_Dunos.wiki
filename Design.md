@@ -55,9 +55,9 @@ All Boosts that can be found in the level, are found in this order, in order to 
 
 **Stage 2 - Mechanized Unit**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/2-S.jpg)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/2-S.jpg)
 
-This level starts in, as the stage name implies, what appears some sort of mechanized unit(?)... Vague and generic name aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss.
+This level starts in, as the stage name implies, what appears to be some sort of mechanized unit. Vague and generic names aside, this is the most "versatile" of all the levels by far, since the stage moves horizontally, vertically and back and forth. We start of going froward horizontally and encounter a decent a mount off enemies coming from the front and the back, with a also decent amount of variety, there are peaces of ceiling and floor occasionally on this segment(if you crash you die). After that, you enter elevator, and you are attacked from the ceiling, the floor and the sides. Once you leave the elevator you face the mini-boss (with a permanent ceiling and floor). Then you go forward facing more enemies until you meet the Stage Boss.
 
      The difficulty: Initially the level is relatively difficult, with the enemies coming
      from behind, they can surprise you and catch you off guard. But even If you are
@@ -88,7 +88,7 @@ All Boosts that can be found in the level, are found in this order:
 
 **Stage 3 - Alien**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/kill%20u%20all.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/kill%20u%20all.JPG)
 
 The stage is by far the most straight forward stage in the entire game, you are inside some sort of alien place (with a ceiling and floor, which can kill you if touched). However, despite of the amount it only moving horizontally and forward, in this stage all enemies are unique, and there is a large variety of them coming from multiple places(primarily from the front though). Past all the enemies we find the final boss.
 
@@ -115,7 +115,7 @@ All Boosts that can be found in the level, are found in this order:
 
 **Stage 4 - Caven**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/4-S.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/4-S.JPG)
 
 This stage takes place underground, and it is relatively straightforward. But, it isn't entirely so, the floor and the ceiling (which you can crash on) are sometimes removed and at one point occasionally move. After that you face off with them mini Boss. Then you Proceed to take on more enemies, which are varied, and well-placed to finally take the Stage Boss.
 
@@ -145,7 +145,7 @@ All Boosts that can be found in the level, are found in this order:
 
 **Stage 5 – Meteorite**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/5-S.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/5-S.JPG)
 
 It takes place in outer space, with multiple meteorites which you either have to dodge or destroy if you don’t want to die. Further down the line, the vast amount of destroyable meteorites disappear and are replaces by a few big indestructible meteorites and. The indestructible meteorites are replaced once again with the smaller, destroyable and more frequent ones. Once the small meteorite segment ends, a mini-boss appears alongside ground reinforcements (that shoot you). After the mini-boss is killed the player is tasked to destroy some elements in-between/on big meteorites in order to proceed through the stage (enemies are sill present), while also trying to avoid big meteors. After that second mini-boss appears the meteorites disappear for the remainder of the stage. After the death of the 2 mini-boss, a few enemies until the Stage 5 Boss appears. Aside from dying form colliding with enemies, doing so with the metorites is the only other way to die from collisions in this stage 
  
@@ -173,7 +173,7 @@ All Boosts that can be found in the level, are found in this order:
 
 **Stage 6 – Secret Base**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/6-S.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/6-S.JPG)
 
 This stage take place in a Secret Base, that appears to be underground. From slightly after beginning, multiple enemies attack from different positions(ground, celling, and front). After that the enemy of a line of ball spikes that rotate After that, we enter a very narrow segment with multiple enemies that come out of the ground and celling and shoot at you. After the narrow segment, enemies disappear and a mini-boss with homing missiles appears and we leave the underground base, and find what appears to be a city(we know this through the background), this eases the situation due to the fact that the celling and the ground are no longer there to kill you. After the mini-boss is killed/leaves. After that the only thing left to do is to go  forward until you arrive to the boss, although on the way there a very powerful enemy appears in order to stop you.
 
@@ -207,7 +207,7 @@ All Boosts that can be found in the level, are found in this order:
 
 **Stage 7 – Core + Final Boss**
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/7-S.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/7-S.JPG)
 
 As you start the stage you approach the ground and enemies appear form your front and from the ground. During this segment, the multiple enemies are rather similar, not much variety. However, this does not last for long since the path traveled stops being exclusively horizontal and starts being being diagonal too. On top of that you go indoors meaning that know a roof will appear. Once inside, the enemies become much more varied. After traveling inside for a while you find the boss (the Core). However, once the boss is defeated, the stage isn't over since after that you must travel further going through some sort of tunnels with doors that open and close, and also some moving scenery (all of this without any enemies to attack). After going through you end up outside and must face the final boss. Once inside it can be really easy to die due to the collisions/crashing with the floor/ceiling/doors.
 
@@ -363,9 +363,9 @@ Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
 ![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/U.JPG)
 
 Whenever a power up drops, given a certain time it will change what kind of upgrade it gives. For example
-If a S Unit drops then it will give us B Unit later, after a certain time it will go to S once again, and so on:
+If a S Unit drops after a short wait it will turn in to a B unit, it follows this order:
 
-(S -> B)* This is the example
+(S -> B)
 
 (B -> M)
 
@@ -375,11 +375,11 @@ If a S Unit drops then it will give us B Unit later, after a certain time it wil
 
 Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
 
-![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/mmmmm.jpg)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/mmmmm.jpg)
 
 Extra Life - Gives another free life to the player
 
-![when it all went wrong](https://github.com/ofaura/Andro_Dunos/blob/master/images/ahhh.JPG)
+![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/ahhh.JPG)
 
 ### Arsenal
 
