@@ -342,6 +342,7 @@ All Boosts that can be found in the level, are found in this order:
 There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item
 
 Power Up - S: Increases the level of weapon 1 for all arsenals by 1.
+![wha?](https://github.com/ofaura/Andro_Dunos/blob/master/images/B.JPG)
 Power Up - B: Increases the level of weapon 2 for all arsenals by 1.
 Power Up - M: Increases the level of weapon 3 for all arsenals by 1.
 Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
