@@ -92,3 +92,5 @@ You can check out the sprites of the HUD if you click [here](https://github.com/
            the "defense"(also constant in all arsenals, but each one uses the it differently).
 
     Red: Specifies which statistics belong to what player (1P or 2P).
+
+[Back to top](#content-of-the-section)
