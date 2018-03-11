@@ -346,11 +346,13 @@ Power Up - B: Increases the level of weapon 2 for all arsenals by 1.
 Power Up - M: Increases the level of weapon 3 for all arsenals by 1.
 Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
 
-Bonus Multiplier - BM: 
+Bonus Multiplier - BM: The Bonus multiplier end adds score points to the player at the end of the level. The more you collect the greater the bonus. There are always 7 on each level.
+
+Extra Life - Gives another free life to the player
 
 ### Arsenal
 
-Easily one of the most important aspects of the game are the types of weapons you can use in order eliminate enemies. There are 4 Types of Arsenals, each of them with 4 weapons. Each weapon of any arsenal can be upgraded at least up to level 3, using the power ups, and If you upgrade your first weapon of your 1st arsenal you will also upgrade each first weapons of all arsenals, and so on. Furthermore, each arsenal type (Type-N) has its own unique special attack. Every time you start a stage and every time you get two power ups, you will have a special attack available. All arsenal types share the same 3rd weapon, and also the 4th one. However, the 4th one acts differently depending on your Type-N.
+Easily one of the most important aspects of the game are the types of weapons you can use in order eliminate enemies. There are 4 Types of Arsenals, each of them with 4 weapons. Each weapon of any arsenal can be upgraded at least up to level 3, using the power ups, and If you upgrade your first weapon of your 1st arsenal you will also upgrade each first weapons of all arsenals, and so on. Furthermore, each arsenal type (Type-N) has its own unique special attack. Every time you start a stage and every time you get two power ups, you will have a special attack available. All arsenal types share the same 3rd weapon, and also the 4th one. However, the 4th one acts differently depending on your Type-N. It is worth pointing out that when your weapon level is 0, it is doesn't do anything (this never happens to the Weapon 1). Also, when you are using a Type-N/arsenal you use all weapons at once (you don't switch between them), assuming that no weapon is at level 0.
 
 Weapon 3 (M): Shoots Homing Missiles, which follow enemies anywhere on the screen in order to destroy them.
 
