@@ -55,3 +55,5 @@ The artists did a good job of making the base feel hidden by slowly adding more 
 
 ### Stage 7 - Core + Final Boss
 After breaching the final defences of man-kinds greatest threat, you've reached "The Core". The design of this part of the game is a much less human looking technology, with its use of purple and yellow and its over complicated circuits. It all hypes up to an alien-looking, appropriately named, core, which could be compared to something from Fritz Lang's Metropolis. After you gun it down you get the Stage Clear screen, but instead of ending, the level continues in an escape mini-level to then fight the final boss. Which is a mech-suit covered brain, very classical alien boss.
+
+[Back to top](#content-of-the-section)
