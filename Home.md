@@ -50,4 +50,4 @@ to advance through levels and defeat the alien invaders of the Earth.
 * [Audio](https://github.com/ofaura/Project1/wiki/Audio)
 * [Art](https://github.com/ofaura/Project1/wiki/Art)
 
-[Back to top](#andro-dunos).
+Go [back to top](#andro-dunos).
