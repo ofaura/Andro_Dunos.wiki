@@ -301,7 +301,7 @@ All Boosts that can be found in the level, are found in this order.
 |  ![5](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%205.png)   |  100  |  Score  |  5  |
 |  ![6](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%206.png)   |  150  |  70000  |  6  |
 |  ![7](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Boss%207.png)   |  70   |  30000  |  7  |
-|  ![8]()   |  210  |  200000 |  8  |
+|  ![8](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/Boss/Final%20boss.png)   |  210  |  200000 |  8  |
 
 ***
 
