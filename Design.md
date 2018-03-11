@@ -408,7 +408,7 @@ Weapon 2 (S): Shoots a missile which travels horizontally towards the ground.
 Weapon 4 (U): The weapon adds two spherical things that spin circularly around the player spaceship in order to protect it from enemies and their attacks
 
      Power up: Each power up will change the energy color in the spherical object and
-     also increase defensive capabilities. It has 3 levels.
+     also increase defensive capabilities. It has 8 levels.
 
 Special Attack: Shoots a multiple energy ellipses forwards covering a large area and also shoots multiple spheres upwards and downwards.
 
@@ -434,7 +434,7 @@ Weapon 2 (S): Drops a  bomb/missile downwards.
 Weapon 4 (U): The weapon adds two spherical things that will position themselves on top and below the player respectively in order to protect them.
 
      Power up: Each power up will change the energy color in the spherical object and
-     also increase defensive capabilities. It has 3 levels.
+     also increase defensive capabilities. It has 8 levels.
 
 Special Attack: Shoots multiple energy spheres towards the front and towards the back. With the back shot having a greater angle of its spread shot
 
@@ -459,7 +459,7 @@ Weapon 2 (S): Drops a  bomb which moves parabolically downwards.
 Weapon 4 (U): The weapon adds two spherical things that will position themselves on front the player in order to protect them.
 
      Power up: Each power up will change the energy color in the spherical object and
-     also increase defensive capabilities. It has 3 levels.
+     also increase defensive capabilities. It has 8 levels.
 
 Special Attack: Shoots 3 continuous lightning lasers (with an angle of 120º between them) that spin around the player.
 
@@ -481,7 +481,7 @@ Weapon 2 (S): Shots green lasers horizontally, both upwards and downwards.
 Weapon 4 (U): The weapon adds two spherical things that will position themselves behind the player in order to protect them.
 
      Power up: Each power up will change the energy color in the spherical object and
-     also increase defensive capabilities. It has 3 levels.
+     also increase defensive capabilities. It has 8 levels.
 
 Special Attack: Shoots 2 rounds of explosives forwards in the way of a spread out shot (like a shotgun).
 
