@@ -101,12 +101,12 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
   * [Boss 1 pads deattach](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_1_PADS_DEATTACH.wav).
   * [Boss 1 pads attach to core](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_1_Pads_ATTACH_to_core.wav).
   * [Boss 1 shooting sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_1_Shooting_sound.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 2
   * [Boss 2 laser shots](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_2_LASER_SHOTS.wav).
   * [Boss 2 machine gun shots](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_2_machine_gun_SHOTS.wav).
   * [Boss 2 yellow towers  end closing](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_2_yellow_towers%20_END_CLOSING.wav).
-  * [Boss death (1,2,4,5,6,7,8)](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
+  * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav).
 * Boss 3  
    * [Boss 3 punch attack](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Punch_ATTACK.wav).
    * [Boss death](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_3_Death.wav).
