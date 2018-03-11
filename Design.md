@@ -380,9 +380,29 @@ Weapon 2 (S): Drops a  bomb which moves parabolically downwards.
 
      power up: Next upgrade will add a bomb that moves parabolically upwards.
      Other upgrades will also increase its power and make the ship shoot
-     2 bombs, backwards in the same way as the ones in the front
+     2 bombs, backwards in the same way as the ones in the front. it has 5
+     levels.
 
 Weapon 4 (U): The weapon adds two spherical things that will position themselves on front the player in order to protect them.
+
+     power up: Each power up will change the energy color in the spherical object and
+     also increase defensive capabilities. It has 3 levels.
+
+
+**Type-4**
+
+Weapon 1 (B): This weapon shoots and attack that acts as a shotgun (spread out shot), However the rate of fire is the same as the other weapons 1 (unlike a shotgun).
+
+     power up: The upgrades increase the angle of the spread shot and the amount of
+     "bullets" in one shot. It has 7 levels
+
+Weapon 2 (S): Shots green lasers horizontally, both upwards and downwards.
+
+     power up: As you upgrade the attack, you will increase the rate of fire and
+     at a certain point the spaceship will also shot lasers diagonally and backwards,
+     one upwards and one downwards.
+
+Weapon 4 (U): The weapon adds two spherical things that will position themselves behind the player in order to protect them.
 
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
