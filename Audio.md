@@ -1,5 +1,5 @@
-* [Menu music](#menu music)
-* [Stage music](#stage-music)
+* [Menu music](#menu-music)
+** [Stage music](#stage-music)
 
 # Music
 
