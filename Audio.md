@@ -22,33 +22,60 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Neo Geo Logo](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/01_Neo_Geo_Logo.ogg).
 
+![Neo Geo Logo](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/NEOGEOlogo.png).
+
 [Take Off](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/03_Take_Off.ogg).
+
+![Take Off](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/take%20off.PNG).
 
 [Tutorial](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/17_Credits.ogg).
 
+![Tutorial](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/tutorial.PNG).
+
 [Credits](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/17_Credits.ogg).
+
+![Credits](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/credits.PNG).
 
 ### Stage music
 
 [Stage 1: The Moon Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/04_Stage_1%20-The%20Moon-Loop.ogg).
 
+![Stage 1: The Moon Loop](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/stage%201.PNG).
+
 [Stage 2: Mechanized Unit Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2-Mechanized-Unit-Intro.ogg).
+
+![Stage 2: Mechanized Unit Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2-Mechanized-Unit-Intro.ogg).
 
 [Stage 2: Mechanized Unit Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2%20-Mechanized-Unit-Loop.ogg).
 
+![Stage 2: Mechanized Unit Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/07_Stage_2%20-Mechanized-Unit-Loop.ogg).
+
 [Stage 3: Alien Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/09_Stage_3-Alien-Intro.ogg).
+
+![Stage 3: Alien Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/09_Stage_3-Alien-Intro.ogg).
 
 [Stage 3: Alien Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/09_Stage_3-Alien-Loop.ogg).
 
+![Stage 3: Alien Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/09_Stage_3-Alien-Loop.ogg).
+
 [Stage 4: Caven Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/11_Stage_4%20-Caven-Intro.ogg).
+
+![Stage 4: Caven Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/11_Stage_4%20-Caven-Intro.ogg).
 
 [Stage 4: Caven Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/11_Stage_4%20-Caven-Loop.ogg).
 
+![Stage 4: Caven Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/11_Stage_4%20-Caven-Loop.ogg).
+
 [Stage 5: Meteorite Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/12_Stage_5-Meteorite-Loop.ogg).
+
+![Stage 5: Meteorite Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/12_Stage_5-Meteorite-Loop.ogg).
 
 [Stage 6: Secret Base Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/13_Stage_6%20-Secret-Base-Intro.ogg).
 
+![Stage 6: Secret Base Intro](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/13_Stage_6%20-Secret-Base-Intro.ogg).
+
 [Stage 6: Secret Base Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/13_Stage_6-Secret-Base-Loop.ogg).
+
 
 [Stage 7: Core Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/14_Stage_7-Core-Loop.ogg).
 
