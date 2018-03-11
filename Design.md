@@ -311,6 +311,17 @@ All Boosts that can be found in the level, are found in this order.
 
 ## Gameplay
 
+### Items
+
+There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item
+
+Power Up - S: Increases the level of weapon 1 for all arsenals by 1.
+Power Up - B: Increases the level of weapon 2 for all arsenals by 1.
+Power Up - M: Increases the level of weapon 3 for all arsenals by 1.
+Power Up - U: Increases the level of weapon 4 for all arsenals by 1.
+
+Bonus Multiplier - BM: 
+
 ### Arsenal
 
 Easily one of the most important aspects of the game are the types of weapons you can use in order eliminate enemies. There are 4 Types of Arsenals, each of them with 4 weapons. Each weapon of any arsenal can be upgraded at least up to level 3, using the power ups, and If you upgrade your first weapon of your 1st arsenal you will also upgrade each first weapons of all arsenals, and so on. Furthermore, each arsenal type (Type-N) has its own unique special attack. Every time you start a stage and every time you get two power ups, you will have a special attack available. All arsenal types share the same 3rd weapon, and also the 4th one. However, the 4th one acts differently depending on your Type-N.
