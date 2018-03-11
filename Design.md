@@ -492,3 +492,5 @@ The Andro Dunos game for arcade has three controls:
 * A button to change the type of weapon.
 
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/ad_contorls.PNG)
+
+[Back to top](#Design)
