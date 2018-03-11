@@ -493,4 +493,4 @@ The Andro Dunos game for arcade has three controls:
 
 ![couldn't load image](https://github.com/ofaura/Andro_Dunos/blob/master/images/ad_contorls.PNG)
 
-[Back to top](#Content of the section)
+[Back to top](#content-of-the-section)
