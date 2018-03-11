@@ -78,9 +78,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 ***
 
-# Effects
-
-- bonus pickup
+# Sound Effects
 
 ## Bosses
 
@@ -105,11 +103,8 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - boss midboss predeath explosion
 - midboss lvl 2 until death to loop
 
+## Enemies
 
-- coin inserted
-- charged special attack loop
-- charging special attack
-- continue seconds counter
 - enemy green rockets launched
 - enemy medium explosion
 - enemy small explosion
@@ -118,6 +113,9 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - enemy lvl4 multiple shooter shot (next to midboss)
 - enemy lvl6 drills collide withplayerorshield
 - enemy lvl 3 shooting sound
+
+## Enviromental
+
 - environment attach sound
 - environment structures rising
 - environment vertical gravity laser actioning  gravity change loop
@@ -127,10 +125,11 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - environment lvl4 thunder
 - environment lvl4 roof falling
 - evironment lvl 5 meteorite pillar joiners destroyed
-- extra life pick up
-- highscore name entry letter pass
-- highscore name entry letter select
-- intro cinematic both ships start engines
+
+## Character (ship)
+
+- charged special attack loop
+- charging special attack
 - laser shot type-1 (main ships)
 - laser shot type-2 (main ships)
 - laser shot type-3 (main ships)
@@ -146,4 +145,19 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 - main ships ally missile explosion
 - main ships protective units destroyed
 - player death explosion
+
+## Power Up
+
+- bonus pickup
+- extra life pick up
 - power up picked
+- power up until shields equipped
+- power up until shields equipping
+
+## UI
+
+- coin inserted
+- continue seconds counter
+- highscore name entry letter pass
+- highscore name entry letter select
+- intro cinematic both ships start engines
