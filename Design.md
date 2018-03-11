@@ -233,7 +233,7 @@ All Boosts that can be found in the level, are found in this order:
 
 [Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%207/Floor/Map%20colision%20stage%207.png) of the level 7.
 
-[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Final%20Boss/Floor/BackGround_lv8_colision%20map%20(1).png) of the path before the final boss.
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Final%20Boss/Floor/BackGround_lv8_colision%20map%20(1).png) of the final boss level.
 
 (s-> b)(b->m)(m->u)(u->s)
 
