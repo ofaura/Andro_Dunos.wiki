@@ -1,3 +1,4 @@
+Content of the section:
 * [Genre](#genre)
 * [Similar games](#similar-games)
 * [Market Positioning](#market-positioning)
