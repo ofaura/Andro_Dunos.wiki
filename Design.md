@@ -340,8 +340,9 @@ Weapon 4 (U): The weapon adds two spherical things that spin circularly around t
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
+Special Attack: Shoots a multiple energy ellipses forwards covering a large area and also shoots multiple spheres upwards and downwards.
 
-
+***
 
 **Type-2**
 
@@ -365,7 +366,9 @@ Weapon 4 (U): The weapon adds two spherical things that will position themselves
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
+Special Attack: Shoots multiple energy spheres towards the front and towards the back. With the back shot having a greater angle of its spread shot
 
+***
 
 **Type-3**
 
@@ -388,6 +391,9 @@ Weapon 4 (U): The weapon adds two spherical things that will position themselves
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
+Special Attack: Shoots 3 continuous lightning lasers (with an angle of 120º between them) that spin around the player.
+
+***
 
 **Type-4**
 
@@ -407,7 +413,7 @@ Weapon 4 (U): The weapon adds two spherical things that will position themselves
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
-
+Special Attack: Shoots 2 rounds of explosives forwards in the way of a spread out shot (like a shotgun).
 
 ### Controls
 The Andro Dunos game for arcade has three controls:
