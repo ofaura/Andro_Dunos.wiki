@@ -1,16 +1,16 @@
 ### Content of the section:
 * [Music](#music)
-* [Menu music](#menu-music)
-* [Stage music](#stage-music)
-* [Boss music](#boss-music)
-* [Other music](#other-music)
+  * [Menu music](#menu-music)
+  * [Stage music](#stage-music)
+  * [Boss music](#boss-music)
+  * [Other music](#other-music)
 * [Sound effects](#sound-effects)
-* [Bosses](#bosses)
-* [Enemies](#enemies)
-* [Environmental](#environmental)
-* [Character (ship)](#character-(ship))
-* [Power up](#power-up)
-* [UI](#ui)
+  * [Bosses](#bosses)
+  * [Enemies](#enemies)
+  * [Environmental](#environmental)
+  * [Character (ship)](#character-(ship))
+  * [Power up](#power-up)
+  * [UI](#ui)
 
 ***
 
