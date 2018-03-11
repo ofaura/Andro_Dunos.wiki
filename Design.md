@@ -138,7 +138,7 @@ All Boosts that can be found in the level, are found in this order:
    - B UNit
    - BM Unit
 
-FALTA ESTE COLLISION LAYOUT
+[Collision layout](https://github.com/ofaura/Andro_Dunos/blob/master/Andro_Dunos_Sprites/Stage%204/Floor/collision%20layout4.png) of the level 4.
 
 **Stage 5 – Meteorite**
 
