@@ -1,4 +1,4 @@
-### Content of the page:
+### Content of the section:
 * [Music](#music)
 * [Menu music](#menu-music)
 * [Stage music](#stage-music)
