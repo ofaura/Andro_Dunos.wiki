@@ -98,7 +98,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 
 ### Bosses
 
-- Boss 1 pads deattach.
+- [Boss 1 pads deattach](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Boss_1_PADS_DEATTACH.wav).
 - Boss 1 pads attach to core.
 - Boss 1 shooting sound.
 - Boss 2 laser shots.
