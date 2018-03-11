@@ -94,7 +94,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up and UI. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
 
-## Bosses
+### Bosses
 
 - Boss 1 pads deattach.
 - Boss 1 pads attach to core.
@@ -117,7 +117,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - Midboss predeath explosion.
 - Midboss lvl 2 until death to loop.
 
-## Enemies
+### Enemies
 
 - Enemy green rockets launched.
 - Enemy medium explosion.
@@ -128,7 +128,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - Enemy lvl6 drills collide withplayerorshield.
 - Enemy lvl 3 shooting sound.
 
-## Enviromental
+### Enviromental
 
 - Environment attach sound.
 - Environment structures rising.
@@ -140,7 +140,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - Environment lvl4 roof falling.
 - Evironment lvl 5 meteorite pillar joiners destroyed.
 
-## Character (ship)
+### Character (ship)
 
 - Charged special attack loop.
 - Charging special attack.
@@ -160,7 +160,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - Main ships protective units destroyed.
 - Player death explosion.
 
-## Power Up
+### Power Up
 
 - Bonus pickup.
 - Extra life pick up.
@@ -168,7 +168,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - Power up until shields equipped.
 - Power up until shields equipping.
 
-## UI
+### UI
 
 - Coin inserted.
 - Continue seconds counter.
