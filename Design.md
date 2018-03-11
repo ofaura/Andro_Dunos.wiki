@@ -269,7 +269,7 @@ All Boosts that can be found in the level, are found in this order.
 |  ![43](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/5_.PNG)   |  2   |  ?   |  200 |  5  |  no ranged attack  |
 |  ![44](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/6_.PNG)   |  10  |  1   |  100 |  5  |  -  |
 |  ![45](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/7_.PNG)   |  2   |  4   |  150 |  5  |  no ranged attack  |
-|  ![46](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/8_.PNG)   |  1   |  ?   |  50  |  5,6  |  moves to character  |
+|  ![46](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/8_.PNG)   |  1   |  ?   |  50  |  5,6  |  -  |
 |  ![47](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/9_.PNG)   |  30  |  5   |  150 |  5,6  |  -  |
 |  ![66](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%205/10_.PNG)  |  20  |  ?   |  1000|  5  |  -  |
 |  ![49](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/1_.PNG)   |  10  |  2   |  250 |  6  |  -  |
@@ -278,9 +278,9 @@ All Boosts that can be found in the level, are found in this order.
 |  ![53](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/4_.PNG)   |  10  |  2   |  1000|  6  |  -  |
 |  ![54](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/2_.PNG)   |  5   |  6   |  200 |  6  |  -  |
 |  ![67](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%206/9_.PNG)   |  5   |  1   |  500 |  6  |  -  |
-|  ![68](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/5_.PNG)   |  10   |  3   |  0 |  7  |  -  |
-|  ![69](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/3_.PNG)   |  2   |  6   |  100 |  7  |  -  |
-|  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/4_.PNG)   |  3   |  3   |  300 |  7  |  -  |
+|  ![68](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/5_.PNG)   |  10   |  3   |  0 |  7  |  no ranged attack  |
+|  ![69](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/3_.PNG)   |  2   |  6   |  100 |  7  |  no ranged attack  |
+|  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/4_.PNG)   |  3   |  3   |  300 |  7  |  no ranged attack  |
 |  ![70](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%207/1_.PNG)   |  15   |  1   |  1000 |  7  |  -  |
 
 #### Tank enemies
