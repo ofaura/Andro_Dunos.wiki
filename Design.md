@@ -339,7 +339,11 @@ All Boosts that can be found in the level, are found in this order:
 
 ### Items
 
-There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item
+There are 4 different power ups, 1 Bonus Multiplier and an Extra Life item. The only way to get the power ups are through this enemy:
+
+![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)
+
+And the Bonus Multipliers are found throughout the stage, when certain enemies are killed, there are 7 per level.
 
 Power Up - S: Increases the level of weapon 1 for all arsenals by 1.
 
