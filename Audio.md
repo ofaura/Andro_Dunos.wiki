@@ -135,7 +135,7 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 [Boss 8 Loop](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Music/15_Boss_4_(Stage_7)-Loop.ogg).
 
-!Boss 8 Loop](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/final%20boss.PNG)
+![Boss 8 Loop](https://github.com/ofaura/Andro_Dunos/blob/master/images/audio%20images/final%20boss.PNG)
 
 ### Other music
 
