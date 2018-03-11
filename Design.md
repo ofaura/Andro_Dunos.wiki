@@ -338,6 +338,28 @@ Weapon 4 (U): The weapon adds two spherical things that spin circularly around t
      also increase defensive capabilities. It has 3 levels.
 
 
+**Type-2**
+
+Weapon 1 (B): Shots a laser beam on the front going forward, and on the back going backwards.
+
+     power up: The power ups will increase the power of the lasers, but it doesn't
+     work the same for the front and back, for both it will increase the amount of
+     lasers in a single shot. The backwards shot will increase the area of shot,
+     but shots will be less concerted. The front will focus on attacking a specific
+     spot. it has 7 levels.
+
+Weapon 2 (S): Drops a  bomb/missile downwards.
+
+     power up: The first one will add a second missile/bomb which shoots upwards.
+     Another upgrade will add two more bombs/missiles that will shot diagonally
+     forward, its power will also increase. And the rest will increase the power
+     and/or the frequency of the shots. It has 5 levels.
+
+Weapon 4 (U): The weapon adds two spherical things that spin circularly that will position themselves on top and below the player respectively in order to protect them.
+
+     power up: Each power up will change the energy color in the spherical object and
+     also increase defensive capabilities. It has 3 levels.
+
 ### Controls
 The Andro Dunos game for arcade has three controls:
 * An eight-way joystick in order to move the spaceship.
