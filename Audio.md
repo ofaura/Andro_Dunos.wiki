@@ -82,86 +82,86 @@ Inside music we can subdivide them in different sections: menus, stages, bosses 
 
 # Sound Effects
 
-Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up, UI. click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
+Inside sound effects we can subdivide them in different sections: bosses, enemies, enviromental, character, power up and UI. Click [here](https://github.com/ofaura/Andro_Dunos/tree/master/AUDIO/Sound%20FX) to go to the SFX folder with all the audios.
 
 ## Bosses
 
-- boss 1 pads deattach
-- boss 1 pads attach to core
-- boss 1 shooting sound
-- boss 2 laser shots
-- boss 2 machine gun shots
-- boss 2 yellow towers  end closing
-- boss 3 death
-- boss 3 punch attack
-- boss 4 1st stage movement loop
-- boss 4 flamethrower sound
-- boss 4 stage 2 oval laser shot
-- boss 6 appears
-- boss 6 lower part explosion
-- boss 7 moving core rotation loop
-- boss 7 moving laser active loop
-- boss death(1,2,4,5,6,7,8)
-- boss final thug shot
-- boss final pre explosion explosion sound
-- boss midboss predeath explosion
-- midboss lvl 2 until death to loop
+- Boss 1 pads deattach.
+- Boss 1 pads attach to core.
+- Boss 1 shooting sound.
+- Boss 2 laser shots.
+- Boss 2 machine gun shots.
+- Boss 2 yellow towers  end closing.
+- Boss 3 death.
+- Boss 3 punch attack.
+- Boss 4 1st stage movement loop.
+- Boss 4 flamethrower sound.
+- Boss 4 stage 2 oval laser shot.
+- Boss 6 appears.
+- Boss 6 lower part explosion.
+- Boss 7 moving core rotation loop.
+- Boss 7 moving laser active loop.
+- Boss death (1,2,4,5,6,7,8).
+- Boss final thug shot.
+- Boss final pre explosion explosion sound.
+- Midboss predeath explosion.
+- Midboss lvl 2 until death to loop.
 
 ## Enemies
 
-- enemy green rockets launched
-- enemy medium explosion
-- enemy small explosion
-- enemy white sprite hit
-- enemy lvl1 3 shooter shot sound
-- enemy lvl4 multiple shooter shot (next to midboss)
-- enemy lvl6 drills collide withplayerorshield
-- enemy lvl 3 shooting sound
+- Enemy green rockets launched.
+- Enemy medium explosion.
+- Enemy small explosion.
+- Enemy white sprite hit.
+- Enemy lvl1 3 shooter shot sound.
+- Enemy lvl4 multiple shooter shot (next to midboss).
+- Enemy lvl6 drills collide withplayerorshield.
+- Enemy lvl 3 shooting sound.
 
 ## Enviromental
 
-- environment attach sound
-- environment structures rising
-- environment vertical gravity laser actioning  gravity change loop
-- environment lvl2 elevator reaches end
-- environment lvl2 roof starts falling and reaches ground
-- environment lvl2 elevator start
-- environment lvl4 thunder
-- environment lvl4 roof falling
-- evironment lvl 5 meteorite pillar joiners destroyed
+- Environment attach sound.
+- Environment structures rising.
+- Environment vertical gravity laser actioning  gravity change loop.
+- Environment lvl2 elevator reaches end.
+- Environment lvl2 roof starts falling and reaches ground.
+- Environment lvl2 elevator start.
+- Environment lvl4 thunder.
+- Environment lvl4 roof falling.
+- Evironment lvl 5 meteorite pillar joiners destroyed.
 
 ## Character (ship)
 
-- charged special attack loop
-- charging special attack
-- laser shot type-1 (main ships)
-- laser shot type-2 (main ships)
-- laser shot type-3 (main ships)
-- laser shot type-4 (main ships)
-- laser shot type change
-- laser special attack type-1 (main ships)
-- laser special attack type-2 (main ships)
-- laser special attack type-3 (main ships)
-- laser special attack type-4 (main ships)
-- level exit ship jumping speed of light
-- level exit after succes (speed of light)
-- main ships ally bomb hit
-- main ships ally missile explosion
-- main ships protective units destroyed
-- player death explosion
+- Charged special attack loop.
+- Charging special attack.
+- Laser shot type-1 (main ships).
+- Laser shot type-2 (main ships).
+- Laser shot type-3 (main ships).
+- Laser shot type-4 (main ships).
+- Laser shot type change.
+- Laser special attack type-1 (main ships).
+- Laser special attack type-2 (main ships).
+- Laser special attack type-3 (main ships).
+- Laser special attack type-4 (main ships).
+- Level exit ship jumping speed of light.
+- Level exit after succes (speed of light).
+- Main ships ally bomb hit.
+- Main ships ally missile explosion.
+- Main ships protective units destroyed.
+- Player death explosion.
 
 ## Power Up
 
-- bonus pickup
-- extra life pick up
-- power up picked
-- power up until shields equipped
-- power up until shields equipping
+- Bonus pickup.
+- Extra life pick up.
+- Power up picked.
+- Power up until shields equipped.
+- Power up until shields equipping.
 
 ## UI
 
-- coin inserted
-- continue seconds counter
-- highscore name entry letter pass
-- highscore name entry letter select
-- intro cinematic both ships start engines
+- Coin inserted.
+- Continue seconds counter.
+- Highscore name entry letter pass.
+- Highscore name entry letter select.
+- Intro cinematic both ships start engines.
