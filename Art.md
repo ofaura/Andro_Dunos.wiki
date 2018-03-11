@@ -29,5 +29,14 @@ All sprites of the game are available [here](https://github.com/ofaura/Andro_Dun
 ## Level Art
 As we previously mentioned, the game follows a comic inspired sci-fi style, but each level brings something uniqye to the game:
 
-### **Act 1 - The Moon**
-The first level follows a very generic level 1 simplistic design, where the player flies over the surface if the moon to then enter a crater with sandworms lurking in their depths to then come back out and defeat the boss. While being generic, the level takes inspiration from the likes of Frank Herbert's Dune. 
+### Stage 1 - The Moon
+The first level follows a very generic level 1 simplistic design, where the player flies over the surface if the moon to then enter a crater with sand-worms lurking in their depths to then come back out and defeat the boss. While being generic, the level takes inspiration from the likes of Frank Herbert's Dune. 
+
+### Stage 2 - Mechanized Unit
+In this stage, the player enters a giant building controlled by an AI unit which you fight after going through the necessary horde of enemies and the mini-boss. This level is a prime example if the mood analysis' reference to that dark Japanese 80's and 90's style sci-fi, with an extremely industrial-heavy setting.
+
+### Stage 3 - Alien
+What would a Japanese sci-fi game be without a level inside of some giant alive alien? Andro Dunos' Stage 3 covers an art style that is extremely common in the genre as can be seen in games like Salamander and X-Multiply. With heaps of level-unique enemies that represent different bodily defences, as well as a frog-like alien boss with 3 tongues.
+
+### Stage 4 - Cavern
+From an artistic point of view, this level is extremely well done, it adds lots of detail in the gameplay that would be unique to caverns, your space to move is reduced, and you sometimes have to shoot your way past walls. The final boss of this level is a massive steampunk inspired flamethrower truck, reminiscent of Mad Max.
