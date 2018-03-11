@@ -6,6 +6,7 @@ The fighter will face eight bosses, each one in a separate level with different 
 There is also the option of playing two persons at once.
 
 
+
 ## Analysis of each level
 
 All stages have 7 BM
