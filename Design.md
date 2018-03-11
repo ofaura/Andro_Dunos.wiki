@@ -320,6 +320,8 @@ Weapon 3 (M): Shoots Homing Missiles, which follow enemies anywhere on the scree
      power up: Power ups will increase the damage and fire rate of the homing missiles.
      It has 5 levels.
 
+
+
 **Type-1**
 
 Weapon 1 (B): Shoots laser beams horizontally, perfect for enemies in front of you
@@ -337,6 +339,8 @@ Weapon 4 (U): The weapon adds two spherical things that spin circularly around t
 
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
+
+
 
 
 **Type-2**
@@ -361,6 +365,8 @@ Weapon 4 (U): The weapon adds two spherical things that will position themselves
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
 
+
+
 **Type-3**
 
 Weapon 1 (B): Shots a laser beam on the front going forward, with high frequency.
@@ -380,6 +386,8 @@ Weapon 4 (U): The weapon adds two spherical things that will position themselves
 
      power up: Each power up will change the energy color in the spherical object and
      also increase defensive capabilities. It has 3 levels.
+
+
 
 ### Controls
 The Andro Dunos game for arcade has three controls:
