@@ -142,7 +142,7 @@ Inside sound effects we can subdivide them in different sections: bosses, enemie
 - [Enemy level 6 drills colliding with the player or with the shield](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl6_Drills_COLLIDE_withPlayerorShield.wav).
 - [Enemy level 3 shooting sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Enemy_lvl_3_SHOOTING_sound.wav).
 
-### Enviromental
+### Environmental
 
 - [Environment attach sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_ATTACH_sound.wav).
 - [Structures rising sound](https://github.com/ofaura/Andro_Dunos/blob/master/AUDIO/Sound%20FX/Environment_Structures_RISING.wav).
